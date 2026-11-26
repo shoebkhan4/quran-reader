@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import ts from 'typescript';
+const exports={};
+vm.runInNewContext(ts.transpile(fs.readFileSync(new URL('../src/reading-position.ts',import.meta.url),'utf8'),{module:ts.ModuleKind.CommonJS}),{exports});
+const {findReadingAyah}=exports;
+assert.equal(findReadingAyah([{id:'2:3',top:-500,bottom:160},{id:'2:4',top:175,bottom:500}],80),'2:3','Keep a long ayat still being read, even if next header is closer');
+assert.equal(findReadingAyah([{id:'2:3',top:-500,bottom:60},{id:'2:4',top:70,bottom:500}],80),'2:4','Use reading line below sticky navigation');
+assert.equal(findReadingAyah([{id:'2:3',top:-500,bottom:60},{id:'2:4',top:100,bottom:500}],80),'2:4','Resolve gap between ayat');
+assert.equal(findReadingAyah([],80),null);
+console.log('Reading-position tests passed: long ayat, sticky-header offset, gaps and empty state.');

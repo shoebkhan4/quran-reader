@@ -6,6 +6,7 @@ import surahs from '../data/surahs.json';
 import fatihaTranslation from '../data/al-fatiha.translation.review.json';
 import arabicCorpus from '../data/quran-qpc-hafs.json';
 import {BISMILLAH, getJuzForAyah, getJuzRangeForSurah, hasOpeningBismillah, isSajdahAyah} from '../data/quran-metadata';
+import {findReadingAyah} from './reading-position';
 import {AudioPlayer,type AudioHandle} from './AudioPlayer';
 import './styles.css';
 import './reading-experience.css';
@@ -120,6 +121,10 @@ function App(){
   const [activeAyah,setActiveAyah]=useState<string|null>(null);
   const [goAyah,setGoAyah]=useState('');
   const [message,setMessage]=useState('');
+  const [showPlaces,setShowPlaces]=useState(false);
+  const placesAnchor=useRef(openingPosition);
+  const overlayOpen=useRef(false);
+  overlayOpen.current=showPlaces||showBookmarks||editingSlot!==null||!!activeAyah||(sidebar&&matchMedia('(max-width: 800px)').matches);
   const audioPlayer=useRef<AudioHandle>(null);
   const [audioAyah,setAudioAyah]=useState<string|null>(null);
   const lastReadId=useRef<string|null>(openingPosition);
@@ -170,10 +175,8 @@ function App(){
   },[surahId,resumeAyah,view,para,mode,translationLanguage]);
   useEffect(()=>{
     const rememberVisibleAyah=()=>{
-      if(restoring.current||sidebar&&matchMedia('(max-width: 800px)').matches||readerQuery||reviewOnly)return;
-      const cards=Array.from(document.querySelectorAll<HTMLElement>('[data-ayah-id]'));
-      const next=cards.reduce<HTMLElement|null>((closest,card)=>!closest||Math.abs(card.getBoundingClientRect().top-20)<Math.abs(closest.getBoundingClientRect().top-20)?card:closest,null);
-      const id=next?.dataset.ayahId;
+      if(restoring.current||overlayOpen.current||readerQuery||reviewOnly)return;
+      const id=readingAyah();
       if(id&&id!==lastReadId.current)saveLastRead(id);
     };
     const onHidden=()=>{if(document.visibilityState==='hidden')rememberVisibleAyah()};
@@ -183,36 +186,40 @@ function App(){
     return()=>{window.removeEventListener('scroll',rememberVisibleAyah);window.removeEventListener('pagehide',rememberVisibleAyah);document.removeEventListener('visibilitychange',onHidden)};
   },[surahId,sidebar,readerQuery,reviewOnly,view,para,mode]);
   useEffect(()=>{
-    if(editingSlot===null&&!activeAyah)return;
+    if(editingSlot===null&&!activeAyah&&!showPlaces&&!showBookmarks)return;
     const previous=document.activeElement as HTMLElement|null;
-    const dialog=document.querySelector<HTMLElement>('[role="dialog"]');
-    const controls=()=>Array.from(dialog?.querySelectorAll<HTMLElement>('button:not(:disabled),input')||[]);
+    const dialog=Array.from(document.querySelectorAll<HTMLElement>('[role="dialog"]')).pop();
+    const controls=()=>Array.from(dialog?.querySelectorAll<HTMLElement>('button:not(:disabled),input,a[href]')||[]);
     controls()[0]?.focus();
     const keyboard=(event:KeyboardEvent)=>{
-      if(event.key==='Escape'){setEditingSlot(null);setActiveAyah(null)}
+      if(event.key==='Escape'){setEditingSlot(null);setActiveAyah(null);setShowPlaces(false);setShowBookmarks(false)}
       if(event.key==='Tab'){const items=controls();const first=items[0],last=items[items.length-1];if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus()}}
     };
     document.addEventListener('keydown',keyboard);
-    return()=>{document.removeEventListener('keydown',keyboard);previous?.focus()};
-  },[editingSlot,activeAyah]);
+    return()=>{document.removeEventListener('keydown',keyboard);previous?.focus({preventScroll:true})};
+  },[editingSlot,activeAyah,showPlaces,showBookmarks]);
+  useEffect(()=>{
+    if(!overlayOpen.current)return;
+    const previous=document.body.style.overflow;
+    document.body.style.overflow='hidden';
+    return()=>{document.body.style.overflow=previous};
+  },[showPlaces,showBookmarks,editingSlot,activeAyah,sidebar]);
   const toggleBookmark=(id:string)=>setSaved(prev=>{let next=prev.includes(id)?prev.filter(x=>x!==id):[...prev,id];writeStored('quran-bookmarks',JSON.stringify(next));return next});
   const copyVerse=async(v:Ayah)=>{try {await navigator.clipboard.writeText([v.id,mode!=='translation'?v.arabic:'',mode!=='arabic'?translationFor(v):''].filter(Boolean).join('\n'));setCopied(v.id);setTimeout(()=>setCopied(null),1700)}catch {alert('Clipboard is unavailable in this browser context.')}};
-  const openAyah=(key:string,nextView:'surah'|'para'=view)=>{if(!validAyah(key))return;audioPlayer.current?.stop();restoring.current=true;setView(nextView);setIndexTab(nextView);setPara(getJuzForAyah(...key.split(':').map(Number) as [number,number]));setSurahId(Number(key.split(':')[0]));setResumeAyah(key);saveLastRead(key);setReaderQuery('');setReviewOnly(false);setShowBookmarks(false);setActiveAyah(null);if(matchMedia('(max-width: 800px)').matches)setSidebar(false)};
+  const openAyah=(key:string,nextView:'surah'|'para'=view)=>{if(!validAyah(key))return;audioPlayer.current?.stop();restoring.current=true;setView(nextView);setIndexTab(nextView);setPara(getJuzForAyah(...key.split(':').map(Number) as [number,number]));setSurahId(Number(key.split(':')[0]));setResumeAyah(key);saveLastRead(key);setReaderQuery('');setReviewOnly(false);setShowBookmarks(false);setShowPlaces(false);setActiveAyah(null);if(matchMedia('(max-width: 800px)').matches)setSidebar(false)};
   const selectSurah=(id:number)=>openAyah(`${id}:1`,'surah');
   const selectPara=(id:number)=>{const start=juzBoundaries.find(p=>p.juz===id);if(start)openAyah(`${start.surah}:${start.ayah}`,'para')};
   const moveSurah=(direction:-1|1)=>{if(view==='para')selectPara(para+direction);else if(surahs.some(s=>s.id===surahId+direction))selectSurah(surahId+direction)};
-  const nearestAyah=()=>{
-    if(restoring.current)return lastReadId.current||openingPosition;
-    const nodes=Array.from(document.querySelectorAll<HTMLElement>('[data-ayah-id]'));
-    const node=nodes.reduce<HTMLElement|null>((a,b)=>!a||Math.abs(b.getBoundingClientRect().top-20)<Math.abs(a.getBoundingClientRect().top-20)?b:a,null);
-    return node?.dataset.ayahId||lastReadId.current||openingPosition;
-  };
-  const followAudio=(id:string)=>{restoring.current=true;setResumeAyah(id);setReaderQuery('');setReviewOnly(false);saveLastRead(id)};
+  const readingLine=()=>Math.max(20,(document.querySelector('.topbar')?.getBoundingClientRect().bottom||0)+16);
+  const readingAyah=()=>findReadingAyah(Array.from(document.querySelectorAll<HTMLElement>('[data-ayah-id]')).map(node=>{const rect=node.getBoundingClientRect();return {id:node.dataset.ayahId!,top:rect.top,bottom:rect.bottom}}),readingLine());
+  const nearestAyah=()=>restoring.current?lastReadId.current||openingPosition:readingAyah()||lastReadId.current||openingPosition;
+  const followAudio=(id:string)=>{if(overlayOpen.current)return;restoring.current=true;setResumeAyah(id);setReaderQuery('');setReviewOnly(false);saveLastRead(id)};
   useEffect(()=>{
     const element=audioAyah?document.getElementById(`ayah-${audioAyah}`):null;
     element?.classList.add('audio-highlight');
     return()=>{element?.classList.remove('audio-highlight')};
   },[audioAyah,mode,view,para,surahId]);
+  const openPlaces=()=>{placesAnchor.current=nearestAyah();overlayOpen.current=true;setShowPlaces(true);if(matchMedia('(max-width: 800px)').matches)setSidebar(false);setShowBookmarks(false)};
   const switchTranslation=(language:'roman'|'urdu')=>{
     if(language===translationLanguage)return;
     const ayah=nearestAyah();
@@ -220,34 +227,37 @@ function App(){
     setResumeAyah(ayah);
     setTranslationLanguage(language);
   };
-  const beginSave=(slot:number,id?:string)=>{setPlaceTarget(id||nearestAyah());setEditingSlot(slot);setPlaceName(places[slot]?.name||`Reading place ${slot+1}`);setActiveAyah(null)};
+  const beginSave=(slot:number,id?:string)=>{setPlaceTarget(id||(showPlaces?placesAnchor.current:nearestAyah()));setEditingSlot(slot);setPlaceName(places[slot]?.name||`Reading place ${slot+1}`);setActiveAyah(null)};
   const persistPlaces=(next:(ReadingPlace|null)[])=>{setPlaces(next);writeStored('quran-reading-places',JSON.stringify(next))};
   const savePlace=()=>{if(editingSlot===null||!placeName.trim())return;const next=[...places];next[editingSlot]={name:placeName.trim(),ayah:placeTarget,view,mode,language:translationLanguage,updated:new Date().toISOString()};setUndoPlaces(places);persistPlaces(next);setEditingSlot(null);setMessage('Reading place saved. Browsing will not change it.')};
   const continuePlace=(place:ReadingPlace)=>{setMode(place.mode);setTranslationLanguage(place.language);openAyah(place.ayah,place.view)};
   const bismillah=()=><div className="bismillah" lang="ar" dir="rtl">{mode!=='translation'&&<p>{BISMILLAH}</p>}{mode!=='arabic'&&bismillahTranslation&&<div className={`bismillah-translation ${translationLanguage}`} dir={translationLanguage==='urdu'?'rtl':'ltr'}><p style={{fontSize:`${translationSize}px`}}>{translationFor(bismillahTranslation)}</p></div>}</div>;
   const ayahNumber=(v:Ayah)=><button className={`inline-number ${saved.includes(v.id)?'is-saved':''}`} aria-label={`Actions for ayat ${v.id}`} onClick={()=>setActiveAyah(v.id)}>{mode==='arabic'?v.ayah.toLocaleString('ar-EG'):v.ayah}</button>;
+  const placesPanel=<><div className="places-heading"><div><h2>My reading places</h2><p>Save your current ayat before switching. Scrolling this panel will not move your reading position.</p></div><button onClick={()=>openAyah(placesAnchor.current)}>Return to current ayat</button></div><div className="places-grid">{places.map((place,i)=><div className="place" key={i}><span className="place-slot">{i+1}</span>{place?<><strong>{place.name}</strong><small>{surahs.find(s=>s.id===Number(place.ayah.split(':')[0]))?.name} · Ayat {place.ayah.split(':')[1]} · {place.view==='para'?`Para ${getJuzForAyah(...place.ayah.split(':').map(Number) as [number,number])}`:'Surah'}</small><small>{new Date(place.updated).toLocaleDateString()} · {place.mode==='both'?'Arabic + Translation':place.mode==='arabic'?'Arabic':place.language==='urdu'?'Urdu':'Roman Urdu'}</small><div><button onClick={()=>continuePlace(place)}>Continue</button><button onClick={()=>beginSave(i)}>Save here</button></div></>:<><strong>Reading place {i+1}</strong><small>Keep your own place here</small><button onClick={()=>beginSave(i)}>Save here</button></>}</div>)}</div><p className="save-hint">To save the ayat you are reading, tap its number and choose a place.</p>{undoPlaces&&<div className="undo-bar" role="status">{message}<button onClick={()=>{persistPlaces(undoPlaces);setUndoPlaces(null);setMessage('Previous reading places restored.')}}>Undo</button></div>}</>;
   return <div className={`app ${dark?'dark':''}`}>
+    {showPlaces&&<div className="dialog-backdrop" onClick={()=>setShowPlaces(false)}><section role="dialog" aria-modal="true" aria-label="My reading places" className="reader-dialog places-dialog" onClick={e=>e.stopPropagation()}><button className="dialog-close" onClick={()=>setShowPlaces(false)}>Close reading places</button><p className="captured-ayat">Current ayat: {placesAnchor.current}</p>{placesPanel}</section></div>}
     {editingSlot!==null&&<div className="dialog-backdrop"><section role="dialog" aria-modal="true" aria-label="Save reading place" className="reader-dialog"><h2>Save reading place {editingSlot+1}</h2><p>{surahs.find(s=>s.id===Number(placeTarget.split(':')[0]))?.name} · Ayat {placeTarget.split(':')[1]}</p><label>Name<input autoFocus maxLength={40} value={placeName} onChange={e=>setPlaceName(e.target.value)}/></label><p>This replaces only this place. Scrolling never updates it.</p><div><button onClick={()=>setEditingSlot(null)}>Cancel</button><button disabled={!placeName.trim()} onClick={savePlace}>Save place</button></div></section></div>}
     {activeAyah&&<div className="dialog-backdrop" onClick={()=>setActiveAyah(null)}><section role="dialog" aria-modal="true" aria-label={`Ayat ${activeAyah} actions`} className="reader-dialog" onClick={e=>e.stopPropagation()}><h2>Ayat {activeAyah}</h2><button onClick={()=>{audioPlayer.current?.playAyah(activeAyah);setActiveAyah(null)}}><Play size={16}/> Listen to this ayat</button><button onClick={()=>toggleBookmark(activeAyah)}>{saved.includes(activeAyah)?'Remove bookmark':'Bookmark this ayat'}</button><button onClick={()=>{const v=scopeVerses.find(v=>v.id===activeAyah);if(v)void copyVerse(v)}}>{copied===activeAyah?'Copied':'Copy ayat'}</button><h3>Save my reading place here</h3>{places.map((p,i)=><button key={i} onClick={()=>beginSave(i,activeAyah)}>{i+1}. {p?.name||'Empty reading place'}</button>)}<button onClick={()=>setActiveAyah(null)}>Close</button></section></div>}
+    {showBookmarks&&<div className="dialog-backdrop" onClick={()=>setShowBookmarks(false)}><section role="dialog" aria-modal="true" aria-label="Saved Ayat" className="reader-dialog bookmark-panel" onClick={e=>e.stopPropagation()}><button onClick={()=>setShowBookmarks(false)}>Close bookmarks</button><div><Bookmark size={18}/><strong>Saved Ayat</strong></div>{saved.length?saved.map(id=><button key={id} onClick={()=>openAyah(id)}>{surahs.find(s=>s.id===Number(id.split(':')[0]))?.name} · Ayat {id.split(':')[1]}</button>):<p>No saved ayat yet.</p>}</section></div>}
     <div className="sr-status" role="status">{message}</div>
     <button className={`sidebar-backdrop ${sidebar?'visible':''}`} aria-label="Close surah menu" onClick={()=>setSidebar(false)}/>
     <aside className={`sidebar ${sidebar?'':'collapsed'}`}>
       <header className="brand"><div className="brand-icon"><BookOpen size={23}/></div><div><strong>Al Quran</strong><small>Arabic · Roman Urdu</small></div></header>
-      <div className="side-heading">EXPLORE THE QURAN</div><div className="index-tabs" role="group" aria-label="Browse Quran"><button className={indexTab==='surah'?'selected':''} onClick={()=>{setIndexTab('surah');setQuery('')}}>Surah</button><button className={indexTab==='para'?'selected':''} onClick={()=>{setIndexTab('para');setQuery('')}}>Para</button></div>
+      <button className="mobile-index-close" onClick={()=>setSidebar(false)}>Close index</button><div className="side-heading">EXPLORE THE QURAN</div><div className="index-tabs" role="group" aria-label="Browse Quran"><button className={indexTab==='surah'?'selected':''} onClick={()=>{setIndexTab('surah');setQuery('')}}>Surah</button><button className={indexTab==='para'?'selected':''} onClick={()=>{setIndexTab('para');setQuery('')}}>Para</button></div>
       <label className="search-field"><Search size={16}/><input aria-label="Search Quran index" placeholder={indexTab==='surah'?'Search all 114 surahs':'Search all 30 paras'} value={query} onChange={e=>setQuery(e.target.value)}/></label>
       <div className="surah-list">{indexTab==='para'?juzBoundaries.filter(p=>`para ${p.juz} ${surahs.find(s=>s.id===p.surah)?.name}`.toLowerCase().includes(query.toLowerCase())).map(p=><button key={p.juz} className={`surah-link ${view==='para'&&para===p.juz?'active':''}`} onClick={()=>selectPara(p.juz)}><span className="surah-index">{p.juz}</span><span className="surah-info"><strong>Para {p.juz}</strong><small>Starts {surahs.find(s=>s.id===p.surah)?.name} · {p.surah}:{p.ayah}</small></span></button>):visibleSurahs.map(s=><button key={s.id} className={`surah-link ${surahId===s.id?'active':''}`} onClick={()=>selectSurah(s.id)}><span className="surah-index">{s.id}</span><span className="surah-info"><strong>{s.name}</strong><small>{s.verses} Ayat · {getJuzRangeForSurah(s.id,s.verses)}</small></span><span className="surah-arabic" dir="rtl">{s.arabic}</span></button>)}</div>
       <footer className="side-footer"><div className="desktop-language-switch"><span className="footer-language-label">TRANSLATION</span><div className="translation-switch" role="group" aria-label="Sidebar translation language"><button aria-pressed={translationLanguage==='urdu'} className={translationLanguage==='urdu'?'selected':''} onClick={()=>switchTranslation('urdu')}>Urdu <span lang="ur" dir="rtl">اردو</span></button><button aria-pressed={translationLanguage==='roman'} className={translationLanguage==='roman'?'selected':''} onClick={()=>switchTranslation('roman')}>Roman Urdu</button></div></div><span className="mobile-footer-note">Source-aware · Ayat-indexed<br/>Private proof of concept</span></footer>
     </aside>
     <div className="content">
-      <nav className="topbar"><div className="nav-left"><button className="icon-button" aria-label="Toggle sidebar" onClick={()=>setSidebar(!sidebar)}>{sidebar?<PanelLeftClose size={20}/>:<PanelLeftOpen size={20}/>}</button><span className="crumb">Quran <span>/</span> {view==='para'?`Para ${para}`:`Surah ${current.id}`}</span></div><div className="nav-right"><span className="status-pill">PROOF OF CONCEPT</span><button className="icon-button" aria-label="Show bookmarks" onClick={()=>setShowBookmarks(!showBookmarks)}><Bookmark size={19}/></button><button className="icon-button" aria-label="Toggle theme" onClick={()=>setDark(!dark)}>{dark?<Sun size={19}/>:<Moon size={19}/>}</button></div></nav>
+      <nav className="topbar"><div className="nav-left"><button className="icon-button index-toggle" aria-expanded={sidebar} aria-label="Toggle sidebar" onClick={()=>setSidebar(!sidebar)}>{sidebar?<PanelLeftClose size={20}/>:<PanelLeftOpen size={20}/>}<span>Index</span></button><span className="crumb">Quran <span>/</span> {view==='para'?`Para ${para}`:`Surah ${current.id}`}</span></div><div className="nav-right"><button className="places-toggle" onClick={openPlaces}><BookOpen size={17}/><span>My places</span></button><button className="icon-button" aria-label="Show bookmarks" onClick={()=>setShowBookmarks(!showBookmarks)}><Bookmark size={19}/></button><button className="icon-button" aria-label="Toggle theme" onClick={()=>setDark(!dark)}>{dark?<Sun size={19}/>:<Moon size={19}/>}</button></div></nav>
       <AudioPlayer key={`${view}:${view==='para'?para:surahId}`} ref={audioPlayer} ids={scopeVerses.map(v=>v.id)} getStart={nearestAyah} onCurrent={setAudioAyah} onFollow={followAudio}/>
       <main>
         <div className="hero"><div className="hero-decoration">۞</div><span className="eyebrow">{view==='para'?`PARA ${para} · ${scopeVerses.length} AYAT`:`SURAH ${current.id} · ${current.verses} AYAT · ${getJuzRangeForSurah(current.id,current.verses).toUpperCase()}`}</span><div className="hero-arabic" lang="ar" dir="rtl">{view==='para'?`الجزء ${para.toLocaleString('ar-EG')}`:current.arabic}</div><h1>{view==='para'?`Para ${para}`:current.name}</h1><p>{reviewVerseCount?'Urdu + Roman Urdu review data':'QPC Hafs Arabic corpus · Roman Urdu authorization pending'}</p><span className="ornament">✦　◇　✦</span></div>
-        <details className="reading-places"><summary>My reading places · {places.filter(Boolean).length}/5 saved</summary><div className="places-heading"><div><h2>My reading places</h2><p>Five places kept safe. Only “Save here” updates them.</p></div><button onClick={()=>openAyah(lastReadId.current||openingPosition)}>Last opened ayat</button></div><div className="places-grid">{places.map((place,i)=><div className="place" key={i}><span className="place-slot">{i+1}</span>{place?<><strong>{place.name}</strong><small>{surahs.find(s=>s.id===Number(place.ayah.split(':')[0]))?.name} · Ayat {place.ayah.split(':')[1]} · {place.view==='para'?`Para ${getJuzForAyah(...place.ayah.split(':').map(Number) as [number,number])}`:'Surah'}</small><small>{new Date(place.updated).toLocaleDateString()} · {place.mode==='both'?'Arabic + Translation':place.mode==='arabic'?'Arabic':place.language==='urdu'?'Urdu':'Roman Urdu'}</small><div><button onClick={()=>continuePlace(place)}>Continue</button><button onClick={()=>beginSave(i)}>Save here</button></div></>:<><strong>Reading place {i+1}</strong><small>Keep your own place here</small><button onClick={()=>beginSave(i)}>Save here</button></>}</div>)}</div><p className="save-hint">To save the ayat you are reading, tap its number and choose a place.</p>{undoPlaces&&<div className="undo-bar" role="status">{message}<button onClick={()=>{persistPlaces(undoPlaces);setUndoPlaces(null);setMessage('Previous reading places restored.')}}>Undo</button></div>}</details>
+        <button className="reading-places places-entry" onClick={openPlaces}>My reading places · {places.filter(Boolean).length}/5 saved</button>
         <form className="go-ayah" onSubmit={e=>{e.preventDefault();const key=goAyah.includes(':')?goAyah:`${surahId}:${goAyah}`;if(validAyah(key)){openAyah(key);setGoAyah('')}else {setMessage('Enter a valid ayat, for example 2:142.');alert('Enter a valid ayat, for example 2:142.')}}}><label htmlFor="go-ayah">Go to ayat</label><input id="go-ayah" value={goAyah} onChange={e=>setGoAyah(e.target.value)} placeholder={view==='para'?'e.g. 2:142':`1–${current.verses} or surah:ayat`}/><button>Go</button></form>
         <div className="reader-tools"><div className="mode-group" role="group" aria-label="Reader language"><button onClick={()=>setMode('both')} className={mode==='both'?'selected':''}>Arabic + Translation</button><button onClick={()=>setMode('arabic')} className={mode==='arabic'?'selected':''}>Arabic</button><button onClick={()=>setMode('translation')} className={mode==='translation'?'selected':''}>Translation</button></div><div className="translation-switch" role="group" aria-label="Translation language"><button onClick={()=>switchTranslation('roman')} className={translationLanguage==='roman'?'selected':''}>Roman Urdu</button><button onClick={()=>switchTranslation('urdu')} className={translationLanguage==='urdu'?'selected':''}>Urdu</button></div><div className="translation-switch review-switch" role="group" aria-label="Auto-Romanized filter"><button onClick={()=>setReviewOnly(false)} className={!reviewOnly?'selected':''}>All ayat</button><button onClick={()=>setReviewOnly(true)} className={reviewOnly?'selected':''}>Auto {autoRomanizedCount||''}</button></div><div className="font-control"><span>Arabic size</span><button aria-label="Decrease Arabic font size" onClick={()=>setSize(x=>Math.max(22,x-3))}>−</button><span>{size}</span><button aria-label="Increase Arabic font size" onClick={()=>setSize(x=>Math.min(52,x+3))}>+</button></div><div className="font-control"><span>Translation size</span><button aria-label="Decrease translation font size" onClick={()=>setTranslationSize(x=>Math.max(15,x-2))}>−</button><span>{translationSize}</span><button aria-label="Increase translation font size" onClick={()=>setTranslationSize(x=>Math.min(36,x+2))}>+</button></div></div>
         <div className="notice"><AlertTriangle size={17}/><span>{translationLoading?<><strong>Loading translation:</strong> Arabic is ready; the selected Para data is being loaded.</>:reviewVerseCount?<><strong>Translation data:</strong> {reviewVerseCount} of {scopeVerses.length} ayahs have Urdu and Roman Urdu loaded from validated source rows. {autoRomanizedCount?`${autoRomanizedCount} ayah${autoRomanizedCount===1?' is':'s are'} marked Auto-Romanized where the source Roman text was blank.`:'All loaded Roman Urdu is source-based.'}</>:<><strong>Roman Urdu release gate:</strong> Arabic is complete and ayah-indexed. This surah's Urdu and Roman Urdu review data has not been imported yet.</>}</span></div>
-        {showBookmarks&&<section className="bookmark-panel"><div><Bookmark size={18}/><strong>Saved Ayat</strong></div>{saved.length?saved.map(id=><button key={id} onClick={()=>openAyah(id)}>{surahs.find(s=>s.id===Number(id.split(':')[0]))?.name} · Ayat {id.split(':')[1]}</button>):<p>No saved ayat yet.</p>}</section>}
+
         <label className="verse-search"><Search size={18}/><input aria-label="Search ayat" placeholder={`Search within this ${view==='para'?'para':'surah'}...`} value={readerQuery} onChange={e=>setReaderQuery(e.target.value)}/></label>
         <div className={`ayah-list ${mode!=='both'?'continuous-list continuous-card':''}`}>{groups.map(group=><section key={group.surah.id} className={mode!=='both'?'continuous-section':'surah-section'} aria-label={group.surah.name}>
           {view==='para'&&<h2 className="surah-divider"><span>{group.surah.name}</span><span lang="ar" dir="rtl">{group.surah.arabic}</span></h2>}
