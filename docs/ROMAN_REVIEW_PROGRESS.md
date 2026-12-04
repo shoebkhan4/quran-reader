@@ -1,8 +1,8 @@
 # Roman Urdu spelling review
 
 The project owner requested a verse-by-verse review of Roman Urdu against the
-stored Urdu, starting from the beginning. The first pass through Surah 30 is
-being published for the owner to review; it remains provisional, and the
+stored Urdu, starting from the beginning. The first pass through Surah 40 is
+available for the owner to review; it remains provisional, and the
 discrepancies listed below still require verification against the source.
 
 - First comparison pass: Al-Fatiha 1:1–1:7, Al-Baqarah 2:1–2:286,
@@ -15,8 +15,11 @@ discrepancies listed below still require verification against the source.
   Al-Anbiya 21:1–21:112, Al-Hajj 22:1–22:78, Al-Mu'minun 23:1–23:118,
   An-Nur 24:1–24:64, Al-Furqan 25:1–25:77, Ash-Shu'ara 26:1–26:227,
   An-Naml 27:1–27:93, Al-Qasas 28:1–28:88, Al-Ankabut 29:1–29:69,
-  and Ar-Rum 30:1–30:60.
-- Next: Luqman 31:1. The first pass is an editorial spelling and wording
+  Ar-Rum 30:1–30:60, Luqman 31:1–31:34, As-Sajdah 32:1–32:30,
+  Al-Ahzab 33:1–33:73, Saba 34:1–34:54, Fatir 35:1–35:45,
+  Ya-Sin 36:1–36:83, As-Saffat 37:1–37:182, Sad 38:1–38:88,
+  Az-Zumar 39:1–39:75, and Ghafir 40:1–40:85.
+- Next: Fussilat 41:1. The first pass is an editorial spelling and wording
   check, not independent scholarly verification; the source discrepancies
   below need resolution before claiming all ayat are verified.
 - Some stored Urdu rows appear incomplete or contain apparent transcription
@@ -103,5 +106,34 @@ discrepancies listed below still require verification against the source.
   Roman provisionally restores it. Compare both rows with the source archive.
 - Al-Ankabut 29:47's stored Urdu ends mid-sentence; the Roman provisionally
   restores the missing final word. Compare with the source before release.
+- Luqman 31:23's Urdu says "walon ki baat" where the context indicates
+  "dilon ki baat"; the Roman correction is provisional. Urdu 31:33 also
+  contains an unclear phrase. Compare both with the original source.
+- As-Sajdah Roman 32:24 was split over two records, shifting 32:25–28;
+  32:29 contained text from both 32:28 and 32:29. The Roman is rejoined and
+  realigned. The stored Urdu at 32:7 and 32:24 contains apparent errors; its
+  Roman is provisionally corrected and requires comparison with the source.
+- Al-Ahzab Roman 33:1–72 contained the following ayah, including across the
+  Para boundary; 33:1 was transcribed from the stored Urdu and marked for
+  review. Compare stored Urdu 33:4, 33:27, 33:55 and 33:73 against source;
+  they appear incomplete or duplicated, and some Roman wording is provisional.
+- Saba Roman 34:24 repeated 34:23 and 34:25–54 were shifted; 34:54 was newly
+  transcribed from stored Urdu. Compare Urdu 34:6, 34:7, 34:10, 34:13–14,
+  and 34:48 to the archive; they appear incomplete or contain duplication.
+- Fatir Urdu 35:11, 35:14 and 35:41 appear to contain errors. Roman 35:14
+  provisionally restores a negation and 35:41 two divine attributes; verify
+  both with the source. Roman 35:31 restores a phrase absent from the prior row.
+- Ya-Sin Urdu 36:3–4 and 36:28–29 have boundary or duplication problems;
+  Urdu 36:54 appears to omit an exception. Roman 36:3–4 and 36:54 contain
+  provisional corrections that need source checking.
+- As-Saffat Urdu 37:84 repeats 37:83; the Roman for 37:84 is separately
+  indexed. Compare it and Urdu 37:102 with the source archive.
+- Sad Urdu 38:1 omits the opening letter; the Roman includes it. Urdu 38:49–50
+  and 38:59–60 appear to cross ayah boundaries, which the Roman separates.
+- Az-Zumar Urdu 39:10 appears incomplete, and Urdu 39:33–34 crosses an ayah
+  boundary. Roman includes provisional corrections for both.
+- Ghafir Urdu 40:7, 40:16–17 and 40:54–55 have apparent omissions, typos or
+  boundary issues. Roman provisionally restores or separates the wording;
+  check the original source before treating the text as verified.
 - Keep the user-supplied correction to 9:129 intact. Preserve ayah IDs and
   source attribution. Do not mark text as user-verified without user review.

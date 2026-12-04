@@ -245,3 +245,52 @@ class ParaTranslationReviewTest(unittest.TestCase):
         self.assertNotIn('fariyad', records['24:21']['roman_urdu'].lower())
         for verse_id in ('26:177', '26:227', '28:64', '28:82', '28:88'):
             self.assertEqual(records[verse_id]['review_status'], 'roman_transliteration_review_required')
+
+    def test_luqman_roman_readability(self):
+        document = json.loads((ROOT / 'data/para-21.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse['roman_urdu'] for verse in document['verses']}
+        for verse_id, phrase in {'31:6': 'behka dein', '31:17': 'iftaad',
+                                 '31:23': 'dilon ki baat', '31:24': 'bebas kar',
+                                 '31:33': 'nafa de'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id].lower())
+
+    def test_as_sajdah_rejoins_and_realigns_roman(self):
+        document = json.loads((ROOT / 'data/para-21.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse['roman_urdu'] for verse in document['verses']}
+        for verse_id, phrase in {'32:16': 'khwabgahon se', '32:24': 'sabr kiya',
+                                 '32:25': 'tumhara rab', '32:26': 'kitni sangatein',
+                                 '32:27': 'khushk zameen', '32:28': 'kab hoga',
+                                 '32:29': 'kafiron ko'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id].lower())
+        self.assertNotIn('kafiron ko', records['32:28'].lower())
+
+    def test_roman_alignment_from_al_ahzab_through_ghafir(self):
+        records = {}
+        for juz in (21, 22, 23, 24):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse for verse in document['verses']})
+        for verse_id, phrase in {
+            '33:1': 'khauf rakhna', '33:2': 'pairwi rakho',
+            '33:30': 'haya ke khilaf', '33:31': 'farmanbardar rahe',
+            '33:72': 'amaanat pesh', '33:73': 'azaab de munafiq',
+            '34:23': 'shafaat kaam', '34:24': 'rozi deta',
+            '34:25': 'agar koi jurm', '34:53': 'kufr kar chuke',
+            '34:54': 'girohon se', '35:14': 'rawa na kar sakein',
+            '35:41': 'hilm wala bakhshne wala', '36:3': 'rasoolon mein se',
+            '36:4': 'seedhi raah', '36:54': 'magar apne kiye',
+            '37:22': 'haanko', '37:84': 'salaamat dil',
+            '38:49': 'achha thikana', '38:50': 'basne ke baagh',
+            '38:59': 'tang jagah', '38:60': 'tabi bole',
+            '39:33': 'yehi dar wale hain', '39:34': 'un ke liye',
+            '39:71': 'tumheen mein se', '40:1': 'haa meem',
+            '40:54': 'aqlmandon', '40:55': 'ae mehboob',
+            '40:79': 'chaupaaye',
+        }.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+        self.assertEqual(records['33:1']['review_status'], 'roman_transliteration_review_required')
+        self.assertEqual(records['34:54']['review_status'], 'roman_transliteration_review_required')
+        self.assertNotIn('rozi deta', records['34:23']['roman_urdu'].lower())
+        self.assertNotIn('tang jagah', records['38:60']['roman_urdu'].lower())
