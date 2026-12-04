@@ -38,3 +38,210 @@ class ParaTranslationReviewTest(unittest.TestCase):
         verse = next(verse for verse in document['verses'] if verse['id'] == '9:129')
         self.assertEqual(verse['review_status'], 'user_verified')
         self.assertIn('munh phere', verse['roman_urdu'])
+
+    def test_an_nisa_corrected_terms_and_roman_characters(self):
+        records = {}
+        for juz in (4, 5, 6):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse['roman_urdu'] for verse in document['verses']})
+        for verse_id, phrase in {'4:7': 'Tarka', '4:102': 'liye raho',
+                                 '4:107': 'ki taraf se', '4:109': 'ki taraf se',
+                                 '4:130': 'kushaaish', '4:153': 'humein Allah ko'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id])
+
+    def test_ma_idah_roman_spelling_preserves_distinct_meaning(self):
+        document = json.loads((ROOT / 'data/para-6.translation.review.json').read_text(encoding='utf-8'))
+        verses = {verse['id']: verse['roman_urdu'] for verse in document['verses']}
+        self.assertIn('jaan ko jila liya', verses['5:32'])
+        self.assertIn('logon ko jila liya', verses['5:32'])
+        self.assertIn('Aadam ke do beton', verses['5:27'])
+        self.assertIn('masah karo', verses['5:6'])
+
+    def test_an_am_roman_rows_remain_aligned_across_para_boundary(self):
+        records = {}
+        for juz in (7, 8):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse['roman_urdu'].lower() for verse in document['verses']})
+        for verse_id, phrase in {'6:86': 'yunus aur loot', '6:87': 'baap dada',
+                                 '6:88': 'allah ki hidayat', '6:110': 'dilon aur aankhon',
+                                 '6:111': 'farishte utarte', '6:162': 'meri namaaz',
+                                 '6:163': 'koi shareek', '6:164': 'aur rab chahun',
+                                 '6:165': 'zameen mein tumhein naib'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id])
+
+    def test_al_araf_roman_rows_are_rejoined_and_realigned(self):
+        document = json.loads((ROOT / 'data/para-9.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse for verse in document['verses']}
+        for verse_id, phrase in {'7:102': 'qoul ka sacha', '7:103': 'Moosa ko',
+                                 '7:155': 'sattar mard', '7:156': 'hamare liye',
+                                 '7:160': 'barah qabeelay', '7:161': 'is shehar',
+                                 '7:204': 'Qur’an padha', '7:205': 'subah aur shaam',
+                                 '7:206': 'usi ko sajda'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase.lower(), records[verse_id]['roman_urdu'].lower())
+        for verse_id in ('7:205', '7:206'):
+            self.assertEqual(records[verse_id]['review_status'], 'roman_transliteration_review_required')
+
+    def test_al_anfal_roman_terms_match_urdu(self):
+        document = json.loads((ROOT / 'data/para-10.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse['roman_urdu'] for verse in document['verses']}
+        for verse_id, phrase in {'8:42': 'jo jiye daleel se jiye',
+                                 '8:54': 'walon ko dubo diya',
+                                 '8:64': 'tumhare pairo hue',
+                                 '8:71': 'Allah jaanne wala'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id])
+
+    def test_at_tawbah_roman_alignment_and_user_correction(self):
+        records = {}
+        for juz in (10, 11):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse for verse in document['verses']})
+        for verse_id, phrase in {'9:1': 'bezaari ka hukm', '9:2': 'chaar mahine',
+                                 '9:93': 'moakhza', '9:94': 'bahane banayenge',
+                                 '9:128': 'tashreef laaye', '9:129': 'munh phere'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+        self.assertEqual(records['9:1']['review_status'], 'roman_transliteration_review_required')
+        self.assertEqual(records['9:129']['review_status'], 'user_verified')
+
+    def test_yunus_and_hud_spelling_corrections(self):
+        records = {}
+        for juz in (11, 12):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse['roman_urdu'] for verse in document['verses']})
+        for verse_id, phrase in {'10:23': 'na-haq ziyaadati', '10:71': 'shaaq guzra',
+                                 '11:17': 'peshwa aur rehmat', '11:69': 'bachhra bhuna',
+                                 '11:119': 'jinnon aur aadmiyon'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id])
+
+    def test_yusuf_roman_rows_at_split_and_para_boundary(self):
+        records = {}
+        for juz in (12, 13):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse for verse in document['verses']})
+        for verse_id, phrase in {'12:39': 'ek allah', '12:40': 'nare naam',
+                                 '12:52': 'khiyanat na ki', '12:53': 'apne nafs',
+                                 '12:110': 'rasoolon ko', '12:111': 'aqlmandon'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+        self.assertEqual(records['12:111']['review_status'], 'roman_transliteration_review_required')
+
+    def test_ar_rad_roman_spelling(self):
+        document = json.loads((ROOT / 'data/para-13.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse['roman_urdu'] for verse in document['verses']}
+        self.assertIn('ba-hukm-e-Khuda', records['13:11'])
+        self.assertIn('garaj use', records['13:13'])
+
+    def test_ibrahim_roman_shift(self):
+        document = json.loads((ROOT / 'data/para-13.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse for verse in document['verses']}
+        for verse_id, phrase in {'14:27': 'duniya ki zindagi', '14:28': 'nashukri',
+                                 '14:42': 'hargiz', '14:48': 'badal di jaayegi',
+                                 '14:51': 'hisaab karte', '14:52': 'hukm pahunchaana'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+        self.assertEqual(records['14:52']['review_status'], 'roman_transliteration_review_required')
+
+    def test_al_hijr_roman_shift(self):
+        document = json.loads((ROOT / 'data/para-14.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse for verse in document['verses']}
+        for verse_id, phrase in {'15:49': 'mere bandon', '15:50': 'dardnaak azaab',
+                                 '15:51': 'ibraheem ke mehmanon', '15:98': 'sajda walon',
+                                 '15:99': 'marte dam'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+        self.assertEqual(records['15:99']['review_status'], 'roman_transliteration_review_required')
+
+    def test_an_nahl_roman_multiple_splits(self):
+        document = json.loads((ROOT / 'data/para-14.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse for verse in document['verses']}
+        for verse_id, phrase in {'16:20': 'khud banaye', '16:21': 'murdah hain',
+                                 '16:38': 'sacha wada', '16:39': 'is liye',
+                                 '16:55': 'anqareeb jaan jaoge', '16:56': 'anjaani',
+                                 '16:106': 'majboor kiya jaaye', '16:125': 'pakki tadbeer',
+                                 '16:126': 'saza do', '16:128': 'nekiyan karte'}.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+        for verse_id in ('16:126', '16:127', '16:128'):
+            self.assertEqual(records[verse_id]['review_status'], 'roman_transliteration_review_required')
+
+    def test_al_isra_and_al_kahf_realignments(self):
+        records = {}
+        for juz in (15, 16):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse for verse in document['verses']})
+        for verse_id, phrase in {
+            '17:34': 'yateem ke maal', '17:35': 'maapo to poora maapo',
+            '17:51': 'koi makhlooq', '17:52': 'na rahe the magar thoda',
+            '17:82': 'shifa aur rahmat', '17:96': 'bas hai gawah',
+            '17:109': 'rote hue', '17:111': 'bachcha ikhtiyar na',
+            '18:22': 'kisi kitabi', '18:23': 'main kal yeh kar doonga',
+            '18:56': 'hansi bana li', '18:57': 'us ke Rab ki aayatein',
+            '18:71': 'kashti mein sawar', '18:72': 'na thehr sakenge',
+            '18:74': 'ek ladka', '18:75': 'na thehr sakenge',
+            '18:109': 'samandar mere Rab ki baaton', '18:110': 'bandagi mein kisi ko shareek',
+        }.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase.lower(), records[verse_id]['roman_urdu'].lower())
+        for verse_id in ('17:109', '17:110', '17:111', '18:109', '18:110'):
+            self.assertEqual(records[verse_id]['review_status'], 'roman_transliteration_review_required')
+
+    def test_maryam_and_taha_roman_boundaries(self):
+        document = json.loads((ROOT / 'data/para-16.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse for verse in document['verses']}
+        for verse_id, phrase in {
+            '19:1': 'Kaaf Haa Yaa Ain Saad', '19:2': 'Zakariya',
+            '19:97': 'tumhari zubaan', '19:98': 'kitni sangatein',
+            '20:75': 'darje oonche', '20:76': 'basne ke baagh',
+            '20:77': 'Moosa ko wahi', '20:126': 'teri koi na',
+            '20:127': 'aakhirat ka azaab', '20:128': 'kitni sangatein',
+        }.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase.lower(), records[verse_id]['roman_urdu'].lower())
+        self.assertEqual(records['19:1']['review_status'], 'roman_transliteration_review_required')
+        self.assertNotIn('basne ke baagh', records['20:75']['roman_urdu'].lower())
+
+    def test_al_muminun_replaces_wrong_surah_and_unreadable_roman(self):
+        document = json.loads((ROOT / 'data/para-18.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse for verse in document['verses']}
+        for verse_id, phrase in {
+            '23:1': 'imaan wale', '23:2': 'apni namaz',
+            '23:15': 'marne wale', '23:16': 'qayamat ke din',
+            '23:23': 'nooh ko', '23:44': 'apne rasool',
+            '23:64': 'fariyaad karne lage', '23:65': 'fariyad na karo',
+            '23:76': 'azaab mein pakda', '23:91': 'koi bachcha',
+            '23:118': 'rahm farma',
+        }.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+        for verse_id in ('23:1', '23:16', '23:64', '23:76', '23:118'):
+            self.assertEqual(records[verse_id]['review_status'], 'roman_transliteration_review_required')
+
+    def test_reviewed_boundaries_and_terms_through_ar_rum(self):
+        records = {}
+        for juz in (18, 19, 20, 21):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse for verse in document['verses']})
+        for verse_id, phrase in {
+            '24:9': 'agar mard sachha ho', '24:10': 'tumhara parda khol deta',
+            '24:11': 'bada buhtan', '24:20': 'is ka maza chakhte',
+            '24:21': 'shaitaan ke qadamoon', '25:44': 'chaupaaye',
+            '26:46': 'gire jaadugar', '26:47': 'saare jahan ka rab',
+            '26:177': 'kya darte nahi', '26:227': 'kis karwat',
+            '27:4': 'woh bhatak rahe hain', '27:5': 'bura azaab',
+            '27:65': 'ghaib nahi jaante', '27:66': 'ilm ka silsila',
+            '28:29': 'tum taapo', '28:50': 'hidaayat nahi farmaata',
+            '28:82': 'ehsaan na farmaata', '29:47': 'magar kaafir',
+            '30:19': 'zameen ko jilaata', '30:39': 'unheen ke doone',
+            '30:60': 'subuk na kar dein',
+        }.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+        self.assertNotIn('mard jhoota', records['24:9']['roman_urdu'].lower())
+        self.assertNotIn('fariyad', records['24:21']['roman_urdu'].lower())
+        for verse_id in ('26:177', '26:227', '28:64', '28:82', '28:88'):
+            self.assertEqual(records[verse_id]['review_status'], 'roman_transliteration_review_required')
