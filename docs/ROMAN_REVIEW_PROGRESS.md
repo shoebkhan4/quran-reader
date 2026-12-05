@@ -1,7 +1,7 @@
 # Roman Urdu spelling review
 
 The project owner requested a verse-by-verse review of Roman Urdu against the
-stored Urdu, starting from the beginning. The first pass through Surah 40 is
+stored Urdu, starting from the beginning. The first pass through Surah 50 is
 available for the owner to review; it remains provisional, and the
 discrepancies listed below still require verification against the source.
 
@@ -18,8 +18,11 @@ discrepancies listed below still require verification against the source.
   Ar-Rum 30:1–30:60, Luqman 31:1–31:34, As-Sajdah 32:1–32:30,
   Al-Ahzab 33:1–33:73, Saba 34:1–34:54, Fatir 35:1–35:45,
   Ya-Sin 36:1–36:83, As-Saffat 37:1–37:182, Sad 38:1–38:88,
-  Az-Zumar 39:1–39:75, and Ghafir 40:1–40:85.
-- Next: Fussilat 41:1. The first pass is an editorial spelling and wording
+  Az-Zumar 39:1–39:75, Ghafir 40:1–40:85, Fussilat 41:1–41:54,
+  Ash-Shura 42:1–42:53, Az-Zukhruf 43:1–43:89, Ad-Dukhan 44:1–44:59,
+  Al-Jathiyah 45:1–45:37, Al-Ahqaf 46:1–46:35, Muhammad 47:1–47:38,
+  Al-Fath 48:1–48:29, Al-Hujurat 49:1–49:18, and Qaf 50:1–50:45.
+- Next: Adh-Dhariyat 51:1. The first pass is an editorial spelling and wording
   check, not independent scholarly verification; the source discrepancies
   below need resolution before claiming all ayat are verified.
 - Some stored Urdu rows appear incomplete or contain apparent transcription
@@ -135,5 +138,22 @@ discrepancies listed below still require verification against the source.
 - Ghafir Urdu 40:7, 40:16–17 and 40:54–55 have apparent omissions, typos or
   boundary issues. Roman provisionally restores or separates the wording;
   check the original source before treating the text as verified.
+- Fussilat Urdu 41:19–20 appears to split a phrase across ayat and 41:25
+  appears incomplete. Roman boundaries and wording were provisionally repaired.
+- Ash-Shura Roman 42:3 was split across two records, shifting 42:4–52. The
+  draft rejoins and realigns them, and newly transcribes 42:53 from stored
+  Urdu. Urdu 42:51 appears garbled and needs comparison with the archive.
+- Az-Zukhruf Urdu 43:36 is unclear, and 43:79–80 crosses ayah boundaries;
+  Roman 43:79–80 is provisionally realigned. Check against the original source.
+- Ad-Dukhan 44:24, Al-Jathiyah 45:7, Al-Ahqaf 46:24 and Al-Fath 48:10
+  contain apparent Urdu transcription errors or incomplete source rows. Urdu
+  46:19–20 crosses ayah boundaries; the Roman has been realigned.
+- Al-Hujurat Roman 49:1 was missing and 49:2–11 shifted; 49:12 was split
+  across two records. Roman 49:1 was transcribed from the stored Urdu, and
+  the remaining Roman was rejoined and realigned.
+- Qaf Roman 50:1–17 contained Al-Hujurat text and 50:18–45 was largely
+  unreadable. All Roman rows were newly transcribed from stored Urdu and are
+  flagged for review. Urdu 50:1 omits the opening letter and 50:11 appears
+  to contain a typo; the Roman includes provisional corrections.
 - Keep the user-supplied correction to 9:129 intact. Preserve ayah IDs and
   source attribution. Do not mark text as user-verified without user review.

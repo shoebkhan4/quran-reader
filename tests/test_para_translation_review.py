@@ -294,3 +294,28 @@ class ParaTranslationReviewTest(unittest.TestCase):
         self.assertEqual(records['34:54']['review_status'], 'roman_transliteration_review_required')
         self.assertNotIn('rozi deta', records['34:23']['roman_urdu'].lower())
         self.assertNotIn('tang jagah', records['38:60']['roman_urdu'].lower())
+
+    def test_roman_alignment_from_fussilat_through_qaf(self):
+        records = {}
+        for juz in (24, 25, 26):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse for verse in document['verses']})
+        for verse_id, phrase in {
+            '41:19': 'aglon ko rokenge', '41:20': 'jab wahan',
+            '41:25': 'bhala kar dikhaya', '42:3': 'tum se aglon',
+            '42:4': 'aasman mein', '42:12': 'kunjiyan',
+            '42:13': 'nooh ko', '42:52': 'jaan-fiza',
+            '42:53': 'allah ki raah', '43:79': 'pakka karne',
+            '43:80': 'aahista baat', '46:19': 'zulm na hoga',
+            '46:20': 'jis din kaafir', '49:1': 'aage na badho',
+            '49:2': 'aawazen oonchi', '49:11': 'auratein auraton se',
+            '49:12': 'gheebat na karo', '49:13': 'ek mard aur ek aurat',
+            '50:1': 'qaaf', '50:17': 'do lene wale',
+            '50:18': 'muhafiz taiyaar', '50:45': 'quran se naseehat',
+        }.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+        for verse_id in ('42:53', '49:1', '50:1', '50:17', '50:45'):
+            self.assertEqual(records[verse_id]['review_status'], 'roman_transliteration_review_required')
+        self.assertNotIn('aawazen oonchi', records['49:1']['roman_urdu'].lower())
+        self.assertNotIn('musalman musalman bhai', records['50:10']['roman_urdu'].lower())
