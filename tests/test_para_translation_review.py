@@ -22,6 +22,23 @@ EXPECTED = {
 
 
 class ParaTranslationReviewTest(unittest.TestCase):
+    def test_roman_boundaries_from_al_qamar_to_al_jumuah(self):
+        records = {}
+        for juz in (27, 28):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse for verse in document['verses']})
+        for verse_id, phrase in {
+            '54:1': 'shaq ho gaya chaand', '54:2': 'koi nishani',
+            '54:54': 'baagon aur nahr', '54:55': 'sach ki majlis',
+            '56:36': 'banaya kunwaariyan', '56:37': 'apne shauhar par pyaariyan',
+            '62:10': 'zameen mein phail jao', '62:11': 'koi tijarat ya khel',
+        }.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+        self.assertEqual(records['54:1']['review_status'], 'roman_transliteration_review_required')
+        self.assertNotIn('tijarat ya khel', records['62:10']['roman_urdu'].lower())
+        self.assertNotIn('apne shauhar', records['56:36']['roman_urdu'].lower())
+
     def test_uploaded_para_records_are_complete_and_aligned(self):
         for juz, (count, first_id, last_id) in EXPECTED.items():
             document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))

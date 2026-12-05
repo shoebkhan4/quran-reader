@@ -1,7 +1,7 @@
 # Roman Urdu spelling review
 
 The project owner requested a verse-by-verse review of Roman Urdu against the
-stored Urdu, starting from the beginning. The first pass through Surah 50 is
+stored Urdu, starting from the beginning. The first pass through Surah 70 is
 available for the owner to review; it remains provisional, and the
 discrepancies listed below still require verification against the source.
 
@@ -21,8 +21,15 @@ discrepancies listed below still require verification against the source.
   Az-Zumar 39:1–39:75, Ghafir 40:1–40:85, Fussilat 41:1–41:54,
   Ash-Shura 42:1–42:53, Az-Zukhruf 43:1–43:89, Ad-Dukhan 44:1–44:59,
   Al-Jathiyah 45:1–45:37, Al-Ahqaf 46:1–46:35, Muhammad 47:1–47:38,
-  Al-Fath 48:1–48:29, Al-Hujurat 49:1–49:18, and Qaf 50:1–50:45.
-- Next: Adh-Dhariyat 51:1. The first pass is an editorial spelling and wording
+  Al-Fath 48:1–48:29, Al-Hujurat 49:1–49:18, Qaf 50:1–50:45,
+  Adh-Dhariyat 51:1–51:60, At-Tur 52:1–52:49, An-Najm 53:1–53:62,
+  Al-Qamar 54:1–54:55, Ar-Rahman 55:1–55:78, Al-Waqi'ah 56:1–56:96,
+  Al-Hadid 57:1–57:29, Al-Mujadilah 58:1–58:22, Al-Hashr 59:1–59:24,
+  Al-Mumtahanah 60:1–60:13, As-Saff 61:1–61:14, Al-Jumu'ah 62:1–62:11,
+  Al-Munafiqun 63:1–63:11, At-Taghabun 64:1–64:18, At-Talaq 65:1–65:12,
+  At-Tahrim 66:1–66:12, Al-Mulk 67:1–67:30, Al-Qalam 68:1–68:52,
+  Al-Haqqah 69:1–69:52, and Al-Ma'arij 70:1–70:44.
+- Next: Nuh 71:1. The first pass is an editorial spelling and wording
   check, not independent scholarly verification; the source discrepancies
   below need resolution before claiming all ayat are verified.
 - Some stored Urdu rows appear incomplete or contain apparent transcription
@@ -155,5 +162,14 @@ discrepancies listed below still require verification against the source.
   unreadable. All Roman rows were newly transcribed from stored Urdu and are
   flagged for review. Urdu 50:1 omits the opening letter and 50:11 appears
   to contain a typo; the Roman includes provisional corrections.
+- Al-Qamar Roman 54:1 was missing and 54:2–55 contained the previous ayah.
+  The draft transcribes 54:1 from stored Urdu and realigns the remaining rows.
+  Urdu 54:25 appears incomplete and requires comparison with the source.
+- Al-Waqi'ah Urdu 56:36 includes part of 56:37; the Roman follows the indexed
+  ayah boundaries. Al-Jumu'ah Roman 62:10 included 62:11; the entries have
+  been separated. Urdu 62:11 has a phrase that needs source comparison.
+- Compare stored Urdu 51:23, 52:18, 57:11, 59:7, 68:26 and 70:14 with the
+  archive: they appear to contain missing or incorrect wording. Roman 52:18
+  and 57:11 include provisional corrections; these are not source-verified.
 - Keep the user-supplied correction to 9:129 intact. Preserve ayah IDs and
   source attribution. Do not mark text as user-verified without user review.
