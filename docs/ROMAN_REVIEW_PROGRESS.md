@@ -5,9 +5,9 @@ stored Urdu, starting from the beginning. The first pass through Surah 114 is
 available for the owner to review; it remains provisional, and the
 discrepancies listed below still require verification against the source.
 
-- Second editorial comparison pass: Al-Fatiha 1:1 through Al-Ma'arij
-  70:44. Next: Nuh 71:1. This is a further reading and spelling
-  check, not scholarly certification or a guarantee that no errors remain.
+- Second editorial comparison pass: Al-Fatiha 1:1 through An-Nas 114:6.
+  This is a further reading and spelling check, not scholarly certification
+  or a guarantee that no errors remain. Source questions below remain open.
 - In Al-Baqarah, Urdu 2:3 was missing "raah"; 2:57 had the opening of
   2:58 attached in Urdu and Roman. The missing word was restored and both
   translations were realigned. Urdu 2:69 had an incomplete word and Roman
@@ -231,12 +231,18 @@ discrepancies listed below still require verification against the source.
   https://www.themuhaqiq.com/quran/68-al-qalam/ and
   https://www.themuhaqiq.com/quran/70-al-maaarij/ . The second pass also
   aligned the Urdu and Roman boundary at 70:16–17 with the Arabic.
-- Stored Urdu 72:10, 73:3, 73:20, 75:8, 75:23, 76:2, 76:26, 83:24,
-  77:5, 85:8, 87:1, 91:9, 92:13 and 113:5 appears incomplete, mistyped or unclear.
-  Roman includes provisional corrections where the intended wording seemed
-  clear, but these entries still need comparison with the source archive.
-- Al-Qiyamah 75:15–16, Al-Mursalat 77:32–33 and At-Takwir 81:20–21 had phrases across the wrong
-  ayah boundary. Al-Buruj 85:6 combined 85:7, shifting Roman rows through
+- The second pass corrected apparent omissions and mistakes in the stored Urdu
+  and Roman at 72:10, 73:3, 73:20, 75:8, 75:23, 76:2, 76:26, 77:5,
+  83:24, 85:8, 87:1, 91:9 and 92:13. Compare the edits with the original
+  archive; separately indexed references include
+  https://alqurankarim.net/ur/surah-al-jin/ayat-10/translation/tafsir,
+  https://alqurankarim.net/ur/surah-al-muzzammil/ayat-20/translation/tafsir
+  and https://www.themuhaqiq.com/quran/83-al-mutaffifin/ . At 113:5 the
+  unusual existing wording also appears in an indexed Kanzul Iman edition:
+  https://www.dawateislami.net/quran/surah-al-falaq/ayat-5/translation-2/tafseer .
+- Al-Qiyamah 75:15–16, Al-Mursalat 77:32–33 and At-Takwir 81:20–21
+  had phrases across the wrong ayah boundary; the Urdu and Roman are now
+  aligned. Al-Buruj 85:6 combined 85:7, shifting Roman rows through
   85:21; the draft separates and realigns them and transcribes 85:22 from
   stored Urdu. Al-Alaq 96:2–3 and At-Takathur 102:1–8 also had boundary or
   alignment problems; the Roman entries have been separated and realigned.
