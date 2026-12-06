@@ -433,3 +433,43 @@ class ParaTranslationReviewTest(unittest.TestCase):
         self.assertIn('batane walon mein se', records['19:58']['roman_urdu'])
         self.assertIn('ghutnon ke bal', records['19:68']['roman_urdu'])
         self.assertIn('ko poojta hai', records['19:42']['roman_urdu'])
+
+    def test_second_pass_through_ar_rum_repairs_source_text(self):
+        records = {}
+        for juz in range(16, 22):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse for verse in document['verses']})
+        for verse_id, urdu, roman in (
+            ('20:70', 'سب جادوگر سجدے', 'sab jadoogar sajde'),
+            ('20:86', 'وعدہ نہ کیا تھا', 'waada na kiya tha'),
+            ('22:13', 'پوجتے ہیں', 'poojte hain'),
+            ('22:35', 'سہنے والے', 'sehne wale'),
+            ('23:14', 'بہتر بنانے والا', 'behtar banane wala'),
+            ('23:16', 'قیامت کے دن اٹھائے', 'qayamat ke din uthaye'),
+            ('26:14', 'قتل کر دیں', 'qatl kar dein'),
+            ('26:46', 'گرے جادوگر', 'gire jaadugar'),
+            ('27:65', 'غیب نہیں جانتے', 'ghaib nahi jaante'),
+            ('28:50', 'ہدایت نہیں فرماتا', 'hidaayat nahi farmaata'),
+            ('28:82', 'احسان نہ فرماتا', 'ehsaan na farmaata'),
+            ('30:3', 'مغلوبی کے بعد', 'maghloobi ke baad'),
+            ('30:43', 'اللہ کی طرف سے', 'Allah ki taraf se'),
+        ):
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(urdu, records[verse_id]['urdu'])
+                self.assertIn(roman, records[verse_id]['roman_urdu'])
+        self.assertNotIn('سبحان اللہ کیا عجیب حال', records['20:70']['urdu'])
+        self.assertNotIn('(ف۹۱۲', records['22:5']['urdu'])
+        self.assertIn('پھر گوشت کی بوٹی', records['22:5']['urdu'])
+        self.assertIn('حق کو چھوڑے ہوئے', records['23:67']['urdu'])
+        self.assertNotIn('حق کو چھوڑے ہوئے', records['23:68']['urdu'])
+        self.assertNotIn('مرد جھوٹا ہے', records['24:9']['urdu'])
+        self.assertIn('تمہارا پردہ کھول دیتا', records['24:10']['urdu'])
+        self.assertNotIn('تمہارا پردہ کھول دیتا', records['24:11']['urdu'])
+        self.assertIn('تم اس کا مزہ چکھتے', records['24:20']['urdu'])
+        self.assertNotIn('تم اس کا مزہ چکھتے', records['24:21']['urdu'])
+        self.assertNotIn('(ف۹۱٦', records['25:7']['urdu'])
+        self.assertIn('کوئی فرشتہ', records['25:7']['urdu'])
+        self.assertEqual(records['25:70']['urdu'].count('اور اچھا کام کرے'), 1)
+        self.assertIn('تو وہ بھٹک رہے ہیں', records['27:4']['urdu'])
+        self.assertNotIn('تو وہ بھٹک رہے ہیں', records['27:5']['urdu'])
+        self.assertNotEqual(records['27:65']['urdu'], records['27:66']['urdu'])

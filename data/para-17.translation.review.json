@@ -81,8 +81,8 @@
       "id": "21:10",
       "surah": 21,
       "ayah": 10,
-      "urdu": "بیشک ہم سے تمہاری طرف (ف۲۰) ایک کتاب اتاری جس میں تمہاری ناموری ہے (ف۲۱) تو کیا تمہیں عقل نہیں (ف۲۲)",
-      "roman_urdu": "Beshak hum se tumhari taraf ek kitaab utaari jis mein tumhari naamwari hai to kya tumhein aqal nahi",
+      "urdu": "بیشک ہم نے تمہاری طرف (ف۲۰) ایک کتاب اتاری جس میں تمہاری ناموری ہے (ف۲۱) تو کیا تمہیں عقل نہیں (ف۲۲)",
+      "roman_urdu": "Beshak hum ne tumhari taraf ek kitaab utaari jis mein tumhari naamwari hai to kya tumhein aqal nahi",
       "review_status": "source_roman_review_required"
     },
     {
@@ -202,7 +202,7 @@
       "surah": 21,
       "ayah": 25,
       "urdu": "اور ہم نے تم سے پہلے کوئی رسول نہ بھیجا مگر یہ کہ ہم اس کی طرف وحی فرماتے کہ میرے سوا کوئی معبود نہیں تو مجھی کو پوجو،",
-      "roman_urdu": "Aur humne tum se pehle koi rasool na bheja magar yeh ke hum is ki taraf wahi karte ke mere siwa koi maabood nahi to mujhi ko poojho,",
+      "roman_urdu": "Aur humne tum se pehle koi rasool na bheja magar yeh ke hum is ki taraf wahi karte ke mere siwa koi maabood nahi to mujhi ko poojo,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -265,7 +265,7 @@
       "id": "21:33",
       "surah": 21,
       "ayah": 33,
-      "urdu": "اور وہی ہے جس نے بنائے رات (ف٦۳) اور دن (ف٦٤) اور سورج اور چاند ہر ایک ایک گھیرے میں پیر رہا ہے (ف٦۵)",
+      "urdu": "اور وہی ہے جس نے بنائے رات (ف٦۳) اور دن (ف٦٤) اور سورج اور چاند ہر ایک ایک گھیرے میں تیر رہا ہے (ف٦۵)",
       "roman_urdu": "Aur wahi hai jisne banaye raat aur din aur sooraj aur chaand har ek ek ghere mein tair raha hai",
       "review_status": "source_roman_review_required"
     },
@@ -313,7 +313,7 @@
       "id": "21:39",
       "surah": 21,
       "ayah": 39,
-      "urdu": "کسی طرح جانتے کافر اس وقت کو جب نہ روک سکیں گے اپنے مونہوں سے آگے (ف۷٦) اور نہ اپنی پیٹھوں سے اور نہ ان کی مدد ہو (ف۷۷)",
+      "urdu": "کسی طرح جانتے کافر اس وقت کو جب نہ روک سکیں گے اپنے مونہوں سے آگ (ف۷٦) اور نہ اپنی پیٹھوں سے اور نہ ان کی مدد ہو (ف۷۷)",
       "roman_urdu": "Kisi tarah jaante kafir us waqt ko jab na rok sakein apne munhon se aag aur na apni peethon se aur na unki madad ho",
       "review_status": "source_roman_review_required"
     },
@@ -506,15 +506,15 @@
       "surah": 21,
       "ayah": 63,
       "urdu": "فرمایا بلکہ ان کے اس بڑے نے کیا ہوگا (ف۱۱٤) تو ان سے پوچھو اگر بولتے ہوں (ف۱۱۵)",
-      "roman_urdu": "Farmaya balki unke is bade ne kiya hoga to un se poocho agar bolte ho",
+      "roman_urdu": "Farmaya balki unke is bade ne kiya hoga to un se poocho agar bolte hon",
       "review_status": "source_roman_review_required"
     },
     {
       "id": "21:64",
       "surah": 21,
       "ayah": 64,
-      "urdu": "تو اپنے جی کی طرف پلٹے (ف۱۱٦) اور بولے بیشک تمہیں ستمگار ہو (ف۱۱۷)",
-      "roman_urdu": "To apne jee ki taraf palte aur bole beshak tumhein sitamgar ho",
+      "urdu": "تو اپنے جی کی طرف پلٹے (ف۱۱٦) اور بولے بیشک تم ہی ستمگار ہو (ف۱۱۷)",
+      "roman_urdu": "To apne jee ki taraf palte aur bole beshak tum hi sitamgar ho",
       "review_status": "source_roman_review_required"
     },
     {
@@ -530,7 +530,7 @@
       "surah": 21,
       "ayah": 66,
       "urdu": "کہا تو کیا اللہ کے سوا ایسے کو پوجتے ہو جو نہ تمہیں نفع دے (ف۱۲۰) اور نہ نقصان پہنچائے (ف۱۲۱)",
-      "roman_urdu": "Kaha to kya Allah ke siwa aise ko poojte ho jo na tumhein nafa de aur na nuqsan pohchaaye",
+      "roman_urdu": "Kaha to kya Allah ke siwa aise ko poojte ho jo na tumhein nafa de aur na nuqsan pahunchaaye",
       "review_status": "source_roman_review_required"
     },
     {
@@ -545,7 +545,7 @@
       "id": "21:68",
       "surah": 21,
       "ayah": 68,
-      "urdu": "بولے ان کو جلادو اور اپنے خداؤں کی مدد کروں اگر تمہیں کرنا ہے (ف۱۲۳)",
+      "urdu": "بولے ان کو جلادو اور اپنے خداؤں کی مدد کرو اگر تمہیں کرنا ہے (ف۱۲۳)",
       "roman_urdu": "Bole un ko jala do aur apne khudaon ki madad karo agar tumhein karna hai",
       "review_status": "source_roman_review_required"
     },
@@ -570,7 +570,7 @@
       "surah": 21,
       "ayah": 71,
       "urdu": "اور ہم اسے اور لوط کو (ف۱۲٦) نجات بخشی (ف۱۲۷) اس زمین کی طرف (ف۱۲۸) جس میں ہم نے جہاں والوں کے لیے برکت رکھی (ف۱۲۹)",
-      "roman_urdu": "Aur hum use aur Lut ko najat bakhshi is zameen ki taraf jis mein humne jahan walon ke liye barkat rakhi",
+      "roman_urdu": "Aur hum ne use aur Lut ko najat bakhshi is zameen ki taraf jis mein humne jahan walon ke liye barkat rakhi",
       "review_status": "source_roman_review_required"
     },
     {
@@ -666,14 +666,14 @@
       "surah": 21,
       "ayah": 83,
       "urdu": "اور ایوب کو (یاد کرو) جب اس نے اپنے رب کو پکارا (ف۱٤٤) کہ مجھے تکلیف پہنچی اور تو سب مہر والوں سے بڑھ کر مہر والا ہے،",
-      "roman_urdu": "Aur Ayyub ko (yaad karo) jab usne apne Rab ko pukara ke mujhe takleef pohanchi aur tu sab mehr walon se barh kar mehr wala hai,",
+      "roman_urdu": "Aur Ayyub ko (yaad karo) jab usne apne Rab ko pukara ke mujhe takleef pahunchi aur tu sab mehr walon se barh kar mehr wala hai,",
       "review_status": "source_roman_review_required"
     },
     {
       "id": "21:84",
       "surah": 21,
       "ayah": 84,
-      "urdu": "تو ہم نے اس کی دعا سن لی تو ہم نے دور کردی جو تکلیف اسے تھی (ف۱٤۵) اور ہم نے اسے اس کے گھر والے اور ان کے ساتھ اتنے ہی اور عطا کیے (ف۱٤٦) اپنے پاس سے رحمت فرما کر اور بندی والوں کے لیے نصیحت (ف۱٤۷)",
+      "urdu": "تو ہم نے اس کی دعا سن لی تو ہم نے دور کردی جو تکلیف اسے تھی (ف۱٤۵) اور ہم نے اسے اس کے گھر والے اور ان کے ساتھ اتنے ہی اور عطا کیے (ف۱٤٦) اپنے پاس سے رحمت فرما کر اور بندگی والوں کے لیے نصیحت (ف۱٤۷)",
       "roman_urdu": "To humne uski dua sun li to humne door kar di jo takleef use thi aur humne use uske ghar wale aur unke saath utne hi aur ata kiye apne paas se rehmat farma kar aur bandagi walon ke liye naseehat",
       "review_status": "source_roman_review_required"
     },
@@ -698,14 +698,14 @@
       "surah": 21,
       "ayah": 87,
       "urdu": "اور ذوالنون، کو (یاد کرو) (ف۱٤۹) جب چلا غصہ میں بھرا (ف۱۵۰) تو گمان کیا کہ ہم اس پر تنگی نہ کریں گے (ف۱۵۱) تو اندھیریوں میں پکارا (ف۱۵۲) کوئی معبود نہیں سوا تیرے پاکی ہے تجھ کو، بیشک مجھ سے بےجا ہوا (ف۱۵۳)",
-      "roman_urdu": "Aur Zul-Nun ko (yaad karo) jab chala gussa mein bhara to gumaan kiya ke hum us par tangi na karein to andheriyon mein pukara koi maabood nahi siwa tere paaki hai tujhe, beshak mujh se be ja hua",
+      "roman_urdu": "Aur Zul-Nun ko (yaad karo) jab chala gussa mein bhara to gumaan kiya ke hum us par tangi na karenge to andheriyon mein pukara koi maabood nahi siwa tere paaki hai tujhe, beshak mujh se be ja hua",
       "review_status": "source_roman_review_required"
     },
     {
       "id": "21:88",
       "surah": 21,
       "ayah": 88,
-      "urdu": "تو ہم نے اس کی پکار سن لی اور سے غم سے نجات بخشی (ف۱۵٤) اور ایسی ہی نجات دیں گے مسلمانوں کو (ف۱۵۵)",
+      "urdu": "تو ہم نے اس کی پکار سن لی اور اسے غم سے نجات بخشی (ف۱۵٤) اور ایسی ہی نجات دیں گے مسلمانوں کو (ف۱۵۵)",
       "roman_urdu": "To humne uski pukar sun li aur use gham se najat bakhshi aur aisi hi najat denge Musalmanon ko",
       "review_status": "source_roman_review_required"
     },
@@ -713,8 +713,8 @@
       "id": "21:89",
       "surah": 21,
       "ayah": 89,
-      "urdu": "اور زکریا کو جب اس نے اپنے رب کو پکارا ، اے میرے رب مجھے اکیلا نہ چھوڑ (ف۱۵٦) اور تو سب سے بہتر اور وارث (ف۱۵۷)",
-      "roman_urdu": "Aur Zakariya ko jab usne apne Rab ko pukara, aye mere Rab mujhe akela na chhod aur tu sab se behtar aur waaris",
+      "urdu": "اور زکریا کو جب اس نے اپنے رب کو پکارا ، اے میرے رب مجھے اکیلا نہ چھوڑ (ف۱۵٦) اور تو سب سے بہتر وارث (ف۱۵۷)",
+      "roman_urdu": "Aur Zakariya ko jab usne apne Rab ko pukara, aye mere Rab mujhe akela na chhod aur tu sab se behtar waaris",
       "review_status": "source_roman_review_required"
     },
     {
@@ -729,7 +729,7 @@
       "id": "21:91",
       "surah": 21,
       "ayah": 91,
-      "urdu": "اور اس عورت کو اس نے اپنی پارسائی نگاہ رکھی (ف۱٦۱) تو ہم نے اس میں اپنی روح پھونکی (ف۱٦۲) اور اسے اور اس کے بیٹے کو سارے جہاں کے لیے نشانی بنایا (ف۱٦۳)",
+      "urdu": "اور اس عورت کو جس نے اپنی پارسائی نگاہ رکھی (ف۱٦۱) تو ہم نے اس میں اپنی روح پھونکی (ف۱٦۲) اور اسے اور اس کے بیٹے کو سارے جہاں کے لیے نشانی بنایا (ف۱٦۳)",
       "roman_urdu": "Aur us aurat ko jis ne apni paarsai ki nigaah rakhi to humne us mein apni rooh phoonki aur use aur uske bete ko saare jahan ke liye nishani banaya",
       "review_status": "source_roman_review_required"
     },
@@ -809,7 +809,7 @@
       "id": "21:101",
       "surah": 21,
       "ayah": 101,
-      "urdu": "بیشک وہ جن کے لیے ہمارا وعدہ بھلائی کا ہوچکا وہ جنہم سے دور رکھے گئے ہیں (ف۱۸۰)",
+      "urdu": "بیشک وہ جن کے لیے ہمارا وعدہ بھلائی کا ہوچکا وہ جہنم سے دور رکھے گئے ہیں (ف۱۸۰)",
       "roman_urdu": "Beshak woh jin ke liye humara wada bhalaai ka ho chuka woh jahannum se door rakhe gaye hain",
       "review_status": "source_roman_review_required"
     },
@@ -914,7 +914,7 @@
       "surah": 22,
       "ayah": 2,
       "urdu": "جس دن تم اسے دیکھو گے ہر دودھ پلانے والی (ف٤) اپنے دودھ پیتے کو بھول جائے گی اور ہر گابھ (ف۵) اپنا گابھ ڈال دے گی (ف٦) اور تو لوگوں کو دیکھے گا جیسے نشہ میں ہیں اور نشہ میں نہ ہوں گے (ف۷) مگر ہے یہ کہ اللہ کی مار کڑی ہے،",
-      "roman_urdu": "Jis din tum use dekho ge, har doodh pilane wali apne doodh peete ko bhool jaayegi aur har gaabh apna gaabh daal degi aur tum logo ko dekho ge jaise nasha mein hain aur nasha mein na honge magar hai ye ke Allah ki maar kadi hai,",
+      "roman_urdu": "Jis din tum use dekho ge, har doodh pilane wali apne doodh peete ko bhool jaayegi aur har gaabh apna gaabh daal degi aur tu logon ko dekho ge jaise nasha mein hain aur nasha mein na honge magar hai ye ke Allah ki maar kadi hai,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -937,7 +937,7 @@
       "id": "22:5",
       "surah": 22,
       "ayah": 5,
-      "urdu": "اے لوگو! اگر تمہیں قیامت کے دن جینے میں کچھ شک ہو تو یہ غور کرو کہ ہم نے تمہیں پیدا کیا مٹی سے (ف۱۰) پھر پانی کی بوند سے (ف۱۱) پھر خون کی پھٹک سے (ف۹۱۲ پھر گوشت کی بوٹی سے نقشہ بنی اور بےبنی (ف۱۳) تاکہ ہم تمہارے لیے اپنی نشانیاں ظاہر فرمائیں (ف۱٤) اور ہم ٹھہرائے رکھتے ہیں ماؤں کے پیٹ میں جسے چاہیں ایک مقرر میعاد تک (ف۱۵) پھر تمہیں نکالتے ہیں بچہ پھر (ف۱٦) اس لیے کہ تم اپنی جوانی کو پہنچو (ف ۱۷) اور تم میں کوئی پہلے ہی مرجاتا ہے اور کوئی سب میں نکمی عمر تک ڈالا جاتا ہے (ف۱۸) کہ جاننے کے بعد کچھ نہ جانے (ف۱۹) اور تو زمین کو دیکھے مرجھائی ہوئی (ف۲۰) پھر جب ہم نے اس پر پانی اتارا ترو تازہ ہوئی اور ابھر آئی اور ہر رونق دار جوڑا (ف۲۱) اُگا لائی (ف۲۲)",
+      "urdu": "اے لوگو! اگر تمہیں قیامت کے دن جینے میں کچھ شک ہو تو یہ غور کرو کہ ہم نے تمہیں پیدا کیا مٹی سے (ف۱۰) پھر پانی کی بوند سے (ف۱۱) پھر خون کی پھٹک سے (ف۱۲) پھر گوشت کی بوٹی سے نقشہ بنی اور بےبنی (ف۱۳) تاکہ ہم تمہارے لیے اپنی نشانیاں ظاہر فرمائیں (ف۱٤) اور ہم ٹھہرائے رکھتے ہیں ماؤں کے پیٹ میں جسے چاہیں ایک مقرر میعاد تک (ف۱۵) پھر تمہیں نکالتے ہیں بچہ پھر (ف۱٦) اس لیے کہ تم اپنی جوانی کو پہنچو (ف ۱۷) اور تم میں کوئی پہلے ہی مرجاتا ہے اور کوئی سب میں نکمی عمر تک ڈالا جاتا ہے (ف۱۸) کہ جاننے کے بعد کچھ نہ جانے (ف۱۹) اور تو زمین کو دیکھے مرجھائی ہوئی (ف۲۰) پھر جب ہم نے اس پر پانی اتارا ترو تازہ ہوئی اور ابھر آئی اور ہر رونق دار جوڑا (ف۲۱) اُگا لائی (ف۲۲)",
       "roman_urdu": "Ae logo! Agar tumhein Qayamat ke din jeene mein kuch shakk ho to ye ghor karo ke hum ne tumhein paida kiya mitti se, phir paani ki boond se, phir khoon ki phitak se, phir gosht ki booti se, naqsha bani aur be bani, taake hum tumhare liye apni nishaniyan zahir farmaayein aur hum thaharae rakhte hain maaon ke pait mein jise chahein ek muqarrar miyaad tak, phir tumhein nikalte hain bacha, phir is liye ke tum apni jawani ko pahuncho aur tum mein koi pehle hi mar jaata hai aur koi sab mein nikammi umr tak dala jaata hai ke jaan-ne ke baad kuch na jaane, aur tum zameen ko dekho, murjhayi hui, phir jab hum ne is par paani utara to tar o tazah hui aur ubhar aayi, aur har ronaq daar joda uga lai,",
       "review_status": "source_roman_review_required"
     },
@@ -994,15 +994,15 @@
       "surah": 22,
       "ayah": 12,
       "urdu": "اللہ کے سوا ایسے کو پوجتے ہیں جو ان کا برا بھلا کچھ نہ کرے (ف۳۵) یہی ہے دور کی گمراہی،",
-      "roman_urdu": "Allah ke siwa aise ko poojhte hain jo unka bura bhala kuch na kare, yehi hai door ki gumraahi,",
+      "roman_urdu": "Allah ke siwa aise ko poojte hain jo unka bura bhala kuch na kare, yehi hai door ki gumraahi,",
       "review_status": "source_roman_review_required"
     },
     {
       "id": "22:13",
       "surah": 22,
       "ayah": 13,
-      "urdu": "ایسے کو پوجتے نہیں جس کے نفع سے (ف۳٦) نقصان کی توقع زیادہ ہے (ف۳۷) بیشک (ف۳۸) کیا ہی برا مولیٰ اور بیشک کیا ہی برا رفیق،",
-      "roman_urdu": "Aise ko poojhte nahi jis ke nafa se nuqsan ki tawakku zyada hai, beshak kya hi bura maula aur beshak kya hi bura rafiq,",
+      "urdu": "ایسے کو پوجتے ہیں جس کے نفع سے (ف۳٦) نقصان کی توقع زیادہ ہے (ف۳۷) بیشک (ف۳۸) کیا ہی برا مولیٰ اور بیشک کیا ہی برا رفیق،",
+      "roman_urdu": "Aise ko poojte hain jis ke nafa se nuqsan ki tawakku zyada hai, beshak kya hi bura maula aur beshak kya hi bura rafiq,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1058,7 +1058,7 @@
       "surah": 22,
       "ayah": 20,
       "urdu": "جس سے گل جائے گا جو کچھ ان کے پیٹوں میں ہے اور ان کی کھالیں (ف۵٤)",
-      "roman_urdu": "Jis se gal jaayega jo kuch unke peeton mein hai aur unki khaalain,",
+      "roman_urdu": "Jis se gal jaayega jo kuch unke peton mein hai aur unki khaalain,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1177,8 +1177,8 @@
       "id": "22:35",
       "surah": 22,
       "ayah": 35,
-      "urdu": "کہ جب اللہ کا ذکر ہوتا ہے ان کے دل ڈرنے لگتے ہیں (ف۹۱) اور جو افتاد پڑے اس کے سنے والے اور نماز برپا رکھنے والے اور ہمارے دیے سے خرچ کرتے ہیں (ف۹۲)",
-      "roman_urdu": "Ke jab Allah ka zikr hota hai, unke dil darne lagte hain, aur jo iftad pade, us ke sune wale aur namaz barpa rakhne wale aur humare diye se kharch karte hain,",
+      "urdu": "کہ جب اللہ کا ذکر ہوتا ہے ان کے دل ڈرنے لگتے ہیں (ف۹۱) اور جو افتاد پڑے اس کے سہنے والے اور نماز برپا رکھنے والے اور ہمارے دیے سے خرچ کرتے ہیں (ف۹۲)",
+      "roman_urdu": "Ke jab Allah ka zikr hota hai, unke dil darne lagte hain, aur jo iftad pade, us ke sehne wale aur namaz barpa rakhne wale aur humare diye se kharch karte hain,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1193,8 +1193,8 @@
       "id": "22:37",
       "surah": 22,
       "ayah": 37,
-      "urdu": "اللہ کو ہرگز نہ ان کے گوشت پہنچتے ہیں نہ ان کے خون ہاں تمہاری پرہیزگاری اس تک باریاب ہوتی ہے (ف۹۹) یونہی ان کو تمہارے پس میں کردیا کہ تم اللہ کی بڑائی بولو اس پر کہ تم کو ہدایت فرمائی، اور اے محبوب! خوشخبری سناؤ نیکی والوں کو (ف۱۰۰)",
-      "roman_urdu": "Allah ko har guz na unke gosht pahunchte hain, na unke khoon, haan tumhari parhezgaari is tak baariyaab hoti hai, yunhi un ko tumhare pas mein kar diya ke tum Allah ki barhai bolo, is par ke tum ko hidaayat farmaai, aur ae mehboob! Khushkhabri sunao neki walon ko,",
+      "urdu": "اللہ کو ہرگز نہ ان کے گوشت پہنچتے ہیں نہ ان کے خون ہاں تمہاری پرہیزگاری اس تک باریاب ہوتی ہے (ف۹۹) یونہی ان کو تمہارے بس میں کردیا کہ تم اللہ کی بڑائی بولو اس پر کہ تم کو ہدایت فرمائی، اور اے محبوب! خوشخبری سناؤ نیکی والوں کو (ف۱۰۰)",
+      "roman_urdu": "Allah ko har guz na unke gosht pahunchte hain, na unke khoon, haan tumhari parhezgaari is tak baariyaab hoti hai, yunhi un ko tumhare bas mein kar diya ke tum Allah ki badaai bolo, is par ke tum ko hidaayat farmaai, aur ae mehboob! Khushkhabri sunao neki walon ko,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1250,7 +1250,7 @@
       "surah": 22,
       "ayah": 44,
       "urdu": "اور مدین والے (ف۱۱۷) اور موسیٰ کی تکذیب ہوئی (ف۱۱۸) تو میں نے کافروں کو ڈھیل دی (ف۱۱۹) پھر انھیں پکڑا (ف۱۲۰) تو کیسا ہوا میرا عذاب (ف۱۲۱)",
-      "roman_urdu": "Aur Madain wale aur Musa ki takzeeb hui, to maine kafiron ko dheel di, phir unhein pakda to kaisa hua mera azaab,",
+      "roman_urdu": "Aur Madyan wale aur Musa ki takzeeb hui, to maine kafiron ko dheel di, phir unhein pakda to kaisa hua mera azaab,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1378,7 +1378,7 @@
       "surah": 22,
       "ayah": 60,
       "urdu": "بات یہ ہے اور جو بدلہ لے (ف۱۵۵) جیسی تکلیف پہنچائی گئی تھی پھر اس پر زیادتی کی جائے (ف۱۵٦) تو بیشک اللہ اس کی مدد فرمائے گا (ف۱۵۷) بیشک اللہ معاف کرنے والا بخشنے والا ہے،",
-      "roman_urdu": "Baat ye hai, aur jo badla le, jaisi takleef pohanchai gayi thi, phir is par ziyadti ki jaaye, to beshak Allah is ki madad farmaayega, beshak Allah maaf karne wala, bakhshne wala hai,",
+      "roman_urdu": "Baat ye hai, aur jo badla le, jaisi takleef pahunchai gayi thi, phir is par ziyadti ki jaaye, to beshak Allah is ki madad farmaayega, beshak Allah maaf karne wala, bakhshne wala hai,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1466,7 +1466,7 @@
       "surah": 22,
       "ayah": 71,
       "urdu": "اور اللہ کے سوا ایسوں کو پوجتے ہیں (ف۱۷۹) جن کی کوئی سند اس نے نہ اتاری اور ایسوں کو جن کا خود انھیں کچھ علم نہیں (ف۱۸۰) اور ستمگاروں کا (ف۱۸۱) کوئی مددگار نہیں (ف۱۸۲)",
-      "roman_urdu": "Aur Allah ke siwa aise ko poojhte hain jinki koi sanad us ne na utari, aur aise ko jinka khud unhein kuch ilm nahi, aur sitamgaaron ka koi madadgar nahi,",
+      "roman_urdu": "Aur Allah ke siwa aise ko poojte hain jinki koi sanad us ne na utari, aur aise ko jinka khud unhein kuch ilm nahi, aur sitamgaaron ka koi madadgar nahi,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1474,7 +1474,7 @@
       "surah": 22,
       "ayah": 72,
       "urdu": "اور جب ان پر ہماری روشن آیتیں پڑھی جائیں (۱۸۳) تو تم ان کے چہروں پر بگڑنے کے آثار دیکھو گے جنہوں نے کفر کیا، قریب ہے کہ لپٹ پڑیں ان کو جو ہماری آیتیں ان پر پڑھتے ہیں، تم فرمادو کیا میں تمہیں بتادوں جو تمہارے اس حال سے بھی (ف۱۸٤) بدتر ہے وہ آگ ہے، اللہ نے اس کا وعدہ دیا ہے کافروں کو، اور کیا ہی بری پلٹنے کی جگہ،",
-      "roman_urdu": "Aur jab un par hamari roshan aayatein padhi jaayein, to tum unke chehron par bigadne ke asaar dekho ge, jinhone kufr kiya, qareeb hai ke lipat padhein un ko jo hamari aayatein un par padhte hain, tum farma do, kya main tumhein bata doon jo tumhare is haal se bhi badtar hai, woh aag hai, Allah ne iska waada diya hai kafiron ko, aur kya hi buri palatne ki jagah,",
+      "roman_urdu": "Aur jab un par hamari roshan aayatein padhi jaayein, to tum unke chehron par bigadne ke asaar dekho ge, jinhone kufr kiya, qareeb hai ke lipat padein un ko jo hamari aayatein un par padhte hain, tum farma do, kya main tumhein bata doon jo tumhare is haal se bhi badtar hai, woh aag hai, Allah ne iska waada diya hai kafiron ko, aur kya hi buri palatne ki jagah,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1482,7 +1482,7 @@
       "surah": 22,
       "ayah": 73,
       "urdu": "اے لوگو! ایک کہاوت فرمائی جاتی ہے اسے کان لگا کر سنو (ف۱۸۵) وہ جنہیں اللہ کے سوا تم پوجتے ہو (ف۱۸٦) ایک مکھی نہ بناسکیں گے اگرچہ سب اس پر اکٹھے ہوجائیں (ف۱۸۷) اور اگر مکھی ان سے کچھ چھین کرلے جائے (ف۱۸۸) تو اس سے چھڑا نہ سکیں (ف۱۸۹) کتنا کمزور چاہنے والا اور وہ جس کو چاہا (ف۱۹۰)",
-      "roman_urdu": "Ae logo! Ek kahawat farmaai jaati hai, ise kaan laga kar suno, woh jinhein Allah ke siwa tum poojhte ho, ek makhi na bana sakein, agarche sab is par ikatthe ho jaayein, aur agar makhi un se kuch cheen kar le jaaye to is se chhuda na sake, kitna kamzor chaahne wala aur woh jisko chaha,",
+      "roman_urdu": "Ae logo! Ek kahawat farmaai jaati hai, ise kaan laga kar suno, woh jinhein Allah ke siwa tum poojte ho, ek makhi na bana sakein, agarche sab is par ikatthe ho jaayein, aur agar makhi un se kuch cheen kar le jaaye to is se chhuda na sake, kitna kamzor chaahne wala aur woh jisko chaha,",
       "review_status": "source_roman_review_required"
     },
     {

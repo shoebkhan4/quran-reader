@@ -5,8 +5,8 @@ stored Urdu, starting from the beginning. The first pass through Surah 114 is
 available for the owner to review; it remains provisional, and the
 discrepancies listed below still require verification against the source.
 
-- Second editorial comparison pass: Al-Fatiha 1:1 through Maryam
-  19:98. Next: Taha 20:1. This is a further reading and spelling
+- Second editorial comparison pass: Al-Fatiha 1:1 through Ar-Rum
+  30:60. Next: Luqman 31:1. This is a further reading and spelling
   check, not scholarly certification or a guarantee that no errors remain.
 - In Al-Baqarah, Urdu 2:3 was missing "raah"; 2:57 had the opening of
   2:58 attached in Urdu and Roman. The missing word was restored and both
@@ -101,36 +101,44 @@ discrepancies listed below still require verification against the source.
   compared the realigned rows and corrected the missing word at 19:58 against
   https://www.dawateislami.net/quran/surah-maryam/ayat-58/translation-2/tafseer.
   Recheck the transcription against the archive.
-- Taha 20:75 included 20:76, shifting Roman entries until a split at 20:127;
-  these were separated or rejoined. Urdu 20:70 appears to contain commentary
-  instead of the verse translation and needs comparison with the archive.
-- Al-Anbiya 21:39 contains an apparent Urdu typo; compare the original source.
-- Al-Mu'minun 23:1–64 had Roman for An-Nur 24:1–64, while 23:76–118
-  was difficult to pronounce. New Roman was written from stored Urdu and is
-  marked for review. Stored Urdu 23:16 duplicates 23:15, so its provisional
-  Roman was supplied from the ayah's meaning rather than that Urdu row; recover
-  the original Urdu and verify the Roman before release. Stored Urdu 23:14,
-  23:67–68, 23:86, 23:100, and 23:102 also need source comparison.
-- An-Nur Urdu 24:9 contains a contradictory duplicated phrase, and Urdu
-  24:10–11 and 24:20–21 include boundary problems. The Roman separates the
-  ayat and removes the duplicate; check both languages against the archive.
-  Al-Furqan Urdu 25:70 repeats a phrase and also needs source comparison.
-- Ash-Shu'ara 26:177–227 was newly transcribed into readable Roman and is
-  flagged for review. Roman 26:46–47 was split at the ayah boundary. Stored
-  Urdu 26:4, 26:14, 26:30–31, 26:46–47, 26:55 and 26:139 appears incomplete,
-  duplicated or erroneous; the Roman includes provisional corrections that
-  need comparison against the original source before release.
-- An-Naml Urdu 27:4–5 has an ayah-boundary error, and Urdu 27:65 repeats
-  27:66. The Roman retains the separately indexed 27:65. Urdu 27:1 appears to
-  omit the opening letters and 27:69 contains a typo; compare the source.
-- Al-Qasas 28:64–88 was newly transcribed into readable Roman and marked for
-  review. The stored Urdu at 28:50 and 28:82 appears to omit a negation; the
-  Roman provisionally restores it. Compare both rows with the source archive.
+- Taha's Roman rows were previously split and realigned. The second pass
+  replaced commentary mistakenly stored as Urdu 20:70 with the indexed
+  translation, and corrected 20:86 and 20:89 against
+  https://islamone.app/tafseer/khazainulirfan/20. The original archive remains
+  a useful independent check.
+- Al-Anbiya 21:39's Urdu typo was corrected. Al-Hajj 22:5 had a malformed
+  footnote marker hiding part of the text; 22:13's negation and 22:35's word
+  were corrected after comparison with
+  https://www.quran4ever.com/lang/urdu/ayat/al-hajj/22-13.html and
+  https://www.themuhaqiq.com/quran/22-al-hajj/.
+- Al-Mu'minun's Roman text was reconstructed in the first pass; the second
+  restored Urdu 23:16 and corrected 23:14, 23:67–68, 23:86 and 23:102.
+  Roman transcription status remains provisional. Indexed comparisons:
+  https://quraneasyurdu.net/23/16.html and
+  https://islamone.app/tafseer/khazainulirfan/23.
+- An-Nur 24:9's contradictory duplicate was removed and the Urdu boundaries at
+  24:10–11 and 24:20–21 were aligned with the ayah text. Al-Furqan 25:7's
+  malformed footnote was repaired and 25:70's duplicate phrase removed.
+- Ash-Shu'ara 26:177–227 remains marked for Roman review. The second pass
+  corrected Urdu omissions and boundaries at 26:14, 26:30–31, 26:46–47,
+  26:55 and 26:139. Check these against the original archive; at 26:4 the
+  source's idiom "oonche oonche" was retained after a separate comparison.
+- An-Naml 27:4–5 was realigned and the duplicated Urdu 27:65 replaced with
+  the separately indexed verse. The opening letters were restored at 27:1
+  and the typo at 27:69 corrected. Reference:
+  https://www.dawateislami.net/quran/para-20/translation-2.
+- Al-Qasas 28:64–88 remains marked for Roman review. Missing Urdu negations
+  at 28:50 and 28:82 were restored after source comparison.
 - Al-Ankabut 29:47's stored Urdu omitted the final word "kaafir", and 29:48
   omitted "waale" after "baatil". Both were restored in Urdu and Roman after
   comparison with a separately indexed Kanzul Iman edition:
   https://www.themuhaqiq.com/quran/29-al-ankaboot/ . The 29:52 Roman
   punctuation was clarified; "baatil" itself matches the Urdu.
+- For Al-Ankabut 29:28, the supplied Kanzul Iman wording is also present in
+  other indexed copies but differs in phrasing from other translations; it is
+  retained for further source review. Ar-Rum 30:3 and 30:43 had missing words
+  restored after comparison with https://alqurankarim.net/ur/surah-ar-rum/translation
+  and https://www.themuhaqiq.com/quran/30-ar-room/.
 - Luqman 31:23's Urdu says "walon ki baat" where the context indicates
   "dilon ki baat"; the Roman correction is provisional. Urdu 31:33 also
   contains an unclear phrase. Compare both with the original source.

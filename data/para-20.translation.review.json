@@ -18,7 +18,7 @@
       "surah": 27,
       "ayah": 61,
       "urdu": "یا وہ جس نے زمین بسنے کو بنائی اور اس کے بیچ میں نہریں نکالیں اور اس کے لیے لنگر بنائے (ف۱۰۷) اور دونوں سمندروں میں آڑ رکھی (ف۱۰۸) کیا اللہ کے ساتھ اور خدا ہے، بلکہ ان میں اکثر جاہل ہیں (ف۱۰۹)",
-      "roman_urdu": "Ya woh jis ne zameen basne ko banai aur us ke beech mein nahren nikaali aur us ke liye langar banaye aur dono samundaron mein aad rakhi kya Allah ke saath aur Khuda hai, balke un mein aksar jaahil hain",
+      "roman_urdu": "Ya woh jis ne zameen basne ko banai aur us ke beech mein nahren nikaali aur us ke liye langar banaye aur dono samundaron mein aarh rakhi kya Allah ke saath aur Khuda hai, balke un mein aksar jaahil hain",
       "review_status": "source_roman_review_required"
     },
     {
@@ -49,8 +49,8 @@
       "id": "27:65",
       "surah": 27,
       "ayah": 65,
-      "urdu": "کیا ان کے علم کا سلسلہ آخرت کے جانے تک پہونچ گیا (ف۱۱۹) کوئی نہیں وہ اس کی طرف سے شک میں ہیں (ف۱۲۰) بلکہ وہ اس سے اندھے ہیں،",
-      "roman_urdu": "Tum farmao ghaib nahi jaante jo koi aasmanon aur zameen mein hain magar Allah aur unhein khabar nahi ke kab uthaye jaayenge,",
+      "urdu": "تم فرماؤ خود غیب نہیں جانتے جو کوئی آسمانوں اور زمین میں ہیں مگر اللہ اور انہیں خبر نہیں کہ کب اٹھائے جائیں گے،",
+      "roman_urdu": "Tum farmao khud ghaib nahi jaante jo koi aasmanon aur zameen mein hain magar Allah aur unhein khabar nahi ke kab uthaye jaayenge,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -58,7 +58,7 @@
       "surah": 27,
       "ayah": 66,
       "urdu": "کیا ان کے علم کا سلسلہ آخرت کے جانے تک پہونچ گیا (ف۱۱۹) کوئی نہیں وہ اس کی طرف سے شک میں ہیں (ف۱۲۰) بلکہ وہ اس سے اندھے ہیں،",
-      "roman_urdu": "Kya un ke ilm ka silsila aakhirat ke jaane tak pohanch gaya koi nahi woh us ki taraf se shak mein hain balke woh us se andhe hain,",
+      "roman_urdu": "Kya un ke ilm ka silsila aakhirat ke jaane tak pahunch gaya koi nahi woh us ki taraf se shak mein hain balke woh us se andhe hain,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -81,7 +81,7 @@
       "id": "27:69",
       "surah": 27,
       "ayah": 69,
-      "urdu": "تم فرماؤ زمین میں چل کر دیکھو، کیسا ہوا نجام مجرموں کا (ف۱۲۳)",
+      "urdu": "تم فرماؤ زمین میں چل کر دیکھو، کیسا ہوا انجام مجرموں کا (ف۱۲۳)",
       "roman_urdu": "Tum farmao zameen mein chal kar dekho, kaisa hua anjaam mujrimoon ka",
       "review_status": "source_roman_review_required"
     },
@@ -170,14 +170,14 @@
       "surah": 27,
       "ayah": 80,
       "urdu": "بیشک تمہارے سنائے نہیں سنتے مردے (ف۱۳۳) اور نہ تمہارے سنائے بہرے پکار سنیں جب پھریں پیٹھ دے کر (ف۱۳٤)",
-      "roman_urdu": "Beshak tumhare sunaye nahi sunte murde aur na tumhare sunaye bahre pukar sunen jab phairen peeth de kar",
+      "roman_urdu": "Beshak tumhare sunaye nahi sunte murde aur na tumhare sunaye bahre pukar sunen jab phirein peeth de kar",
       "review_status": "source_roman_review_required"
     },
     {
       "id": "27:81",
       "surah": 27,
       "ayah": 81,
-      "urdu": "اور اندھوں کو (ف۱۳۵) گمراہی سے تم ہدایت کرنے والے نہیں، تمہارے سنائے تو وہی سنتے ہیں جو ہماری آیتوں پر ایمان لاتے ہیں (ف۱۳٦) اور ہو مسلمان ہیں،",
+      "urdu": "اور اندھوں کو (ف۱۳۵) گمراہی سے تم ہدایت کرنے والے نہیں، تمہارے سنائے تو وہی سنتے ہیں جو ہماری آیتوں پر ایمان لاتے ہیں (ف۱۳٦) اور وہ مسلمان ہیں،",
       "roman_urdu": "Aur andhon ko gumraahi se tum hidaayat karne wale nahi, tumhare sunaye to wahi sunte hain jo humari aayaton par imaan laate hain aur woh Musalman hain,",
       "review_status": "source_roman_review_required"
     },
@@ -202,7 +202,7 @@
       "surah": 27,
       "ayah": 84,
       "urdu": "یہاں تک کہ جب سب حاضر ہولیں گے (ف۱٤۲) فرمائے گا کیا تم نے میری آیتیں جھٹلائیں حالانکہ تمہارا علم ان تک نہ پہنچتا تھا (ف۱٤۳) یا کیا کام کرتے تھے (ف۱٤٤)",
-      "roman_urdu": "Yahan tak ke jab sab haazir honge farmaye ga kya tum ne meri aayatein jhutlaiin haalankeh tumhara ilm un tak na pohochta tha ya kya kaam karte the",
+      "roman_urdu": "Yahan tak ke jab sab haazir honge farmaye ga kya tum ne meri aayatein jhutlaiin haalankeh tumhara ilm un tak na pahunchta tha ya kya kaam karte the",
       "review_status": "source_roman_review_required"
     },
     {
@@ -313,7 +313,7 @@
       "id": "28:5",
       "surah": 28,
       "ayah": 5,
-      "urdu": "اور ہم چاہتے تھے کہ ان کمزوریوں پر احسان فرمائیں اور ان کو پیشوا بنائیں (ف٦) اور ان کے ملک و مال کا انھیں کو وارث بنائیں (ف۷)",
+      "urdu": "اور ہم چاہتے تھے کہ ان کمزوروں پر احسان فرمائیں اور ان کو پیشوا بنائیں (ف٦) اور ان کے ملک و مال کا انھیں کو وارث بنائیں (ف۷)",
       "roman_urdu": "Aur hum chahte thay ke un kamzoron par ehsaan farmaen aur unko peshwa banayein aur unke mulk o maal ka unheen ko waaris banayein",
       "review_status": "source_roman_review_required"
     },
@@ -330,7 +330,7 @@
       "surah": 28,
       "ayah": 7,
       "urdu": "اور ہم نے موسیٰ کی ماں کو الہام فرمایا (ف۱۰) کہ اسے دودھ پلا (ف۱۱) پھر جب تجھے اس سے اندیشہ ہو (ف۱۲) تو اسے دریا میں ڈال دے اور نہ ڈر (ف۱۳) اور نہ غم کر (ف۱٤) بیشک ہم اسے تیری طرف پھیر لائیں اور اسے رسول بنائیں گے (ف۱۵)",
-      "roman_urdu": "Aur hum ne Musa ki maa ko ilhaam farmaaya ke use doodh pila phir jab tujhe is se andesha ho to use darya mein daal de aur na dar aur na gham kar. Beshak hum use teri taraf pheir laayenge aur use rasool banayenge",
+      "roman_urdu": "Aur hum ne Musa ki maa ko ilhaam farmaaya ke use doodh pila phir jab tujhe is se andesha ho to use darya mein daal de aur na dar aur na gham kar. Beshak hum use teri taraf pher laayenge aur use rasool banayenge",
       "review_status": "source_roman_review_required"
     },
     {
@@ -378,7 +378,7 @@
       "surah": 28,
       "ayah": 13,
       "urdu": "تو ہم نے اسے اس کی ماں کی طرف پھیرا کہ ماں کی آنکھ ٹھنڈی ہو اور غم نہ کھائے اور جان لے کہ اللہ کا وعدہ سچا ہے، لیکن اکثر لوگ نہیں جانتے (ف۳۰)",
-      "roman_urdu": "To hum ne use uski maa ki taraf pheera ke maa ki aankh thandi ho aur gham na khaaye aur jaan le ke Allah ka waada sachcha hai, lekin aksar log nahi jaante",
+      "roman_urdu": "To hum ne use uski maa ki taraf phera ke maa ki aankh thandi ho aur gham na khaaye aur jaan le ke Allah ka waada sachcha hai, lekin aksar log nahi jaante",
       "review_status": "source_roman_review_required"
     },
     {
@@ -386,7 +386,7 @@
       "surah": 28,
       "ayah": 14,
       "urdu": "اور جب اپنی جوانی کو پہنچا اور پورے زور پر آیا (ف۳۱) ہم نے اسے حکم اور علم عطا فرمایا (ف۳۲) اور ہم ایسا ہی صلہ دیتے ہیں نیکوں کو،",
-      "roman_urdu": "Aur jab apni jawani ko pohcha aur poore zor par aaya, hum ne use hukm aur ilm ata farmaaya aur hum aisa hi sila dete hain nekon ko,",
+      "roman_urdu": "Aur jab apni jawani ko pahuncha aur poore zor par aaya, hum ne use hukm aur ilm ata farmaaya aur hum aisa hi sila dete hain nekon ko,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -458,7 +458,7 @@
       "surah": 28,
       "ayah": 23,
       "urdu": "اور جب مدین کے پانی پر آیا (ف۵۵) وہاں لوگوں کے ایک گروہ کو دیکھا کہ اپنے جانوروں کو پانی پلا رہے ہیں، اور ان سے اس طرف (ف۵٦) دو عورتیں دیکھیں کہ اپنے جانوروں کو روک رہی ہیں (ف۵۷) موسیٰ نے فرمایا تم دونوں کا کیا حال ہے (ف۵۸) وہ بولیں ہم پانی نہیں پلاتے جب تک سب چرواہے پلاکر پھیر نہ لے جائیں (ف۵۹) اور ہمارے باپ بہت بوڑھے ہیں (ف٦۰)",
-      "roman_urdu": "Aur jab Madyan ke paani par aaya, wahan logon ke ek giroh ko dekha ke apne janwaron ko paani pila rahe hain, aur un se is taraf do auratein dekhi ke apne janwaron ko rok rahi hain. Musa ne farmaya: Tum dono ka kya haal hai? Woh bolin: Hum paani nahi pilate jab tak sab charwahe pila kar pheir na le jaayein aur humare baap bohot boodhe hain",
+      "roman_urdu": "Aur jab Madyan ke paani par aaya, wahan logon ke ek giroh ko dekha ke apne janwaron ko paani pila rahe hain, aur un se is taraf do auratein dekhi ke apne janwaron ko rok rahi hain. Musa ne farmaya: Tum dono ka kya haal hai? Woh bolin: Hum paani nahi pilate jab tak sab charwahe pila kar pher na le jaayein aur humare baap bohot boodhe hain",
       "review_status": "source_roman_review_required"
     },
     {
@@ -466,7 +466,7 @@
       "surah": 28,
       "ayah": 24,
       "urdu": "تو موسیٰ نے ان دونوں کے جانوروں کو پانی پلا دیا پھر سایہ کی طرف پھرا (ف٦۱) عرض کی اے میرے رب! میں اس کھانے کا جو تو میرے لیے اتارے محتاج ہوں (ف٦۲)",
-      "roman_urdu": "To Musa ne un dono ke janwaron ko paani pila diya, phir saaya ki taraf phira. Arz kiya: Ai mere Rab! Main us khane ka jo tu mere liye utare mohtaaj hoon",
+      "roman_urdu": "To Musa ne un dono ke janwaron ko paani pila diya, phir saaya ki taraf phira. Arz kiya: Ai mere Rab! Main is khane ka jo tu mere liye utare mohtaaj hoon",
       "review_status": "source_roman_review_required"
     },
     {
@@ -570,7 +570,7 @@
       "surah": 28,
       "ayah": 37,
       "urdu": "اور موسیٰ نے فرمایا میرا رب خوب جانتا ہے جو اس کے پاس سے ہدایت لایا (ف۹٦) اور جس کے لیے آخرت کا گھر ہوگا (ف۹۷) بیشک ظالم مراد کو نہیں پہنچتے (ف۹۸)",
-      "roman_urdu": "Aur Musa ne farmaya: Mera Rab khoob jaanta hai jo us ke paas se hidaayat laya aur jis ke liye aakhirat ka ghar ho ga. Beshak zalim murad ko nahi pohchte",
+      "roman_urdu": "Aur Musa ne farmaya: Mera Rab khoob jaanta hai jo us ke paas se hidaayat laya aur jis ke liye aakhirat ka ghar ho ga. Beshak zalim murad ko nahi pahunchte",
       "review_status": "source_roman_review_required"
     },
     {
@@ -586,7 +586,7 @@
       "surah": 28,
       "ayah": 39,
       "urdu": "اور اس نے اور اس کے لشکریوں نے زمین میں بےجا بڑائی چاہی (ف۱۰٤) اور سمجھے کہ انھیں ہماری طرف پھرنا نہیں،",
-      "roman_urdu": "Aur us ne aur us ke lashkriyon ne zameen mein be-ja barhai chahi aur samjhe ke unhein hamari taraf pherna nahi",
+      "roman_urdu": "Aur us ne aur us ke lashkriyon ne zameen mein be-ja barhai chahi aur samjhe ke unhein hamari taraf phirna nahi",
       "review_status": "source_roman_review_required"
     },
     {
@@ -625,7 +625,7 @@
       "id": "28:44",
       "surah": 28,
       "ayah": 44,
-      "urdu": "اور تم (ف۱۱۱) طور کی جانت مغرب میں نہ تھے (ف۱۱۲) جبکہ ہم نے موسیٰ کو رسالت کا حکم بھیجا (ف۱۱۳) اور اس وقت تم حاضر نہ تھے،",
+      "urdu": "اور تم (ف۱۱۱) طور کی جانب مغرب میں نہ تھے (ف۱۱۲) جبکہ ہم نے موسیٰ کو رسالت کا حکم بھیجا (ف۱۱۳) اور اس وقت تم حاضر نہ تھے،",
       "roman_urdu": "Aur tum Taur ki jaanib-e-maghrib mein na thay jabke hum ne Musa ko risaalat ka hukm bheja aur us waqt tum haazir na thay",
       "review_status": "source_roman_review_required"
     },
@@ -650,7 +650,7 @@
       "surah": 28,
       "ayah": 47,
       "urdu": "اور اگر نہ ہوتا کہ کبھی پہنچتی انھیں کوئی مصیبت (ف۱۲۰) اس کے سبب جو ان کے ہاتھوں نے آگے بھیجا (ف۱۲۱) تو کہتے، اے ہمارے رب! تو نے کیوں نہ بھیجا ہماری طرف کوئی رسول کہ ہم تیری آیتوں کی پیروی کرتے اور ایمان لاتے (ف۱۲۲)",
-      "roman_urdu": "Aur agar na hota ke kabhi pohchti unhein koi museebat is ke sabab jo un ke haathon ne aage bheja, to kehte: Ai humare Rab! Tu ne kyun na bheja humari taraf koi rasool ke hum teri aayaton ki pairwi karte aur iman laate",
+      "roman_urdu": "Aur agar na hota ke kabhi pahunchti unhein koi museebat is ke sabab jo un ke haathon ne aage bheja, to kehte: Ai humare Rab! Tu ne kyun na bheja humari taraf koi rasool ke hum teri aayaton ki pairwi karte aur iman laate",
       "review_status": "source_roman_review_required"
     },
     {
@@ -673,7 +673,7 @@
       "id": "28:50",
       "surah": 28,
       "ayah": 50,
-      "urdu": "پھر اگر وہ یہ تمہارا فرمانا قبول نہ کریں (ف۱۳۰) تو جان لو کہ (ف۱۳۱) بس وہ اپنی خواہشوں ہی کے پیچھے ہیں، اور اس سے بڑھ کر گمراہ کون جو اپنی خواہش کی پیروی کرے اللہ کی ہدایت سے جدا، بیشک اللہ ہدایت ہیں فرماتا ظالم لوگوں کو،",
+      "urdu": "پھر اگر وہ یہ تمہارا فرمانا قبول نہ کریں (ف۱۳۰) تو جان لو کہ (ف۱۳۱) بس وہ اپنی خواہشوں ہی کے پیچھے ہیں، اور اس سے بڑھ کر گمراہ کون جو اپنی خواہش کی پیروی کرے اللہ کی ہدایت سے جدا، بیشک اللہ ہدایت نہیں فرماتا ظالم لوگوں کو،",
       "roman_urdu": "Phir agar woh ye tumhara farmaana qubool na karein, to jaan lo ke bas woh apni khwahishoun hi ke peeche hain, aur is se barh kar gumraah kaun jo apni khwahish ki pairwi kare Allah ki hidaayat se juda. Beshak Allah hidaayat nahi farmaata hai zalim logon ko",
       "review_status": "source_roman_review_required"
     },
@@ -778,7 +778,7 @@
       "surah": 28,
       "ayah": 63,
       "urdu": "کہیں گے وہ جن پر بات ثابت ہوچکی (ف۱٦۱) اے ہمارے رب یہ ہیں وہ جنہیں ہم نے گمراہ کیا، ہم نے انھیں گمراہ کیا جیسے خود گمراہ ہوئے تھے (ف۱٦۲) ہم ان سے بیزار ہو کر تیری طرف رجوع لاتے ہیں وہ ہم کو نہ پوجتے تھے (ف۱٦۳)",
-      "roman_urdu": "Kahenge: Woh jin par baat sabit ho chuki. Ai humare Rab! Ye hain woh jinhein hum ne gumraah kiya, hum ne unhein gumraah kiya jaise khud gumraah huye thay. Hum un se be-zaar ho kar teri taraf rujoo laate hain, woh hum ko na poojhte thay",
+      "roman_urdu": "Kahenge: Woh jin par baat sabit ho chuki. Ai humare Rab! Ye hain woh jinhein hum ne gumraah kiya, hum ne unhein gumraah kiya jaise khud gumraah huye thay. Hum un se be-zaar ho kar teri taraf rujoo laate hain, woh hum ko na poojte thay",
       "review_status": "source_roman_review_required"
     },
     {
@@ -905,7 +905,7 @@
       "id": "28:79",
       "surah": 28,
       "ayah": 79,
-      "urdu": "تو اپنی قومی پر نکلا اپنی آرائش میں (ف۲۰۲) بولے وہ جو دنیا کی زندگی چاہتے ہیں کسی طرح ہم کو بھی ایسا ملتا جیسا قارون کو ملا بیشک اس کا بڑا نصیب ہے ،",
+      "urdu": "تو اپنی قوم پر نکلا اپنی آرائش میں (ف۲۰۲) بولے وہ جو دنیا کی زندگی چاہتے ہیں کسی طرح ہم کو بھی ایسا ملتا جیسا قارون کو ملا بیشک اس کا بڑا نصیب ہے ،",
       "roman_urdu": "To apni qaum par nikla apni aaraaish mein, bole woh jo duniya ki zindagi chaahte hain kisi tarah hum ko bhi aisa milta jaisa Qaroon ko mila, beshak us ka bada naseeb hai.",
       "review_status": "roman_transliteration_review_required"
     },
@@ -929,7 +929,7 @@
       "id": "28:82",
       "surah": 28,
       "ayah": 82,
-      "urdu": "اور کل جس نے اس کے مرتبہ کی آرزو کی تھی صبح (ف۲۰۹) کہنے لگے عجب بات ہے اللہ رزق وسیع کرتا ہے اپنے بندوں میں جس کے لیے چاہے اور تنگی فرماتا ہے (ف۲۱۰) اگر اللہ ہم پر احسان فرماتا تو ہمیں بھی دھنسادیتا، اے عجب، کافروں کا بھلا نہیں،",
+      "urdu": "اور کل جس نے اس کے مرتبہ کی آرزو کی تھی صبح (ف۲۰۹) کہنے لگے عجب بات ہے اللہ رزق وسیع کرتا ہے اپنے بندوں میں جس کے لیے چاہے اور تنگی فرماتا ہے (ف۲۱۰) اگر اللہ ہم پر احسان نہ فرماتا تو ہمیں بھی دھنسادیتا، اے عجب، کافروں کا بھلا نہیں،",
       "roman_urdu": "Aur kal jis ne us ke martabe ki aarzoo ki thi subah kehne lage ajab baat hai Allah rizq wasee karta hai apne bandon mein jis ke liye chahe aur tangi farmaata hai, agar Allah hum par ehsaan na farmaata to hamein bhi dhansa deta, ae ajab, kaafiron ka bhala nahi.",
       "review_status": "roman_transliteration_review_required"
     },
@@ -1041,7 +1041,7 @@
       "id": "29:8",
       "surah": 29,
       "ayah": 8,
-      "urdu": "اور ہم نے آدمی کو تاکید کی اپنے ماں باپ کے ساتھ بھلائی کی (ف۱۵) اور اگر تو وہ تجھ سے کوشش کریں کہ تو میرا شریک ٹھہرائے جس کا تجھے علم نہیں تو تو ان کا کہا نہ مان (ف۱٦) میری ہی طرف تمہارا پھرنا ہے تو میں بتادوں گا تمہیں جو تم کرتے تھے (ف۱۷)",
+      "urdu": "اور ہم نے آدمی کو تاکید کی اپنے ماں باپ کے ساتھ بھلائی کی (ف۱۵) اور اگر وہ تجھ سے کوشش کریں کہ تو میرا شریک ٹھہرائے جس کا تجھے علم نہیں تو تو ان کا کہا نہ مان (ف۱٦) میری ہی طرف تمہارا پھرنا ہے تو میں بتادوں گا تمہیں جو تم کرتے تھے (ف۱۷)",
       "roman_urdu": "Aur hum ne aadmi ko takeed ki apne maan baap ke saath bhalaai ki aur agar woh tujh se koshish karein ke tu mera shareek thaharaaye jiska tujhe ilm nahin to tu un ka kaha na maan, meri hi taraf tumhara phirna hai to main bata doonga tumhein jo tum karte the",
       "review_status": "source_roman_review_required"
     },
@@ -1122,7 +1122,7 @@
       "surah": 29,
       "ayah": 18,
       "urdu": "اور اگر تم جھٹلاؤ (ف۳۹) تو تم سے پہلے کتنے ہی گروہ جھٹلا چکے ہیں (ف٤۰) اور رسول کے ذمہ نہیں مگر صاف پہنچا دینا،",
-      "roman_urdu": "Aur agar tum jhuthlao to tum se pehle kitne hi giroh jhuthla chuke hain aur Rasool ke zimma nahin magar saaf pohcha dena",
+      "roman_urdu": "Aur agar tum jhuthlao to tum se pehle kitne hi giroh jhuthla chuke hain aur Rasool ke zimma nahin magar saaf pahuncha dena",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1210,7 +1210,7 @@
       "surah": 29,
       "ayah": 29,
       "urdu": "کیا تم مردوں سے بدفعلی کرتے ہو اور راہ مارتے ہو (ف۷۱) اور اپنی مجلس میں بری بات کرتے ہو (ف۷۲) تو اس کی قوم کا کچھ جواب نہ ہوا مگر یہ کہ بولے ہم پر اللہ کا عذاب لاؤ اگر تم سچے ہو (ف۷۳)",
-      "roman_urdu": "Kya tum mardon se badfeeli karte ho aur raah maarte ho aur apni majlis mein buri baat karte ho, to us ki qoum ka kuch jawab nah hua magar ye ke bole hum par Allah ka azaab laao agar tum sachay ho",
+      "roman_urdu": "Kya tum mardon se badfeeli karte ho aur raah maarte ho aur apni majlis mein buri baat karte ho, to us ki qoum ka kuch jawab na hua magar ye ke bole hum par Allah ka azaab laao agar tum sachay ho",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1225,8 +1225,8 @@
       "id": "29:31",
       "surah": 29,
       "ayah": 31,
-      "urdu": "اور جب ہمارے فرشتے ابراہیم کے پاس مژدہ لے کر آئے (ف۷٦) بولے ہم ضرور اس شہر والوں کو ہلاک کریں گے (ف۷۷) بیشک اس کے بسنے والے ستمگاروں ہیں،",
-      "roman_urdu": "Aur jab humare farishte Ibrahim ke paas muzhda le kar aaye bole hum zaroor is shehar walon ko halaak kareinge, beshak is ke basne wale sitamgaar hain",
+      "urdu": "اور جب ہمارے فرشتے ابراہیم کے پاس مژدہ لے کر آئے (ف۷٦) بولے ہم ضرور اس شہر والوں کو ہلاک کریں گے (ف۷۷) بیشک اس کے بسنے والے ستمگار ہیں،",
+      "roman_urdu": "Aur jab humare farishte Ibrahim ke paas mujda le kar aaye bole hum zaroor is shehar walon ko halaak kareinge, beshak is ke basne wale sitamgaar hain",
       "review_status": "source_roman_review_required"
     },
     {
