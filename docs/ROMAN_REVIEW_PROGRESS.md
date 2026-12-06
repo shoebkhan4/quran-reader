@@ -129,8 +129,11 @@ discrepancies listed below still require verification against the source.
 - Al-Qasas 28:64–88 was newly transcribed into readable Roman and marked for
   review. The stored Urdu at 28:50 and 28:82 appears to omit a negation; the
   Roman provisionally restores it. Compare both rows with the source archive.
-- Al-Ankabut 29:47's stored Urdu ends mid-sentence; the Roman provisionally
-  restores the missing final word. Compare with the source before release.
+- Al-Ankabut 29:47's stored Urdu omitted the final word "kaafir", and 29:48
+  omitted "waale" after "baatil". Both were restored in Urdu and Roman after
+  comparison with a separately indexed Kanzul Iman edition:
+  https://www.themuhaqiq.com/quran/29-al-ankaboot/ . The 29:52 Roman
+  punctuation was clarified; "baatil" itself matches the Urdu.
 - Luqman 31:23's Urdu says "walon ki baat" where the context indicates
   "dilon ki baat"; the Roman correction is provisional. Urdu 31:33 also
   contains an unclear phrase. Compare both with the original source.

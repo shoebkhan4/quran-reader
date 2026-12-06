@@ -22,6 +22,16 @@ EXPECTED = {
 
 
 class ParaTranslationReviewTest(unittest.TestCase):
+    def test_al_ankabut_rechecked_urdu_and_roman_words(self):
+        document = json.loads((ROOT / 'data/para-21.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse for verse in document['verses']}
+        self.assertIn('مگر کافر', records['29:47']['urdu'])
+        self.assertIn('magar kaafir', records['29:47']['roman_urdu'])
+        self.assertIn('باطل والے', records['29:48']['urdu'])
+        self.assertIn('baatil waale zaroor shak', records['29:48']['roman_urdu'])
+        self.assertIn('darmiyan gawah, jaanta', records['29:52']['roman_urdu'])
+        self.assertIn('baatil par yaqeen', records['29:52']['roman_urdu'])
+
     def test_roman_boundaries_from_al_mursalat_through_at_takathur(self):
         records = {}
         for juz in (29, 30):
