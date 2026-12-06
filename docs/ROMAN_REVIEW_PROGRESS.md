@@ -15,8 +15,9 @@ discrepancies listed below still require verification against the source.
   the draft restores it after comparison with a separately indexed Kanzul
   Iman edition (https://www.dawateislami.net/quran/surah-al-baqarah/ayat-285/translation-2/tafseer).
   Compare 2:219–220's split and 2:226's wording with the original and an
-  authoritative reference: the supplied source's Urdu 2:226 and its English
-  rendering appear to differ in meaning. The Urdu and Roman remain flagged.
+  authoritative reference: indexed editions split 2:219–220 differently,
+  and the supplied Urdu 2:226 and its English rendering appear to differ in
+  meaning. Both remain flagged; no wording was silently substituted.
 - First comparison pass: Al-Fatiha 1:1–1:7, Al-Baqarah 2:1–2:286,
   Al-e-Imran 3:1–3:200, An-Nisa 4:1–4:176, Al-Ma'idah 5:1–5:120,
   Al-An'am 6:1–6:165, Al-A'raf 7:1–7:206, Al-Anfal 8:1–8:75, and
@@ -83,8 +84,10 @@ discrepancies listed below still require verification against the source.
 - Yusuf 12:39 and Ibrahim 14:27 had previously split Roman entries; Al-Hijr
   15:49 had also been split. Their later rows were realigned in the first pass.
   An-Nahl had split Roman rows at 16:20, 16:38 and 16:55; 16:126–128 were
-  transcribed from stored Urdu. Urdu 16:92 remains incomplete relative to
-  the Roman and requires comparison with the original archive.
+  transcribed from stored Urdu. Urdu 16:92's missing ending was reconstructed
+  from its existing Roman and checked against an indexed edition; compare the
+  result with the original archive. Reference:
+  https://islamone.app/tafseer/khazainulirfan/16 .
 - Al-Isra had multiple merged and split Roman verses beginning at 17:34. The
   second pass corrected Urdu and Roman negation at 17:33–34, restored missing
   Urdu at 17:83 and removed duplicated Urdu at 17:94. The changes were
@@ -147,21 +150,25 @@ discrepancies listed below still require verification against the source.
 - As-Sajdah Roman 32:24 was split over two records, shifting 32:25–28;
   32:29 contained text from both 32:28 and 32:29. The Roman is rejoined and
   realigned. The second pass repaired Urdu 32:7 against an indexed edition;
-  32:24's incomplete source remains provisional and needs the archive checked.
+  a follow-up repaired 32:24's verb using an indexed variant and its existing
+  Roman. The wording remains provisional and needs the archive checked.
   Reference: https://www.themuhaqiq.com/quran/32-as-sajda/
 - Al-Ahzab Roman 33:1–72 contained the following ayah, including across the
   Para boundary; 33:1 was transcribed from the stored Urdu and marked for
-  review. Compare stored Urdu 33:4, 33:27, 33:55 and 33:73 against source;
-  they appear incomplete or duplicated, and some Roman wording is provisional.
+  review. A follow-up restored missing words at 33:4 and 33:73 after comparing
+  https://www.themuhaqiq.com/quran/33-al-ahzaab/ . Compare 33:27 and 33:55
+  against the archive; some Roman wording remains provisional.
 - Saba Roman 34:24 repeated 34:23 and 34:25–54 were shifted; 34:54 was newly
   transcribed from stored Urdu. The second pass restored a missing word at
   34:10 and removed the duplicated 34:14 text from Urdu 34:13 against
-  https://www.themuhaqiq.com/quran/34-saba/ . Compare 34:6, 34:7 and 34:48
-  with the archive; they appear incomplete or mistyped.
+  https://www.themuhaqiq.com/quran/34-saba/ . A follow-up removed duplicated
+  text at 34:7 and repaired 34:48 against the same reference. Compare 34:6
+  with the archive; the indexed source also has unclear wording.
 - Fatir 35:5, 35:14 and 35:41 had Urdu transcription errors repaired in the
   second pass; the Roman at 35:14 and 35:41 had already been provisionally
-  corrected. Compare Urdu 35:10 and 35:11 with the archive. Reference for
-  35:5: https://www.dawateislami.net/quran/surah-fatir/ayat-5/translation-2/tafseer .
+  corrected. A follow-up corrected Urdu 35:11 and clarified its Roman against
+  https://www.themuhaqiq.com/quran/35-faatir/ . Compare 35:10 with the archive.
+  Reference for 35:5: https://www.dawateislami.net/quran/surah-fatir/ayat-5/translation-2/tafseer .
 - Ya-Sin 36:28–29 had duplicated Urdu; the second pass split the rows to
   match the Arabic and the already separated Roman. It also repaired 36:65.
   Urdu 36:3–4 and 36:54 still need source checking: the indexed source
@@ -169,7 +176,8 @@ discrepancies listed below still require verification against the source.
   https://www.dawateislami.net/bookslibrary/ur/sirat-ul-jinan-jild-8/page-71 .
 - As-Saffat Urdu 37:84 was replaced with the separately indexed text, and
   37:102 corrected against an indexed source. The description in 37:48–49
-  was realigned with the Arabic. Urdu 37:87 still needs archive comparison.
+  was realigned with the Arabic. A follow-up repaired 37:87 against the
+  reference below; the original archive remains an additional check.
   References: https://www.themuhaqiq.com/quran/37-as-saaffaat/ and
   https://www.dawateislami.net/bookslibrary/ur/sirat-ul-jinan-jild-8/page-109 .
 - Sad 38:44 and the Urdu boundary at 38:49–50 were repaired in the second
