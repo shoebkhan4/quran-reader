@@ -372,3 +372,64 @@ class ParaTranslationReviewTest(unittest.TestCase):
             self.assertEqual(records[verse_id]['review_status'], 'roman_transliteration_review_required')
         self.assertNotIn('aawazen oonchi', records['49:1']['roman_urdu'].lower())
         self.assertNotIn('musalman musalman bhai', records['50:10']['roman_urdu'].lower())
+
+    def test_second_pass_source_corrections_and_verse_boundaries(self):
+        records = {}
+        for juz in range(4, 15):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse for verse in document['verses']})
+        for verse_id, urdu, roman in (
+            ('5:12', 'رسولوں', 'Rasoolon'),
+            ('5:61', 'تو کہتے ہیں', 'to kehte hain'),
+            ('6:57', 'روشن دلیل', 'roshan daleel'),
+            ('6:86', 'فضیلت دی', 'fazilat di'),
+            ('7:4', 'رات میں آیا یا', 'raat mein aaya ya'),
+            ('7:99', 'نڈر', 'nidar'),
+            ('8:17', 'نہ پھینکی تھی', 'na phainki thi'),
+            ('8:19', 'پھر سزا دیں گے', 'phir saza denge'),
+            ('9:39', 'تمہیں سخت سزا', 'tumhein sakht saza'),
+            ('9:46', 'ناپسند ہوا', 'naapasand hua'),
+            ('11:66', 'قوی عزت', 'qawi izzat'),
+            ('12:18', 'اللہ ہی سے مدد', 'Allah hi se madad'),
+            ('15:74', 'اس کے نیچے', 'us ke neeche'),
+        ):
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(urdu, records[verse_id]['urdu'])
+                self.assertIn(roman, records[verse_id]['roman_urdu'])
+        for field, phrase in (('urdu', 'آنکھیں کھلی'), ('roman_urdu', 'aankhen khuli')):
+            self.assertIn(phrase, records['14:42'][field])
+            self.assertNotIn(phrase, records['14:43'][field])
+        self.assertIn('mohlat hai', records['15:37']['roman_urdu'])
+        self.assertIn('maloom waqt', records['15:38']['roman_urdu'])
+        self.assertNotIn('مال سے واپس', records['4:20']['urdu'])
+        self.assertNotIn('پھر ان', records['7:102']['urdu'])
+        self.assertIn('فرعون', records['7:103']['urdu'])
+
+    def test_al_isra_second_pass_restores_negation_and_missing_urdu(self):
+        document = json.loads((ROOT / 'data/para-15.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse for verse in document['verses']}
+        self.assertIn('اور جو ناحق مارا جائے', records['17:33']['urdu'])
+        self.assertIn('jo na-haq maara jaaye', records['17:33']['roman_urdu'])
+        self.assertIn('مال کے پاس نہ جاؤ', records['17:34']['urdu'])
+        self.assertIn('maal ke paas na jao', records['17:34']['roman_urdu'])
+        self.assertIn('جب اسے برائی پہنچے', records['17:83']['urdu'])
+        self.assertEqual(records['17:94']['urdu'].count('اور کس بات نے'), 1)
+
+    def test_al_kahf_second_pass_restores_urdu_boundaries(self):
+        document = json.loads((ROOT / 'data/para-15.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse for verse in document['verses']}
+        self.assertIn('کسی کتابی سے کچھ نہ پوچھو', records['18:22']['urdu'])
+        self.assertIn('میں کل یہ کردوں گا', records['18:23']['urdu'])
+        self.assertNotIn('کسی کتابی', records['18:23']['urdu'])
+        self.assertIn('ان کی ہنسی بنالی', records['18:56']['urdu'])
+        self.assertNotIn('ان کی ہنسی بنالی', records['18:57']['urdu'])
+        self.assertIn('تمہارے دشمن', records['18:50']['urdu'])
+        self.assertIn('tumhare dushman', records['18:50']['roman_urdu'])
+
+    def test_maryam_second_pass_spelling_and_restored_word(self):
+        document = json.loads((ROOT / 'data/para-16.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse for verse in document['verses']}
+        self.assertIn('بتانے والوں میں سے', records['19:58']['urdu'])
+        self.assertIn('batane walon mein se', records['19:58']['roman_urdu'])
+        self.assertIn('ghutnon ke bal', records['19:68']['roman_urdu'])
+        self.assertIn('ko poojta hai', records['19:42']['roman_urdu'])

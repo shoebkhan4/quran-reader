@@ -5,8 +5,8 @@ stored Urdu, starting from the beginning. The first pass through Surah 114 is
 available for the owner to review; it remains provisional, and the
 discrepancies listed below still require verification against the source.
 
-- Second editorial comparison pass: Al-Fatiha 1:1–1:7 and Al-Baqarah
-  2:1–2:286. Next: Al-e-Imran 3:1. This is a further reading and spelling
+- Second editorial comparison pass: Al-Fatiha 1:1 through Maryam
+  19:98. Next: Taha 20:1. This is a further reading and spelling
   check, not scholarly certification or a guarantee that no errors remain.
 - In Al-Baqarah, Urdu 2:3 was missing "raah"; 2:57 had the opening of
   2:58 attached in Urdu and Roman. The missing word was restored and both
@@ -63,59 +63,44 @@ discrepancies listed below still require verification against the source.
   errors. Do not silently change Urdu or remove words from
   Roman Urdu solely to match an obviously incomplete source; flag such cases
   for comparison with the original archive or authoritative source.
-- Al-e-Imran 3:149–3:200 had Roman entries shifted relative to the Urdu; the
-  draft re-aligns them by content. The Roman for 3:200 was newly written from
-  its stored Urdu because it was absent. Recheck these entries against the
-  source archive, especially 3:149, 3:185–186 and 3:200. The Urdu at 3:46–47,
-  3:83–84 and 3:126 also needs source comparison for boundary issues.
-- The stored Urdu for 4:20 includes a sentence repeated at 4:21, while the
-  Roman entries separate them. Compare the Urdu boundaries with the archive.
-- The stored Urdu at 5:3 ("aas note gayi") and 5:12 ("sawalon") appears to
-  contain source transcription errors; compare the archive and an indexed
-  reference before altering Urdu. At 5:3 the Roman draft reads "aas toot gayi".
-- Al-An'am 6:86 contained the Roman for both 6:86 and 6:87, shifting later
-  Roman records through 6:163. The draft separates and re-aligns those records;
-  compare the boundaries against the source. Urdu 6:57 duplicates 6:56, while
-  Urdu 6:86 and 6:155 appear incomplete or include text from the next ayah.
-  Urdu 6:26 also contains an apparent typo. These need source verification.
-- Al-A'raf 7:102–103 contained a split across rows. Further shifts began at
-  7:155 and 7:160; the draft re-aligns Roman text through 7:204. Roman text
-  for 7:205 and 7:206 was written from the stored Urdu because it was absent.
-  Check these boundaries against the source; Urdu 7:102 also includes part of
-  7:103, so the Urdu needs a separate source comparison.
-- Compare the stored Urdu at Al-Anfal 8:17, 8:19, 8:20, and 8:39 against the
-  original archive and an indexed reference; portions appear incomplete or
-  may contain transcription errors. They have not been silently rewritten.
-- At-Tawbah 9:1–9:128 had Roman text shifted one ayah forward. The draft
-  realigns it, including the 9:93–94 Para boundary; 9:1 was newly written from
-  stored Urdu. Recheck against the source, especially boundary rows.
-- Hud 11:66 contains an apparent typo in stored Urdu ("qaumi" where the
-  context suggests "qavi"); compare the source before changing the Urdu.
-- Yusuf 12:39 was split across two Roman entries, shifting 12:40–12:110.
-  The draft re-aligns the text across the Para boundary and transcribes the
-  missing 12:111 from stored Urdu; compare these changes against the source.
-- Compare Ar-Ra'd 13:2 and 13:7 with the source; the stored Urdu contains a
-  repeated word and a possibly incomplete phrase, respectively.
-- Ibrahim 14:27 was split over two Roman rows, shifting 14:28–14:51. The
-  draft re-aligns those rows and transcribes 14:52 from the stored Urdu;
-  check against the archive before release.
-- Al-Hijr 15:49 was split across Roman rows, shifting 15:50–15:98. The draft
-  re-aligns those rows and transcribes missing 15:99 from stored Urdu; check
-  against the source before release.
-- An-Nahl had Roman rows split at 16:20, 16:38 and 16:55, shifting later
-  entries. The draft re-aligns through 16:125 and transcribes 16:126–128 from
-  stored Urdu. A missing phrase was restored in 16:106. Compare against the
-  archive; the stored Urdu 16:92 is incomplete relative to its Roman source.
-- Al-Isra has multiple merged and split Roman verses beginning at 17:34. The
-  draft restores boundaries and transcribes 17:109–111 from the stored Urdu.
-  Compare Urdu 17:33, 17:83 and 17:94 against the archive: they contain
-  apparent errors, missing text, or duplication.
-- Al-Kahf's Roman rows were shifted from 18:22 and split again at 18:71;
-  18:109–110 were transcribed from stored Urdu. Urdu 18:22–23 and 18:56–57
-  have boundary errors and require the source archive; 18:23's correct Urdu
-  appears absent. Roman verse boundaries follow their indexed ayat.
-- Maryam's Roman rows 19:1–97 were shifted; the opening letters were restored
-  and the remainder moved to the corresponding ayah. Recheck against source.
+- The second pass rechecked the earlier Roman realignments in Surahs 3–16.
+  It corrected Urdu boundaries at 3:46–47, 3:83–84, 4:20–21,
+  7:102–103, 14:42–43 and 15:37–38. The Para 4 translation loader now
+  preserves the canonical Surah 3 file instead of overwriting it with older
+  overlapping Para 4 rows. The 9:129 owner correction remains unchanged.
+- Source comparisons corrected omitted or erroneous Urdu at 3:126, 3:176,
+  5:12, 5:61, 6:57, 7:4, 8:17, 8:19, 9:9, 9:39, 9:46, 11:66, 12:18,
+  14:13, and 15:74. Examples of indexed references include:
+  https://www.dawateislami.net/quran/surah-al-taubah/ayat-39/translation-2/tafseer,
+  https://islamone.app/tafseer/noorulirfan/11, and
+  https://www.dawateislami.net/quran/surah-al-hijr/ayat-74/translation-2.
+  The text and changes remain provisional and require further review.
+- Compare 8:39 with the archive: its introductory wording is also present in
+  an indexed Kanzul Iman edition. At 10:18 and 10:41 the uploaded Urdu appears
+  incomplete or contradictory; indexed copies share the wording. At 12:79
+  a verb appears missing; 13:7 also needs the archive checked. These are
+  retained and flagged instead of substituting another translation.
+- Yusuf 12:39 and Ibrahim 14:27 had previously split Roman entries; Al-Hijr
+  15:49 had also been split. Their later rows were realigned in the first pass.
+  An-Nahl had split Roman rows at 16:20, 16:38 and 16:55; 16:126–128 were
+  transcribed from stored Urdu. Urdu 16:92 remains incomplete relative to
+  the Roman and requires comparison with the original archive.
+- Al-Isra had multiple merged and split Roman verses beginning at 17:34. The
+  second pass corrected Urdu and Roman negation at 17:33–34, restored missing
+  Urdu at 17:83 and removed duplicated Urdu at 17:94. The changes were
+  compared against indexed sources including
+  https://www.themuhaqiq.com/quran/17-al-israa/ and
+  https://islamone.app/tafseer/noorulirfan/17. Check the original archive and
+  retain editorial review status.
+- Al-Kahf's Roman rows had been shifted from 18:22 and split again at 18:71.
+  The second pass restored Urdu 18:23 and corrected Urdu boundaries at
+  18:22–23 and 18:56–57, and fixed the pronoun at 18:50 after comparison:
+  https://www.dawateislami.net/quran/surah-al-kahf/ayat-50/translation-2/tafseer
+  Compare the changes with the uploaded archive as a further check.
+- Maryam's Roman rows 19:1–97 were previously shifted; the second pass
+  compared the realigned rows and corrected the missing word at 19:58 against
+  https://www.dawateislami.net/quran/surah-maryam/ayat-58/translation-2/tafseer.
+  Recheck the transcription against the archive.
 - Taha 20:75 included 20:76, shifting Roman entries until a split at 20:127;
   these were separated or rejoined. Urdu 20:70 appears to contain commentary
   instead of the verse translation and needs comparison with the archive.

@@ -8,6 +8,7 @@ import arabicCorpus from '../data/quran-qpc-hafs.json';
 import {BISMILLAH, getJuzForAyah, getJuzRangeForSurah, hasOpeningBismillah, isSajdahAyah} from '../data/quran-metadata';
 import {updateTrackedPlace,type ReadingMode,type ReadingPlace,type ReadingContext} from './reading-session';
 import {findReadingAyah} from './reading-position';
+import {versesForTranslationUnit} from './translation-sources';
 import {AudioPlayer,type AudioHandle} from './AudioPlayer';
 import './styles.css';
 import './reading-experience.css';
@@ -166,7 +167,7 @@ function App(){
     setTranslationLoading(true);
     Promise.all(units.map(loadTranslation)).then(documents=>{
       if(cancelled)return;
-      setTranslationsById(previous=>new Map([...previous,...documents.flatMap(document=>document.verses).map(verse=>[verse.id,verse] as const)]));
+      setTranslationsById(previous=>new Map([...previous,...documents.flatMap((document,index)=>versesForTranslationUnit(units[index],document.verses)).map(verse=>[verse.id,verse] as const)]));
       setTranslationLoading(false);
     }).catch(()=>{if(!cancelled)setTranslationLoading(false)});
     return()=>{cancelled=true};

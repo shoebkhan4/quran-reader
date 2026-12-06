@@ -25,3 +25,15 @@ class AleImranTranslationReviewTest(unittest.TestCase):
             with self.subTest(ayah=ayah):
                 self.assertIn(phrase, verses[ayah])
         self.assertNotIn('186)', verses[186])
+
+    def test_second_pass_corrects_boundaries_and_negation(self):
+        document = json.loads((ROOT / 'data/ale-imran.translation.review.json').read_text(encoding='utf-8'))
+        verses = {verse['id']: verse for verse in document['verses']}
+        for field in ('urdu', 'roman_urdu'):
+            needle = 'بولی' if field == 'urdu' else 'boli'
+            self.assertNotIn(needle, verses['3:46'][field].lower())
+            self.assertIn(needle, verses['3:47'][field].lower())
+        self.assertIn('usi ki taraf pherenge', verses['3:83']['roman_urdu'])
+        self.assertNotIn('usi ki taraf pherenge', verses['3:84']['roman_urdu'])
+        self.assertIn('نہ بگاڑیں گے', verses['3:176']['urdu'])
+        self.assertIn('na bigaadein', verses['3:176']['roman_urdu'])
