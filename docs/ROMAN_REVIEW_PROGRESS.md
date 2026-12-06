@@ -5,8 +5,8 @@ stored Urdu, starting from the beginning. The first pass through Surah 114 is
 available for the owner to review; it remains provisional, and the
 discrepancies listed below still require verification against the source.
 
-- Second editorial comparison pass: Al-Fatiha 1:1 through Ar-Rum
-  30:60. Next: Luqman 31:1. This is a further reading and spelling
+- Second editorial comparison pass: Al-Fatiha 1:1 through Az-Zukhruf
+  43:89. Next: Ad-Dukhan 44:1. This is a further reading and spelling
   check, not scholarly certification or a guarantee that no errors remain.
 - In Al-Baqarah, Urdu 2:3 was missing "raah"; 2:57 had the opening of
   2:58 attached in Urdu and Roman. The missing word was restored and both
@@ -139,42 +139,62 @@ discrepancies listed below still require verification against the source.
   retained for further source review. Ar-Rum 30:3 and 30:43 had missing words
   restored after comparison with https://alqurankarim.net/ur/surah-ar-rum/translation
   and https://www.themuhaqiq.com/quran/30-ar-room/.
-- Luqman 31:23's Urdu says "walon ki baat" where the context indicates
-  "dilon ki baat"; the Roman correction is provisional. Urdu 31:33 also
-  contains an unclear phrase. Compare both with the original source.
+- Luqman 31:23 and 31:33 were compared with an indexed Kanzul Iman
+  edition and the Urdu transcription corrected to match the provisional Roman
+  at 31:23 and "hilm" at 31:33. The uncommon phrase "kaami bachha" at
+  31:33 remains as sourced, with the archive's parenthetical explanation.
+  Reference: https://www.themuhaqiq.com/quran/31-luqman/
 - As-Sajdah Roman 32:24 was split over two records, shifting 32:25–28;
   32:29 contained text from both 32:28 and 32:29. The Roman is rejoined and
-  realigned. The stored Urdu at 32:7 and 32:24 contains apparent errors; its
-  Roman is provisionally corrected and requires comparison with the source.
+  realigned. The second pass repaired Urdu 32:7 against an indexed edition;
+  32:24's incomplete source remains provisional and needs the archive checked.
+  Reference: https://www.themuhaqiq.com/quran/32-as-sajda/
 - Al-Ahzab Roman 33:1–72 contained the following ayah, including across the
   Para boundary; 33:1 was transcribed from the stored Urdu and marked for
   review. Compare stored Urdu 33:4, 33:27, 33:55 and 33:73 against source;
   they appear incomplete or duplicated, and some Roman wording is provisional.
 - Saba Roman 34:24 repeated 34:23 and 34:25–54 were shifted; 34:54 was newly
-  transcribed from stored Urdu. Compare Urdu 34:6, 34:7, 34:10, 34:13–14,
-  and 34:48 to the archive; they appear incomplete or contain duplication.
-- Fatir Urdu 35:11, 35:14 and 35:41 appear to contain errors. Roman 35:14
-  provisionally restores a negation and 35:41 two divine attributes; verify
-  both with the source. Roman 35:31 restores a phrase absent from the prior row.
-- Ya-Sin Urdu 36:3–4 and 36:28–29 have boundary or duplication problems;
-  Urdu 36:54 appears to omit an exception. Roman 36:3–4 and 36:54 contain
-  provisional corrections that need source checking.
-- As-Saffat Urdu 37:84 repeats 37:83; the Roman for 37:84 is separately
-  indexed. Compare it and Urdu 37:102 with the source archive.
-- Sad Urdu 38:1 omits the opening letter; the Roman includes it. Urdu 38:49–50
-  and 38:59–60 appear to cross ayah boundaries, which the Roman separates.
-- Az-Zumar Urdu 39:10 appears incomplete, and Urdu 39:33–34 crosses an ayah
-  boundary. Roman includes provisional corrections for both.
-- Ghafir Urdu 40:7, 40:16–17 and 40:54–55 have apparent omissions, typos or
-  boundary issues. Roman provisionally restores or separates the wording;
-  check the original source before treating the text as verified.
-- Fussilat Urdu 41:19–20 appears to split a phrase across ayat and 41:25
-  appears incomplete. Roman boundaries and wording were provisionally repaired.
+  transcribed from stored Urdu. The second pass restored a missing word at
+  34:10 and removed the duplicated 34:14 text from Urdu 34:13 against
+  https://www.themuhaqiq.com/quran/34-saba/ . Compare 34:6, 34:7 and 34:48
+  with the archive; they appear incomplete or mistyped.
+- Fatir 35:5, 35:14 and 35:41 had Urdu transcription errors repaired in the
+  second pass; the Roman at 35:14 and 35:41 had already been provisionally
+  corrected. Compare Urdu 35:10 and 35:11 with the archive. Reference for
+  35:5: https://www.dawateislami.net/quran/surah-fatir/ayat-5/translation-2/tafseer .
+- Ya-Sin 36:28–29 had duplicated Urdu; the second pass split the rows to
+  match the Arabic and the already separated Roman. It also repaired 36:65.
+  Urdu 36:3–4 and 36:54 still need source checking: the indexed source
+  combines 36:3–4 and also omits the exception at 36:54. Reference:
+  https://www.dawateislami.net/bookslibrary/ur/sirat-ul-jinan-jild-8/page-71 .
+- As-Saffat Urdu 37:84 was replaced with the separately indexed text, and
+  37:102 corrected against an indexed source. The description in 37:48–49
+  was realigned with the Arabic. Urdu 37:87 still needs archive comparison.
+  References: https://www.themuhaqiq.com/quran/37-as-saaffaat/ and
+  https://www.dawateislami.net/bookslibrary/ur/sirat-ul-jinan-jild-8/page-109 .
+- Sad 38:44 and the Urdu boundary at 38:49–50 were repaired in the second
+  pass. 38:1's Roman includes the opening letter, omitted in indexed Urdu
+  translations; 38:7 and 38:59–60 remain for archive comparison.
+  Reference: https://www.dawateislami.net/quran/surah-sad/ayat-44/translation-2/tafseer .
+- Az-Zumar Urdu 39:10 and 39:60 were repaired and 39:33–34 realigned
+  against https://alqurankarim.net/ur/para-24/translation and
+  https://www.themuhaqiq.com/quran/39-az-zumar/ .
+- Ghafir 40:7, 40:16–17, 40:42 and 40:54–55 had omissions, typos or
+  boundaries corrected in the second pass. Compare 40:50 with the archive.
+  References: https://www.dawateislami.net/quran/surah-ghafir/ayat-7/translation-2/tafseer
+  and https://islamone.app/tafseer/khazainulirfan/40 .
+- Fussilat Urdu 41:19–20 was realigned to the Arabic and existing Roman.
+  41:25 remains provisional: an indexed copy shares its unclear Urdu wording.
 - Ash-Shura Roman 42:3 was split across two records, shifting 42:4–52. The
   draft rejoins and realigns them, and newly transcribes 42:53 from stored
-  Urdu. Urdu 42:51 appears garbled and needs comparison with the archive.
-- Az-Zukhruf Urdu 43:36 is unclear, and 43:79–80 crosses ayah boundaries;
-  Roman 43:79–80 is provisionally realigned. Check against the original source.
+  Urdu. The second pass corrected garbled 42:51 against
+  https://www.dawateislami.net/quran/surah-ash-shura/ayat-51/translation-2/tafseer .
+  Compare 42:45 with the archive: its unusual wording also appears in indexed
+  copies and remains provisional.
+- Az-Zukhruf 43:36 corrected "ratond" (night blindness) against an indexed
+  source; 43:79–80 Urdu was realigned. Compare 43:32 with the archive: its
+  unusual wording also appears in indexed copies. Reference:
+  https://www.dawateislami.net/quran/surah-az-zukhruf/ayat-36/translation-2/tafseer .
 - Ad-Dukhan 44:24, Al-Jathiyah 45:7, Al-Ahqaf 46:24 and Al-Fath 48:10
   contain apparent Urdu transcription errors or incomplete source rows. Urdu
   46:19–20 crosses ayah boundaries; the Roman has been realigned.

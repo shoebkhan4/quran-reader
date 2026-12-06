@@ -57,7 +57,7 @@
       "id": "36:28",
       "surah": 36,
       "ayah": 28,
-      "urdu": "اور ہم نے اس کے بعد اس کی قوم پر آسمان سے کوئی لشکر نہ اتارا (ف۳۳) اور نہ ہمیں وہاں کوئی لشکر اتارنا تھا، (۲۹) وہ تو بس ایک ہی چیخ تھی جبھی وہ بجھ کر رہ گئے (ف۳٤)،",
+      "urdu": "اور ہم نے اس کے بعد اس کی قوم پر آسمان سے کوئی لشکر نہ اتارا (ف۳۳) اور نہ ہمیں وہاں کوئی لشکر اتارنا تھا،",
       "roman_urdu": "Aur hum ne us ke baad us ki qaum par aasman se koi lashkar na utara aur na humein wahan koi lashkar utarna tha,",
       "review_status": "source_roman_review_required"
     },
@@ -65,7 +65,7 @@
       "id": "36:29",
       "surah": 36,
       "ayah": 29,
-      "urdu": "اور ہم نے اس کے بعد اس کی قوم پر آسمان سے کوئی لشکر نہ اتارا (ف۳۳) اور نہ ہمیں وہاں کوئی لشکر اتارنا تھا، (۲۹) وہ تو بس ایک ہی چیخ تھی جبھی وہ بجھ کر رہ گئے (ف۳٤)،",
+      "urdu": "وہ تو بس ایک ہی چیخ تھی جبھی وہ بجھ کر رہ گئے (ف۳٤)،",
       "roman_urdu": "Woh to bas ek hi cheekh thi jabhi woh bujh kar reh gaye,",
       "review_status": "source_roman_review_required"
     },
@@ -330,7 +330,7 @@
       "surah": 36,
       "ayah": 62,
       "urdu": "اور بیشک اس نے تم میں سے بہت سی خلقت کو بہکا دیا، تو کیا تمہیں عقل نہ تھی (ف۷۹)",
-      "roman_urdu": "Aur beshak us ne tum mein se bohot si khalq ko behka diya, to kya tumhein aqal na thi",
+      "roman_urdu": "Aur beshak us ne tum mein se bohot si khilqat ko behka diya, to kya tumhein aqal na thi",
       "review_status": "source_roman_review_required"
     },
     {
@@ -353,8 +353,8 @@
       "id": "36:65",
       "surah": 36,
       "ayah": 65,
-      "urdu": "آج ہم ان کے مونھوں پر مہر کردیں گے (ف۸۰) اور ان کے ہاتھ ہم سے بات کریں گے اور ان پاؤں ان کے کئے کی گواہی دیں گے (ف۸۱)",
-      "roman_urdu": "Aaj hum un ke mounhon par mohar kar denge aur un ke haath hum se baat karenge aur un paon un ke kiye ki gawahi denge",
+      "urdu": "آج ہم ان کے مونھوں پر مہر کردیں گے (ف۸۰) اور ان کے ہاتھ ہم سے بات کریں گے اور ان کے پاؤں ان کے کئے کی گواہی دیں گے (ف۸۱)",
+      "roman_urdu": "Aaj hum un ke mounhon par mohar kar denge aur un ke haath hum se baat karenge aur un ke paon un ke kiye ki gawahi denge",
       "review_status": "source_roman_review_required"
     },
     {
@@ -370,7 +370,7 @@
       "surah": 36,
       "ayah": 67,
       "urdu": "اور اگر ہم چاہتے تو ان کے گھر بیٹھے ان کی صورتیں بدل دیتے (ف۸٤) نہ آگے بڑھ سکتے نہ پیچھے لوٹتے (ف۸۵)",
-      "roman_urdu": "Aur agar hum chaahte to un ke ghar baithe un ki sooratain badal dete na aage barh sakte na peechhe laut te",
+      "roman_urdu": "Aur agar hum chaahte to un ke ghar baithe un ki sooratain badal dete na aage barh sakte na peechhe lautte",
       "review_status": "source_roman_review_required"
     },
     {
@@ -386,7 +386,7 @@
       "surah": 36,
       "ayah": 69,
       "urdu": "اور ہم نے ان کو شعر کہنا نہ سکھایا (ف۸۸) اور نہ وہ ان کی شان کے لائق ہے، وہ تو نہیں مگر نصیحت اور روشن قرآن (ف۸۹)",
-      "roman_urdu": "Aur hum ne un ko sher kehna na sikhaya aur na woh un ki shaan ke laayak hai, woh to nahin magar naseehat aur roshan Quran",
+      "roman_urdu": "Aur hum ne un ko she'r kehna na sikhaya aur na woh un ki shaan ke laayak hai, woh to nahin magar naseehat aur roshan Quran",
       "review_status": "source_roman_review_required"
     },
     {
@@ -458,7 +458,7 @@
       "surah": 36,
       "ayah": 78,
       "urdu": "اور ہمارے لیے کہاوت کہتا ہے (ف۱۰۳) اور اپنی پیدائش بھول گیا (ف۱۰٤) بولا ایسا کون ہے کہ ہڈیوں کو زندہ کرے جب وہ بالکل گل گئیں،",
-      "roman_urdu": "Aur humare liye kahawat kehta hai aur apni paidaish bhool gaya bola aisa kaun hai ke haddioun ko zinda kare jab woh bilkul gal gayi,",
+      "roman_urdu": "Aur humare liye kahawat kehta hai aur apni paidaish bhool gaya bola aisa kaun hai ke haddiyon ko zinda kare jab woh bilkul gal gayi,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -586,7 +586,7 @@
       "surah": 37,
       "ayah": 11,
       "urdu": "تو ان سے پوچھو (ف۱۲) کیا ان کی پیدائش زیادہ مضبوط ہے یا ہماری اور مخلوق آسمانوں اور فرشتوں وغیرہ کی (ف۱۳) بیشک ہم نے ان کو چپکتی مٹی سے بنایا (ف۱٤)",
-      "roman_urdu": "To un se poochho kya un ki paidash zyada mazboot hai ya humari aur makhlooq asmanon aur farishton waghera ki beshak hum ne unko chipakti mitti se banaya",
+      "roman_urdu": "To un se poochho kya un ki paidaish zyada mazboot hai ya humari aur makhlooq asmanon aur farishton waghera ki beshak hum ne unko chipakti mitti se banaya",
       "review_status": "source_roman_review_required"
     },
     {
@@ -674,7 +674,7 @@
       "surah": 37,
       "ayah": 22,
       "urdu": "ہانکو ظالموں اور ان کے جوڑوں کو (ف۲٤) اور جو کچھ وہ پوجتے تھے ،",
-      "roman_urdu": "Haanko zaalimoon aur unke joron ko aur jo kuch woh poojhte the,",
+      "roman_urdu": "Haanko zaalimoon aur unke joron ko aur jo kuch woh poojte the,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -881,16 +881,16 @@
       "id": "37:48",
       "surah": 37,
       "ayah": 48,
-      "urdu": "اور ان کے پاس ہیں جو شوہروں کے سوا دوسری طرف آنکھ اٹھا کر نہ دیکھیں گی (ف٤۹)",
-      "roman_urdu": "Aur unke paas hain jo shohron ke siwa doosri taraf aankh utha kar na dekhein gi",
+      "urdu": "اور ان کے پاس ہیں جو شوہروں کے سوا دوسری طرف آنکھ اٹھا کر نہ دیکھیں گی (ف٤۹) بڑی آنکھوں والیاں",
+      "roman_urdu": "Aur unke paas hain jo shohron ke siwa doosri taraf aankh utha kar na dekhein gi, badi aankhon waliyan",
       "review_status": "source_roman_review_required"
     },
     {
       "id": "37:49",
       "surah": 37,
       "ayah": 49,
-      "urdu": "بڑی آنکھوں والیاں گویا وہ انڈے ہیں پوشیدہ رکھے ہوئے (ف۵۰)",
-      "roman_urdu": "Badi aankhon waliyan goya woh ande hain posheeda rakhe hue",
+      "urdu": "گویا وہ انڈے ہیں پوشیدہ رکھے ہوئے (ف۵۰)",
+      "roman_urdu": "Goya woh ande hain posheeda rakhe hue",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1018,7 +1018,7 @@
       "surah": 37,
       "ayah": 65,
       "urdu": "اس کا شگوفہ جیسے دیووں کے سر (ف٦۷)",
-      "roman_urdu": "Is ka shagofa jaise devo ke sar",
+      "roman_urdu": "Is ka shagofa jaise devon ke sar",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1146,7 +1146,7 @@
       "surah": 37,
       "ayah": 81,
       "urdu": "بیشک وہ ہمارے اعلیٰ درجہ کے کامل الایمان بندوں میں ہے،",
-      "roman_urdu": "Beshak woh humare aala darja ke kaamil eimaan bandon mein hai,",
+      "roman_urdu": "Beshak woh humare aala darja ke kaamil-ul-imaan bandon mein hai,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1169,7 +1169,7 @@
       "id": "37:84",
       "surah": 37,
       "ayah": 84,
-      "urdu": "اور بیشک اسی کے گروہ سے ابراہیم ہے (ف۸۲)",
+      "urdu": "جبکہ اپنے رب کے پاس حاضر ہوا غیر سے سلامت دل لے کر (ف۸۳)",
       "roman_urdu": "Jabke apne Rab ke paas haazir hua ghair se salaamat dil le kar",
       "review_status": "source_roman_review_required"
     },
@@ -1178,7 +1178,7 @@
       "surah": 37,
       "ayah": 85,
       "urdu": "جب اس نے اپنے باپ اور اپنی قوم سے فرمایا (ف۸٤) تم کیا پوجتے ہو،",
-      "roman_urdu": "Jab us ne apne baap aur apni qaum se farmaya tum kya poojhte ho,",
+      "roman_urdu": "Jab us ne apne baap aur apni qaum se farmaya tum kya poojte ho,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1258,7 +1258,7 @@
       "surah": 37,
       "ayah": 95,
       "urdu": "فرمایا کیا اپنے ہاتھ کے تراشوں کو پوجتے ہو،",
-      "roman_urdu": "Farmaya kya apne haath ke tarashon ko poojhte ho,",
+      "roman_urdu": "Farmaya kya apne haath ke tarashon ko poojte ho,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1313,7 +1313,7 @@
       "id": "37:102",
       "surah": 37,
       "ayah": 102,
-      "urdu": "پھر جب وہ اس کے ساتھ کام کے قابل ہوگیا کہا اے میرے بیٹے میں نے خواب دیکھا میں تجھے ذبح کرتا ہوں (ف۹۸) اب تو دیکھ تیری کیا رائے ہے (ف۹۹) کہا اے میرے باپ کی جیئے جس بات کا آپ کو حکم ہوتا ہے، خدا نے چاہتا تو قریب ہے کہ آپ مجھے صابر پائیں گے،",
+      "urdu": "پھر جب وہ اس کے ساتھ کام کے قابل ہوگیا کہا اے میرے بیٹے میں نے خواب دیکھا میں تجھے ذبح کرتا ہوں (ف۹۸) اب تو دیکھ تیری کیا رائے ہے (ف۹۹) کہا اے میرے باپ کی جیئے جس بات کا آپ کو حکم ہوتا ہے، خدا نے چاہا تو قریب ہے کہ آپ مجھے صابر پائیں گے،",
       "roman_urdu": "Phir jab woh us ke saath kaam ke qabil ho gaya kaha, \"Ai mere betay, main ne khwab dekha main tujhe zabh karta hoon, ab to dekh teri kya raye hai.\" Kaha, \"Ai mere baap keejiye, jis baat ka aap ko hukum hota hai, Khuda ne chaaha to qareeb hai ke aap mujhe saabir payenge,\"",
       "review_status": "source_roman_review_required"
     },
@@ -1386,7 +1386,7 @@
       "surah": 37,
       "ayah": 111,
       "urdu": "بیشک وہ ہمارے اعلیٰ درجہ کے کامل الایمان بندوں میں ہیں،",
-      "roman_urdu": "Beshak woh humare aala darja ke kaamil emaan bandon mein hain,",
+      "roman_urdu": "Beshak woh humare aala darja ke kaamil-ul-imaan bandon mein hain,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1474,7 +1474,7 @@
       "surah": 37,
       "ayah": 122,
       "urdu": "بیشک وہ دونوں ہمارے اعلیٰ درجہ کے کامل الایمان بندوں میں ہیں،",
-      "roman_urdu": "Beshak woh dono humare aala darja ke kaamil emaan bandon mein hain,",
+      "roman_urdu": "Beshak woh dono humare aala darja ke kaamil-ul-imaan bandon mein hain,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1498,7 +1498,7 @@
       "surah": 37,
       "ayah": 125,
       "urdu": "کیا بعل کو پوجتے ہو (ف۱۱٦) اور چھوڑتے ہو سب سے اچھا پیدا کرنے والے اللہ کو،",
-      "roman_urdu": "\"Kya Baal ko poojhte ho aur chhodte ho sab se achha paida karne wale Allah ko,\"",
+      "roman_urdu": "\"Kya Baal ko poojte ho aur chhodte ho sab se achha paida karne wale Allah ko,\"",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1554,7 +1554,7 @@
       "surah": 37,
       "ayah": 132,
       "urdu": "بیشک وہ ہمارے اعلیٰ درجہ کے کامل الایمان بندوں میں ہے،",
-      "roman_urdu": "Beshak woh humare aala darja ke kaamil emaan bandon mein hai,",
+      "roman_urdu": "Beshak woh humare aala darja ke kaamil-ul-imaan bandon mein hai,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1722,7 +1722,7 @@
       "surah": 37,
       "ayah": 153,
       "urdu": "کیا اس نے بیٹیاں پسند کیں بیٹے چھوڑ کر،",
-      "roman_urdu": "Kya us ne betiyan pasand kiyan, bete chhod kar,",
+      "roman_urdu": "Kya us ne betiyan pasand keen, bete chhod kar,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1786,7 +1786,7 @@
       "surah": 37,
       "ayah": 161,
       "urdu": "تو تم اور جو کچھ تم اللہ کے سوا پوجتے ہو (ف۱٤٦)",
-      "roman_urdu": "To tum aur jo kuch tum Allah ke siwa poojhte ho",
+      "roman_urdu": "To tum aur jo kuch tum Allah ke siwa poojte ho",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2098,7 +2098,7 @@
       "surah": 38,
       "ayah": 18,
       "urdu": "بیشک ہم نے اس کے ساتھ پہاڑ مسخر فرمادیے کہ تسبیح کرتے (ف۲٦) شام کو اور سورج چمکتے (ف۲۷)",
-      "roman_urdu": "Beshak hum ne is ke saath pahaar musakhkhar farma diye ke tasbeeh karte shaam ko aur sooraj chamakte",
+      "roman_urdu": "Beshak hum ne is ke saath pahaad musakhkhar farma diye ke tasbeeh karte shaam ko aur sooraj chamakte",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2162,7 +2162,7 @@
       "surah": 38,
       "ayah": 26,
       "urdu": "اے داؤد بیشک ہم نے تجھے زمین میں نائب کیا (ف٤۱) تو لوگوں میں سچا حکم کر اور خواہش کے پیچھے نہ جانا کہ تجھے اللہ کی راہ سے بہکا دے گی، بیشک وہ جو اللہ کی راہ سے بہکتے ہیں ان کے لیے سخت عذاب ہے اس پر کہ وہ حساب کے دن کو بھول بیٹھے (ف٤۲)",
-      "roman_urdu": "Ae Dawood beshak hum ne tujhe zameen mein naib kiya to logon mein sachaa hukum kar aur khwahish ke peeche na jaa ke tujhe Allah ki raah se behka degi, beshak woh jo Allah ki raah se behakte hain un ke liye sakht azaab hai is par ke woh hisaab ke din ko bhool baithen",
+      "roman_urdu": "Ae Dawood beshak hum ne tujhe zameen mein naib kiya to logon mein sachaa hukum kar aur khwahish ke peeche na jaa ke tujhe Allah ki raah se behka degi, beshak woh jo Allah ki raah se behakte hain un ke liye sakht azaab hai is par ke woh hisaab ke din ko bhool baithe",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2218,7 +2218,7 @@
       "surah": 38,
       "ayah": 33,
       "urdu": "پھر حکم دیا کہ انہیں میرے پاس واپس لاؤ تو ان کی پنڈلیوں اور گردنوں پر ہاتھ پھیرنے لگا (ف۵۲)",
-      "roman_urdu": "Phir hukum diya ke unhein mere paas wapas laao to un ki pandliyon aur gardan par haath pherne laga",
+      "roman_urdu": "Phir hukum diya ke unhein mere paas wapas laao to un ki pandliyon aur gardanon par haath pherne laga",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2234,7 +2234,7 @@
       "surah": 38,
       "ayah": 35,
       "urdu": "عرض کی اے میرے رب مجھے بخش دے اور مجھے ایسی سلطنت عطا کر کہ میرے بعد کسی کو لائق نہ ہو (ف۵٦) بیشک تو ہی بڑی دین والا،",
-      "roman_urdu": "Arz ki ae mere Rab mujhe baksh de aur mujhe aisi saltanat ata kar ke mere baad kisi ko laayiq na ho beshak tu hi badi dene wala,",
+      "roman_urdu": "Arz ki ae mere Rab mujhe baksh de aur mujhe aisi saltanat ata kar ke mere baad kisi ko laayiq na ho beshak tu hi badi den wala,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2305,8 +2305,8 @@
       "id": "38:44",
       "surah": 38,
       "ayah": 44,
-      "urdu": "اور فرمایا کہ اپنے ہاتھ میں ایک جھاڑو لے کر اس سے مار دے (ف٦۷) اور قسم نہ توڑ بےہم نے اسے صابر پایا کیا اچھا بندہ (ف٦۸) بیشک وہ بہت رجوع لانے والا ہے،",
-      "roman_urdu": "Aur farmaya ke apne haath mein ek jhaadoo le kar is se maar de aur qasam na tode bes hum ne use saabir paya kya achha banda beshak woh bohat rujoo laane wala hai,",
+      "urdu": "اور فرمایا کہ اپنے ہاتھ میں ایک جھاڑو لے کر اس سے مار دے (ف٦۷) اور قسم نہ توڑ بیشک ہم نے اسے صابر پایا کیا اچھا بندہ (ف٦۸) بیشک وہ بہت رجوع لانے والا ہے،",
+      "roman_urdu": "Aur farmaya ke apne haath mein ek jhaadoo le kar is se maar de aur qasam na tod, beshak hum ne use saabir paya kya achha banda beshak woh bohat rujoo laane wala hai,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2345,7 +2345,7 @@
       "id": "38:49",
       "surah": 38,
       "ayah": 49,
-      "urdu": "یہ نصیحت ہے اور بیشک (ف۷۲) پرہیزگاروں کا ٹھکانا،",
+      "urdu": "یہ نصیحت ہے اور بیشک (ف۷۲) پرہیزگاروں کا بھلا ٹھکانا،",
       "roman_urdu": "Yeh naseehat hai aur beshak parhezgaron ka achha thikana,",
       "review_status": "source_roman_review_required"
     },
@@ -2353,7 +2353,7 @@
       "id": "38:50",
       "surah": 38,
       "ayah": 50,
-      "urdu": "بھلا بسنے کے باغ ان کے لیے سب دروازے کھلے ہوئے،",
+      "urdu": "بسنے کے باغ ان کے لیے سب دروازے کھلے ہوئے،",
       "roman_urdu": "Basne ke baagh un ke liye sab darwaze khule hue,",
       "review_status": "source_roman_review_required"
     },
@@ -2562,7 +2562,7 @@
       "surah": 38,
       "ayah": 76,
       "urdu": "بولا میں اس سے بہتر ہوں (ف۹۹) تو نے مجھے آگ سے بنایا اور اسے مٹی سے پیدا کیا،",
-      "roman_urdu": "Bola main is se behtar hoon to ne mujhe aag se banaya aur use mitti se paida kiya,",
+      "roman_urdu": "Bola main is se behtar hoon tu ne mujhe aag se banaya aur use mitti se paida kiya,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2570,7 +2570,7 @@
       "surah": 38,
       "ayah": 77,
       "urdu": "فرمایا تو جنت سے نکل جا کہ تو راندھا (لعنت کیا) گیا (ف۱۰۰)",
-      "roman_urdu": "Farmaya tu jannat se nikal ja ke tu raandha (l'anat kiya) gaya",
+      "roman_urdu": "Farmaya tu jannat se nikal ja ke tu raanda (laanat kiya) gaya",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2578,7 +2578,7 @@
       "surah": 38,
       "ayah": 78,
       "urdu": "اور بیشک تجھ پر میری لعنت ہے قیامت تک (ف۱۰۱)",
-      "roman_urdu": "Aur beshak tujh par meri l’anat hai qayamat tak",
+      "roman_urdu": "Aur beshak tujh par meri laanat hai qayamat tak",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2626,7 +2626,7 @@
       "surah": 38,
       "ayah": 84,
       "urdu": "فرمایا تو سچ یہ ہے اور میں سچ ہی فرماتا ہوں،",
-      "roman_urdu": "Farmaya tu sach yeh hai aur main sach hi farmata hoon,",
+      "roman_urdu": "Farmaya to sach yeh hai aur main sach hi farmata hoon,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2666,7 +2666,7 @@
       "surah": 39,
       "ayah": 1,
       "urdu": "کتاب (ف۲) اتارنا ہے اللہ عزت و حکمت والے کی طرف سے،",
-      "roman_urdu": "Kitaab utarna hai Allah izzat o hikmat walay ki taraf se,",
+      "roman_urdu": "Kitaab utaarna hai Allah izzat o hikmat walay ki taraf se,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2714,7 +2714,7 @@
       "surah": 39,
       "ayah": 7,
       "urdu": "اگر تم ناشکری کرو تو بیشک اللہ بےنیاز ہے تم سے (ف۲۱) اور اپنے بندوں کی ناشکری اسے پسند نہیں، اور اگر شکر کرو تو اسے تمہارے لیے پسند فرماتا ہے (ف۲۲) اور کوئی بوجھ اٹھانے والی جان دوسرے کا بوجھ نہیں اٹھائے گی (ف۲۳) پھر تمہیں اپنے رب ہی کی طرف پھرنا ہے (ف۲٤) تو وہ تمہیں بتادے گا جو تم کرتے تھے (ف۲۵) بیشک وہ دلوں کی بات جانتا ہے، (",
-      "roman_urdu": "Agar tum nashkuri karo to beshak Allah be-niyaaz hai tum se aur apne bandon ki nashkuri use pasand nahi, aur agar shukr karo to use tumhare liye pasand farmaata hai, aur koi bojh uthane wali jaan doosre ka bojh nahi uthaayegi, phir tumhein apne Rab hi ki taraf phirna hai to woh tumhein bata dega jo tum karte they, beshak woh dilon ki baat jaanta hai.",
+      "roman_urdu": "Agar tum nashukri karo to beshak Allah be-niyaaz hai tum se aur apne bandon ki nashukri use pasand nahi, aur agar shukr karo to use tumhare liye pasand farmaata hai, aur koi bojh uthane wali jaan doosre ka bojh nahi uthaayegi, phir tumhein apne Rab hi ki taraf phirna hai to woh tumhein bata dega jo tum karte they, beshak woh dilon ki baat jaanta hai.",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2730,14 +2730,14 @@
       "surah": 39,
       "ayah": 9,
       "urdu": "کیا وہ جسے فرمانبرداری میں رات کی گھڑیاں گزریں سجود میں اور قیام میں (ف۳۲) آخرت سے ڈرتا اور اپنے رب کی رحمت کی آس لگائے (ف۳۳) کیا وہ نافرمانوں جیسا ہو جائے گا تم فرماؤ کیا برابر ہیں جاننے والے اور انجان، نصیحت تو وہی مانتے ہیں جو عقل والے ہیں،",
-      "roman_urdu": "Kya woh jise farmaanbardari mein raat ki ghadiyan guzriyan sajood mein aur qiyam mein, aakhirat se darta aur apne Rab ki rehmat ki aas lagaye, kya woh nafarmaanon jaisa ho jaayega? Tum farmaao, kya barabar hain jaanne wale aur anjaan? Naseehat to wohi maante hain jo aqal walay hain.",
+      "roman_urdu": "Kya woh jise farmaanbardari mein raat ki ghadiyan guzrein sajood mein aur qiyam mein, aakhirat se darta aur apne Rab ki rehmat ki aas lagaye, kya woh nafarmaanon jaisa ho jaayega? Tum farmaao, kya barabar hain jaanne wale aur anjaan? Naseehat to wohi maante hain jo aqal walay hain.",
       "review_status": "source_roman_review_required"
     },
     {
       "id": "39:10",
       "surah": 39,
       "ayah": 10,
-      "urdu": "تم فرماؤ اے میرے بندو! جو ایمان لائے اپنے سے ڈرو، جنہوں نے بھلائی کی (ف۳٤) ان کے لیے اس دنیا میں بھلائی ہے (ف۳۵) اور اللہ کی زمین وسیع ہے (ف۳٦) صابروں ہی کو ان کا ثواب بھرپور دیا جائے گا بےگنتی (ف۳۷)",
+      "urdu": "تم فرماؤ اے میرے بندو! جو ایمان لائے اپنے رب سے ڈرو، جنہوں نے بھلائی کی (ف۳٤) ان کے لیے اس دنیا میں بھلائی ہے (ف۳۵) اور اللہ کی زمین وسیع ہے (ف۳٦) صابروں ہی کو ان کا ثواب بھرپور دیا جائے گا بےگنتی (ف۳۷)",
       "roman_urdu": "Tum farmaao, ae mere bando! Jo iman laaye, apne Rab se daro, jinhone bhalai ki, unke liye is duniya mein bhalai hai aur Allah ki zameen wasee hai, saabron hi ko unka sawab bharpoor diya jaayega, be-ginti.",
       "review_status": "source_roman_review_required"
     },
@@ -2778,7 +2778,7 @@
       "surah": 39,
       "ayah": 15,
       "urdu": "تو تم اس کے سوا جسے چاہو پوجو (ف٤۱) تم فرماؤ پوری ہار انہیں جو اپنی جان اور اپنے گھر والے قیامت کے دن ہار بیٹھے (ف٤۲) ہاں ہاں یہی کھلی ہار ہے،",
-      "roman_urdu": "To tum uske siwa jise chaho poojho, tum farmaao poori haar unhe jo apni jaan aur apne ghar walay qiyamat ke din haar baithay, haan haan, yahi khuli haar hai.",
+      "roman_urdu": "To tum uske siwa jise chaho poojo, tum farmaao poori haar unhe jo apni jaan aur apne ghar walay qiyamat ke din haar baithay, haan haan, yahi khuli haar hai.",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2842,7 +2842,7 @@
       "surah": 39,
       "ayah": 23,
       "urdu": "اللہ نے اتاری سب سے اچھی کتاب (ف۵۷) کہ اول سے آخر تک ایک سی ہے (ف۵۸) دوہرے بیان والی (ف۵۹) اس سے بال کھڑے ہوتے ہیں ان کے بدن پر جو اپنے رب سے ڈرتے ہیں، پھر ان کی کھالیں اور دل نرم پڑتے ہیں یاد خدا کی طرف رغبت میں (ف٦۰) یہ اللہ کی ہدایت ہے راہ دکھائے اس سے جسے چاہے، اور جسے اللہ گمراہ کرے اسے کوئی راہ دکھانے والا نہیں،",
-      "roman_urdu": "Allah ne utari sab se achhi kitaab ke awwal se aakhir tak ek si hai, dohray bayaan wali, is se baal khade hote hain un ke badan par jo apne Rab se darte hain, phir un ki khaal aur dil narm padte hain yaad-e-Khuda ki taraf raghbat mein, yeh Allah ki hidaayat hai, raah dikhaye is se jise chahe, aur jise Allah gumrah kare use koi raah dikhane wala nahi.",
+      "roman_urdu": "Allah ne utari sab se achhi kitaab ke awwal se aakhir tak ek si hai, dohray bayaan wali, is se baal khade hote hain un ke badan par jo apne Rab se darte hain, phir un ki khaalein aur dil narm padte hain yaad-e-Khuda ki taraf raghbat mein, yeh Allah ki hidaayat hai, raah dikhaye is se jise chahe, aur jise Allah gumrah kare use koi raah dikhane wala nahi.",
       "review_status": "source_roman_review_required"
     },
     {
