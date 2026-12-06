@@ -25,7 +25,7 @@
       "id": "2:3",
       "surah": 2,
       "ayah": 3,
-      "urdu": "وہ جو بےدیکھے ایمان لائیں (ف۵) اور نماز قائم رکھیں (ف٦) اور ہماری دی ہوئی روزی میں سے ہماری میں اٹھائیں ۔ (ف۷)",
+      "urdu": "وہ جو بےدیکھے ایمان لائیں (ف۵) اور نماز قائم رکھیں (ف٦) اور ہماری دی ہوئی روزی میں سے ہماری راہ میں اٹھائیں ۔ (ف۷)",
       "roman_urdu": "Woh jo be dekhe imaan laayen aur namaz qayam rakhen aur hamari di hui rozi mein se hamari raah mein uthayen –",
       "review_status": "source_roman_review_required"
     },
@@ -42,7 +42,7 @@
       "surah": 2,
       "ayah": 5,
       "urdu": "وہی لوگ اپنے رب کی طرف سے ہدایت پر ہیں اور وہی مراد کو پہنچنے والے۔",
-      "roman_urdu": "Wohi log apne Rab ki taraf se hidaayat par hain aur wohi muraad ko pohanchne wale.",
+      "roman_urdu": "Wohi log apne Rab ki taraf se hidaayat par hain aur wohi muraad ko pahunchne wale.",
       "review_status": "source_roman_review_required"
     },
     {
@@ -186,7 +186,7 @@
       "surah": 2,
       "ayah": 23,
       "urdu": "اور اگر تمہیں کچھ شک ہو اس میں جو ہم نے اپنے (اس خاص) بندے (ف۳۷) پر اتارا تو اس جیسی ایک سورت تو لے آؤ (ف ۳۸) اور اللہ کے سوا، اپنے سب حمایتیوں کو بلالو، اگر تم سچے ہو ۔",
-      "roman_urdu": "Aur agar tumhen kuch shak ho us mein jo hum ne apne (is khaas) bande par utara to us jaisi ek soorat to le aao aur Allah ke siwa, apne sab himaaytiyon ko bula lo, agar tum sachay ho.",
+      "roman_urdu": "Aur agar tumhen kuch shak ho us mein jo hum ne apne (is khaas) bande par utara to us jaisi ek surat to le aao aur Allah ke siwa, apne sab himaaytiyon ko bula lo, agar tum sachay ho.",
       "review_status": "source_roman_review_required"
     },
     {
@@ -338,7 +338,7 @@
       "surah": 2,
       "ayah": 42,
       "urdu": "اور حق سے باطل کو نہ ملاؤ اور دیدہ و دانستہ حق نہ چھپاؤ ۔",
-      "roman_urdu": "Aur haq se batil ko na milao aur deeda o danishta haq na chupao -",
+      "roman_urdu": "Aur haq se baatil ko na milao aur deeda o danishta haq na chupao -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -426,7 +426,7 @@
       "surah": 2,
       "ayah": 53,
       "urdu": "اور جب ہم نے موسیٰ کو کتاب عطا کی اور حق و باطل میں تمیز کر دینا کہ کہیں تم راہ آؤ ۔",
-      "roman_urdu": "Aur jab humne Musa ko kitaab ata ki aur haq o batil mein tameez kar dena ke kahin tum raah aao -",
+      "roman_urdu": "Aur jab humne Musa ko kitaab ata ki aur haq o baatil mein tameez kar dena ke kahin tum raah aao -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -457,16 +457,16 @@
       "id": "2:57",
       "surah": 2,
       "ayah": 57,
-      "urdu": "اور ہم نے ابر کو تمہارا سائبان کیا (ف۹۲) اور تم پر من اور سلویٰ اتارا کھاؤ ہماری دی ہوئی ستھری چیزیں (ف۹۳) اور انہوں نے کچھ ہمارا نہ بگاڑا ہاں اپنی ہی جانوں کو بگاڑ کرتے تھے ۔ (ف۹٤) اور جب ہم نے فرمایا اس بستی میں جاؤ ۔",
-      "roman_urdu": "Aur humne abr ko tumhara saayaban kiya aur tum par mann o salwa utara khao hamari di hui suthri cheezen aur unhon ne kuch hamara na bigaada haan apni hi jaano ko bigaad karte the - aur jab humne farmaya is basti mein jao -",
+      "urdu": "اور ہم نے ابر کو تمہارا سائبان کیا (ف۹۲) اور تم پر من اور سلویٰ اتارا کھاؤ ہماری دی ہوئی ستھری چیزیں (ف۹۳) اور انہوں نے کچھ ہمارا نہ بگاڑا ہاں اپنی ہی جانوں کو بگاڑ کرتے تھے ۔ (ف۹٤)",
+      "roman_urdu": "Aur humne abr ko tumhara saayaban kiya aur tum par mann o salwa utara khao hamari di hui suthri cheezen aur unhon ne kuch hamara na bigaada haan apni hi jaano ko bigaad karte the -",
       "review_status": "source_roman_review_required"
     },
     {
       "id": "2:58",
       "surah": 2,
       "ayah": 58,
-      "urdu": "پھر اس میں جہاں چاہو بے روک ٹوک کھاؤ اور دروازہ میں سجدہ کرتے داخل ہو (ف۹۵) اور کہو ہمارے گناہ معاف ہوں ہم تمہاری خطائیں بخش دیں گے اور قریب ہے کہ نیکی والوں کو اور زیادہ دیں ۔ (ف۹٦)",
-      "roman_urdu": "Phir is mein jahan chaho be rok tok khao aur darwaza mein sajda karte dakhil ho aur kaho hamare gunah maaf hon hum tumhari khataen bakhsh denge aur qareeb hai ke neki walon ko aur zyada dein -",
+      "urdu": "اور جب ہم نے فرمایا اس بستی میں جاؤ پھر اس میں جہاں چاہو بے روک ٹوک کھاؤ اور دروازہ میں سجدہ کرتے داخل ہو (ف۹۵) اور کہو ہمارے گناہ معاف ہوں ہم تمہاری خطائیں بخش دیں گے اور قریب ہے کہ نیکی والوں کو اور زیادہ دیں ۔ (ف۹٦)",
+      "roman_urdu": "Aur jab humne farmaya is basti mein jao, phir is mein jahan chaho be rok tok khao aur darwaza mein sajda karte dakhil ho aur kaho hamare gunah maaf hon hum tumhari khataen bakhsh denge aur qareeb hai ke neki walon ko aur zyada dein -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -546,15 +546,15 @@
       "surah": 2,
       "ayah": 68,
       "urdu": "بولے اپنے رب سے دعا کیجئے کہ وہ ہمیں بتا دے گائے کیسی کہا وہ فرماتا ہے کہ وہ ایک گائے ہے نہ بوڑھی اور نہ اَدسر بلکہ ان دونوں کے بیچ میں تو کرو جس کا تمہیں حکم ہوتا ہے",
-      "roman_urdu": "Bole apne Rab se dua kijiye ke woh humein bata de gaaye kesi kaha woh farmata hai ke woh ek gaaye hai na boorhi aur na adasar balki un donon ke beech mein to karo jis ka tumhein hukum hota hai -",
+      "roman_urdu": "Bole apne Rab se dua kijiye ke woh humein bata de gaaye kaisi kaha woh farmata hai ke woh ek gaaye hai na boorhi aur na adasar balki un donon ke beech mein to karo jis ka tumhein hukum hota hai -",
       "review_status": "source_roman_review_required"
     },
     {
       "id": "2:69",
       "surah": 2,
       "ayah": 69,
-      "urdu": "بولے اپنے رب سے دعا کیجئے ہمیں بتا دے اس کا رنگ کیا ہے کہا وہ فرماتا ہے وہ ایک پیلی گائے ہے جس کی رنگ ڈہڈہاتی دیکھنے والوں کو خوشی دیتی",
-      "roman_urdu": "Bole apne Rab se dua kijiye humein bata de us ka rang kya hai kaha woh farmata hai woh ek peeli gaaye hai jis ki rangat dabdabati dekhne walon ko khushi deti -",
+      "urdu": "بولے اپنے رب سے دعا کیجئے ہمیں بتا دے اس کا رنگ کیا ہے کہا وہ فرماتا ہے وہ ایک پیلی گائے ہے جس کی رنگت ڈہڈہاتی دیکھنے والوں کو خوشی دیتی",
+      "roman_urdu": "Bole apne Rab se dua kijiye humein bata de us ka rang kya hai kaha woh farmata hai woh ek peeli gaaye hai jis ki rangat dahdahati dekhne walon ko khushi deti -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -626,7 +626,7 @@
       "surah": 2,
       "ayah": 78,
       "urdu": "اور ان میں کچھ اَن پڑھ ہیں کہ جو کتاب (ف۱۲۸) کو نہیں جانتے مگر زبانی پڑھ لینا (ف۱۲۹) یا کچھ اپنی من گھڑت اور وہ نرے گمان میں ہیں ۔",
-      "roman_urdu": "Aur un mein kuch anparh hain ke jo kitaab ko nahin jante magar zubani padh lena ya kuch apni man-ghadatt aur woh nare gumaan mein hain -",
+      "roman_urdu": "Aur un mein kuch anparh hain ke jo kitaab ko nahin jante magar zubani padh lena ya kuch apni man-ghadat aur woh nare gumaan mein hain -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -690,7 +690,7 @@
       "surah": 2,
       "ayah": 86,
       "urdu": "یہ ہیں وہ لوگ جنہوں نے آخرت کے بدلے دنیا کی زندگی مول لی تو نہ ان پر سے عذاب ہلکا ہو اور نہ ان کی مدد کی جائے ۔",
-      "roman_urdu": "Ye hain woh log jinhone aakhrat ke badle duniya ki zindagi mol li to na unpar se azaab halka ho aur na unki madad ki jaye -",
+      "roman_urdu": "Ye hain woh log jinhone aakhirat ke badle duniya ki zindagi mol li to na unpar se azaab halka ho aur na unki madad ki jaye -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -818,7 +818,7 @@
       "surah": 2,
       "ayah": 102,
       "urdu": "اور اس کے پیرو ہوئے جو شیطان پڑھا کرتے تھے سلطنت سلیمان کے زمانہ میں (ف۱۷۸) اور سلیمان نے کفر نہ کیا (ف۱۷۹) ہاں شیطان کافر ہوئے (ف۱۸۰) لوگوں کو جادو سکھاتے ہیں اور وہ (جادو) جو بابل میں دو فرشتوں ہاروت و ماروت پر اترا اور وہ دونوں کسی کو کچھ نہ سکھاتے جب تک یہ نہ کہہ لیتے کہ ہم تو نری آزمائش ہیں تو اپنا ایمان نہ کھو (ف۱۸۱) تو ان سے سیکھتے وہ جس سے جدائی ڈالیں مرد اور اس کی عورت میں اور اس سے ضرر نہیں پہنچا سکتے کسی کو مگر خدا کے حکم سے (ف۱۸۲) اور وہ سیکھتے ہیں جو انہیں نقصان دے گا نفع نہ دے گا اور بیشک ضرور انہیں معلوم ہے کہ جس نے یہ سودا لیا آخرت میں اس کا کچھ حصہ نہیں اور بیشک کیا بری چیز ہے وہ جس کے بدلے انہوں نے اپنی جانیں بیچیں کسی طرح انہیں علم ہوتا ۔ (ف۱۸۳)",
-      "roman_urdu": "Aur us ke pairo hue jo shaitaan parha karte the saltanat Sulaiman ke zamane me aur Sulaiman ne kufr na kiya haan shaitaan kafir hue logon ko jadoo sikhate hain aur woh (jadoo) jo Babil me do farishton Haroot o Maroot par utra aur woh dono kisi ko kuch na sikhate jab tak ye na keh lete ke hum to niri aazmaish hain to apna iman na kho to un se seekhte woh jiss se judai daalein mard aur us ki aurat me aur us se zarar nahi pohcha sakte kisi ko magar Khuda ke hukm se aur woh seekhte hain jo unhein nuqsan dega naf’a na dega aur beshak zaroor unhein maaloom hai ke jiss ne ye sauda liya aakhirat me us ka kuch hissa nahi aur beshak kya buri cheez hai woh jiss ke badle unhon ne apni janen bechein kisi tarah unhein ilm hota -",
+      "roman_urdu": "Aur us ke pairo hue jo shaitaan parha karte the saltanat Sulaiman ke zamane me aur Sulaiman ne kufr na kiya haan shaitaan kafir hue logon ko jadoo sikhate hain aur woh (jadoo) jo Babil me do farishton Haroot o Maroot par utra aur woh dono kisi ko kuch na sikhate jab tak ye na keh lete ke hum to niri aazmaish hain to apna iman na kho to un se seekhte woh jiss se judai daalein mard aur us ki aurat me aur us se zarar nahi pahuncha sakte kisi ko magar Khuda ke hukm se aur woh seekhte hain jo unhein nuqsan dega naf’a na dega aur beshak zaroor unhein maaloom hai ke jiss ne ye sauda liya aakhirat me us ka kuch hissa nahi aur beshak kya buri cheez hai woh jiss ke badle unhon ne apni janen bechein kisi tarah unhein ilm hota -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -826,7 +826,7 @@
       "surah": 2,
       "ayah": 103,
       "urdu": "اور اگر وہ ایمان لاتے (ف۱۸٤) اور پرہیزگاری کرتے تو اللہ کے یہاں کا ثواب بہت اچھا ہے کسی طرح انہیں علم ہوتا ۔",
-      "roman_urdu": "Aur agar woh iman late aur parheizgari karte to Allah ke yahan ka sawaab bohot acha hai kisi tarah unhein ilm hota -",
+      "roman_urdu": "Aur agar woh iman late aur parhezgaari karte to Allah ke yahan ka sawaab bohot acha hai kisi tarah unhein ilm hota -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -874,7 +874,7 @@
       "surah": 2,
       "ayah": 109,
       "urdu": "بہت کتابیوں نے چاہا (ف۱۹۳) کاش تمہیں ایمان کے بعد کفر کی طرف پھیر دیں اپنے دلوں کی جلن سے (ف۱۹٤) بعد اس کے کہ حق ان پر خوب ظاہر ہوچکا ہے تو تم چھوڑو اور درگزر کرو یہاں تک کہ اللہ اپنا حکم لائے بیشک اللہ ہر چیز پر قادر ہے ۔",
-      "roman_urdu": "Bohat kitabiye ne chaha kaash tumhein iman ke baad kufr ki taraf pher dein apne dilon ki jalan se baad is ke ke Haq un par khoob zahir ho chuka hai to tum chhodo aur darguzar karo yahan tak ke Allah apna hukm laye beshak Allah har cheez par qadir hai -",
+      "roman_urdu": "Bohat kitabiyon ne chaha kaash tumhein iman ke baad kufr ki taraf pher dein apne dilon ki jalan se baad is ke ke Haq un par khoob zahir ho chuka hai to tum chhodo aur darguzar karo yahan tak ke Allah apna hukm laye beshak Allah har cheez par qadir hai -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -890,7 +890,7 @@
       "surah": 2,
       "ayah": 111,
       "urdu": "اور اہل کتاب بولے ، ہرگز جنت میں نہ جائے گا مگر وہ جو یہودی یا نصرانی ہو (ف۱۹٦) یہ ان کی خیال بندیاں ہیں تم فرماؤ لاؤ اپنی دلیل (ف۱۹۷) اگر سچے ہو ۔",
-      "roman_urdu": "Aur Ahl-e-Kitab bole, hargiz jannat me na jaega magar woh jo Yahudi ya Nasrani ho ye un ki khayal bandiyan hain tum farmaon lao apni daleel agar sachche ho -",
+      "roman_urdu": "Aur Ahl-e-Kitab bole, hargiz jannat me na jaega magar woh jo Yahudi ya Nasrani ho ye un ki khayal bandiyan hain tum farmao lao apni daleel agar sachche ho -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -914,7 +914,7 @@
       "surah": 2,
       "ayah": 114,
       "urdu": "اور اس سے بڑھ کر ظالم کون (ف۲۰۳) جو اللہ کی مسجدوں کو روکے ان میں نام خدا لئے جانے سے (ف۲۰٤) اور ان کی ویرانی میں کوشش کرے (ف۲۰۵) ان کو نہ پہنچتا تھا کہ مسجدوں میں جائیں مگر ڈرتے ہوئے ان کے لئے دنیا میں رسوائی ہے (ف۲۰٦) اور ان کے لئے آخرت میں بڑا عذاب ۔ (ف۲۰۷)",
-      "roman_urdu": "Aur is se barh kar zalim kaun jo Allah ki masajid ko roke un me naam-e-Khuda liye jane se aur un ki weerani me koshish kare unko na pohchta tha ke masajid me jayein magar darte hue un ke liye duniya me ruswai hai aur un ke liye aakhirat me bara azaab -",
+      "roman_urdu": "Aur is se barh kar zalim kaun jo Allah ki masajid ko roke un me naam-e-Khuda liye jane se aur un ki weerani me koshish kare unko na pahunchta tha ke masajid me jayein magar darte hue un ke liye duniya me ruswai hai aur un ke liye aakhirat me bara azaab -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -994,7 +994,7 @@
       "surah": 2,
       "ayah": 124,
       "urdu": "اور جب (ف۲۲۳) ابراہیم کو اس کے رب نے کچھ باتوں سے آزمایا (ف۲۲٤) تو اس نے وہ پوری کر دکھائیں (ف۲۲۵) فرمایا میں تمہیں لوگوں کا پیشوا بنانے والا ہوں عرض کی اور میری اولاد سے فرمایا میرا عہد ظالموں کو نہیں پہنچتا ۔ (ف۲۲٦)",
-      "roman_urdu": "Aur jab Ibrahim ko us ke Rab ne kuch baton se aazmaya to us ne woh poori kar dikhai farmaaya main tumhein logon ka peshwa banane wala hoon arz ki aur meri aulaad se farmaaya mera ahad zalimon ko nahi pohchta -",
+      "roman_urdu": "Aur jab Ibrahim ko us ke Rab ne kuch baton se aazmaya to us ne woh poori kar dikhai farmaaya main tumhein logon ka peshwa banane wala hoon arz ki aur meri aulaad se farmaaya mera ahad zalimon ko nahi pahunchta -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1082,7 +1082,7 @@
       "surah": 2,
       "ayah": 135,
       "urdu": "اور کتابی بولے (ف۲٤۵) یہودی یا نصرانی ہوجاؤ راہ پاؤ گے تم فرماؤ بلکہ ہم تو ابراہیم کا دین لیتے ہیں جو ہر باطل سے جدا تھے اور مشرکوں سے نہ تھے ۔ (ف۲٤٦)",
-      "roman_urdu": "Aur kitabi bole Yahudi ya Nasrani ho jao raah paoge tum farmaon balke hum to Ibrahim ka deen lete hain jo har baatil se juda the aur mushrikon se na the -",
+      "roman_urdu": "Aur kitabi bole Yahudi ya Nasrani ho jao raah paoge tum farmao balke hum to Ibrahim ka deen lete hain jo har baatil se juda the aur mushrikon se na the -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1114,7 +1114,7 @@
       "surah": 2,
       "ayah": 139,
       "urdu": "تم فرماؤ اللہ کے بارے میں جھگڑتے ہو (ف۲۵۰) حالانکہ وہ ہمارا بھی مالک ہے اور تمہارا بھی (ف۲۵۱) اور ہماری کرنی (ہمارے اعمال) ہمارے ساتھ اور تمہاری کرنی (تمہارے اعمال) تمہارے ساتھ اور ہم نرے اسی کے ہیں ۔ (ف۲۵۲)",
-      "roman_urdu": "Tum farmaon Allah ke bare me jhagar rahe ho halanke woh hamara bhi Maalik hai aur tumhara bhi aur hamari karni (hamare a’maal) hamare sath aur tumhari karni (tumhare a’maal) tumhare sath aur hum nire usi ke hain -",
+      "roman_urdu": "Tum farmao Allah ke bare me jhagar rahe ho halanke woh hamara bhi Maalik hai aur tumhara bhi aur hamari karni (hamare a’maal) hamare sath aur tumhari karni (tumhare a’maal) tumhare sath aur hum nire usi ke hain -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1138,7 +1138,7 @@
       "surah": 2,
       "ayah": 142,
       "urdu": "اب کہیں گے (ف ۲۵۵) بیوقوف لوگ، کس نے پھیردیامسلمانوں کو، ان کے اس قبلہ سے، جس پر تھے (ف۲۵٦) تم فرمادو کہ پورب پچھم (مشرق مغرب) سب اللہ ہی کا ہے (ف۲۵۷) جسے چاہے سیدھی راہ چلاتا ہے۔",
-      "roman_urdu": "Ab kahenge baiwaqoof log, kis ne pher diya Musalmanon ko, un ke is qibla se, jis par thay tum farma do ke poorab picham (mashriq maghrib) sab Allah hi ka hai jise chahe seedhi raah chalata hai.",
+      "roman_urdu": "Ab kahenge bewaqoof log, kis ne pher diya Musalmanon ko, un ke is qibla se, jis par thay tum farma do ke poorab picham (mashriq maghrib) sab Allah hi ka hai jise chahe seedhi raah chalata hai.",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1154,7 +1154,7 @@
       "surah": 2,
       "ayah": 144,
       "urdu": "ہم دیکھ رہے ہیں بار بار تمہارا آسمان کی طرف منہ کرنا (ف ۲٦۲) تو ضرور ہم تمہیں پھیر دیں گے اس قبلہ کی طرف جس میں تمہاری خوشی ہے ابھی اپنا منہ پھیر دو مسجد حرام کی طرف اور اے مسلمانو! تم جہاں کہیں ہو اپنا منہ اسی کی طرف کرو (ف۲٦۳) اور وہ جنہیں کتاب ملی ہے ضرور جانتے کہ یہ انکے رب کی طرف سے حق ہے (ف۲٦٤) اور اللہ ان کے کوتکوں (اعمال) سے بےخبر نہیں ۔",
-      "roman_urdu": "Hum dekh rahe hain baar baar tumhara aasman ki taraf munh karna to zaroor hum tumhein pher denge is qibla ki taraf jismein tumhari khushi hai abhi apna munh pher do Masjid Haraam ki taraf aur aye Muslamano! tum jahan kahin ho apna munh isi ki taraf karo aur woh jinhein kitaab mili hai zaroor jaante ke ye unke Rab ki taraf se haq hai aur Allah unke kotkon (a’maal) se be khabar nahi -",
+      "roman_urdu": "Hum dekh rahe hain baar baar tumhara aasman ki taraf munh karna to zaroor hum tumhein pher denge is qibla ki taraf jismein tumhari khushi hai abhi apna munh pher do Masjid Haraam ki taraf aur aye Musalmano! tum jahan kahin ho apna munh isi ki taraf karo aur woh jinhein kitaab mili hai zaroor jaante ke ye unke Rab ki taraf se haq hai aur Allah unke kotkon (a’maal) se be khabar nahi -",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1202,7 +1202,7 @@
       "surah": 2,
       "ayah": 150,
       "urdu": "اور اے محبوب تم جہاں سے آؤ اپنا منہ مسجد حرام کی طرف کرو اور اے مسلمانو! تم جہاں کہیں ہو اپنا منہ اسی کی طرف کرو کہ لوگوں کو تم پر کوئی حجت نہ رہے (ف۲۷۳) مگر جو ان میں ناانصافی کریں (ف۲۷٤) تو ان سے نہ ڈرو اور مجھ سے ڈرو اور یہ اس لئے ہے کہ میں اپنی نعمت تم پر پوری کروں اور کسی طرح تم ہدایت پاؤ، (۱۵۰)",
-      "roman_urdu": "Aur aye mehboob tum jahan se aao apna munh Masjid Haraam ki taraf karo aur aye Muslamano! tum jahan kahin ho apna munh isi ki taraf karo ke logon ko tum par koi hujjat na rahe magar jo un mein na-insafi karein to unse na daro aur mujhse daro aur ye is liye hai ke main apni ni’mat tum par poori karoon aur kisi tarah tum hidayat pao,",
+      "roman_urdu": "Aur aye mehboob tum jahan se aao apna munh Masjid Haraam ki taraf karo aur aye Musalmano! tum jahan kahin ho apna munh isi ki taraf karo ke logon ko tum par koi hujjat na rahe magar jo un mein na-insafi karein to unse na daro aur mujhse daro aur ye is liye hai ke main apni ni’mat tum par poori karoon aur kisi tarah tum hidayat pao,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1218,7 +1218,7 @@
       "surah": 2,
       "ayah": 152,
       "urdu": "تو میری یاد کرو میں تمہارا چرچا کروں گا (ف۲۷۸) اور میرا حق مانو اور میری ناشکری نہ کرو ۔",
-      "roman_urdu": "To meri yaad karo main tumhara charcha karoonga aur mera haq maano aur meri nashukri na karo-",
+      "roman_urdu": "To meri yaad karo main tumhara charcha karoonga aur mera haq maano aur meri naashukri na karo-",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1258,7 +1258,7 @@
       "surah": 2,
       "ayah": 157,
       "urdu": "یہ لوگ ہیں جن پر ان کے رب کی دروُ دیں ہیں اور رحمت اور یہی لوگ راہ پر ہیں ،",
-      "roman_urdu": "Ye log hain jin par unke Rab ki durooden hain aur rehamat aur yahi log raah par hain,",
+      "roman_urdu": "Ye log hain jin par unke Rab ki durooden hain aur rehmat aur yahi log raah par hain,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1306,7 +1306,7 @@
       "surah": 2,
       "ayah": 163,
       "urdu": "اور تمہارا معبود ایک معبود ہے (ف۲۹۱) اس کے سوا کوئی معبود نہیں مگر وہی بڑی رحمت والا مہربان",
-      "roman_urdu": "Aur tumhara ma’bood ek ma’bood hai uske siwa koi ma’bood nahi magar wahi badi rehamat wala meherbaan",
+      "roman_urdu": "Aur tumhara ma’bood ek ma’bood hai uske siwa koi ma’bood nahi magar wahi badi rehmat wala meherbaan",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1338,7 +1338,7 @@
       "surah": 2,
       "ayah": 167,
       "urdu": "اور کہیں گے پیرو کاش ہمیں لوٹ کر جانا ہوتا (دنیا میں) تو ہم ان سے توڑ دیتے جیسے انہوں نے ہم سے توڑ دی، یونہی اللہ انہیں دکھائے گا ان کے کام ان پر حسرتیں ہو کر (ف۲۹۵) اور وہ دوزخ سے نکلنے والے نہیں",
-      "roman_urdu": "Aur kahenge pairo kaash humein laut kar jaana hota (duniya mein) to hum unse tod dete jaise unhon ne humse tod di, yunhi Allah unhein dikhayega unke kaam unpar hasraton ho kar aur woh dozakh se nikalne wale nahi",
+      "roman_urdu": "Aur kahenge pairo kaash humein laut kar jaana hota (duniya mein) to hum unse tod dete jaise unhon ne humse tod di, yunhi Allah unhein dikhayega unke kaam unpar hasratein ho kar aur woh dozakh se nikalne wale nahi",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1466,7 +1466,7 @@
       "surah": 2,
       "ayah": 183,
       "urdu": "اے ایمان والو! (ف۳۲٤) تم پر روزے فرض کیے گئے جیسے اگلوں پر فرض ہوئے تھے کہ کہیں تمہیں پرہیزگاری ملے ، (ف۳۲۵)",
-      "roman_urdu": "Aye imaan walon! tum par roze farz kiye gaye jaise uglon par farz huwe thay ke kahin tumhein parhez gaari mile,",
+      "roman_urdu": "Aye imaan walon! tum par roze farz kiye gaye jaise aglon par farz huwe thay ke kahin tumhein parhez gaari mile,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1474,7 +1474,7 @@
       "surah": 2,
       "ayah": 184,
       "urdu": "گنتی کے دن ہیں (ف۳۲٦) تو تم میں جو کوئی بیمار یا سفر میں ہو (ف۳۲۷) تو اتنے روزے اور دنوں میں اور جنہیں اس کی طاقت نہ ہو وہ بدلہ دیں ایک مسکین کا کھانا (ف۳۲۸) پھر جو اپنی طرف سے نیکی زیادہ کرے (ف۳۲۹) تو وہ اس کے لئے بہتر ہے اور روزہ رکھنا تمہارے لئے زیادہ بھلا ہے اگر تم جانو (ف۳۳۰)",
-      "roman_urdu": "Ginti ke din hain to tum mein jo koi beemar ya safar mein ho to itne roze aur dino mein aur jinhon iski taqat na ho woh badla dein ek miskeen ka khana phir jo apni taraf se neki zyada kare to woh uske liye behtar hai aur roza rakhna tumhare liye zyada bhala hai agar tum jaano",
+      "roman_urdu": "Ginti ke din hain to tum mein jo koi beemar ya safar mein ho to itne roze aur dino mein aur jinhein iski taqat na ho woh badla dein ek miskeen ka khana phir jo apni taraf se neki zyada kare to woh uske liye behtar hai aur roza rakhna tumhare liye zyada bhala hai agar tum jaano",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1482,7 +1482,7 @@
       "surah": 2,
       "ayah": 185,
       "urdu": "رمضان کا مہینہ جس میں قرآن اترا (ف۳۳۱) لوگوں کے لئے ہدایت اور رہنمائی اور فیصلہ کی روشن باتیں تو تم میں جو کوئی یہ مہینہ پائے، ضرور اس کے روزے رکھے اور جو بیمار یا سفر میں ہو تو اتنے روزے اور دنوں میں اللہ تم پر آسانی چاہتا ہے اور تم پر دشواری نہیں چاہتا اور اس لئے کہ تم گنتی پوری کرو (ف۳۳۲) اور اللہ کی بڑائی بولو اس پر کہ اس نے تمہیں ہدایت کی اور کہیں تم حق گزار ہو،",
-      "roman_urdu": "Ramazan ka mahina jismein Qur’an utara logon ke liye hidayat aur rehnumai aur faisla ki roshan baatein to tum mein jo koi ye mahina paaye, zaroor uske roze rakhe aur jo beemar ya safar mein ho to itne roze aur dino mein Allah tum par aasaani chahta hai aur tum par dushwari nahi chahta aur is liye ke tum ginti poori karo aur Allah ki baddayi bolo is par ke usne tumhein hidayat ki aur kahin tum haqq guzaar ho,",
+      "roman_urdu": "Ramazan ka mahina jismein Qur’an utara logon ke liye hidayat aur rehnumai aur faisla ki roshan baatein to tum mein jo koi ye mahina paaye, zaroor uske roze rakhe aur jo beemar ya safar mein ho to itne roze aur dino mein Allah tum par aasaani chahta hai aur tum par dushwari nahi chahta aur is liye ke tum ginti poori karo aur Allah ki badaai bolo is par ke usne tumhein hidayat ki aur kahin tum haqq guzaar ho,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1610,7 +1610,7 @@
       "surah": 2,
       "ayah": 201,
       "urdu": "اور کوئی یوں کہتا ہے کہ اے رب ہمارے! ہمیں دنیا میں بھلائی دے اور ہمیں آخرت میں بھلائی دے اور ہمیں عذاب دوزخ سے بچا (ف۳۸۷)",
-      "roman_urdu": "Aur koi yun kahta hai ke aye Rab hamare! humein duniya mein bhalayi de aur humein aakhrat mein bhalayi de aur humein azaab dozakh se bacha.",
+      "roman_urdu": "Aur koi yun kahta hai ke aye Rab hamare! humein duniya mein bhalayi de aur humein aakhirat mein bhalayi de aur humein azaab dozakh se bacha.",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1826,7 +1826,7 @@
       "surah": 2,
       "ayah": 228,
       "urdu": "اور طلاق والیاں اپنی جانوں کو روکے رہیں تین حیض تک (ف٤٤۱) اور انہیں حلال نہیں کہ چھپائیں وہ جو اللہ نے ان کے پیٹ میں پیدا کیا (ف٤٤۲) اگر اللہ اور قیامت پر ایمان رکھتی ہیں (ف٤٤۳) اور ان کے شوہروں کو اس مدت کے اندر ان کے پھیر لینے کا حق پہنچتا ہے اگر ملاپ چاہیں (ف٤٤٤) اور عورتوں کا بھی حق ایسا ہی ہے جیسا ان پر ہے شرع کے موافق (ف٤٤۵) اور مردوں کو ان پر فضیلت ہے، اور اللہ غالب حکمت والا ہے،",
-      "roman_urdu": "Aur talaaq waliyan apni jaanon ko roke rahen teen haiz tak aur unhein halal nahi ke chhupayen woh jo Allah ne unke pait mein paida kiya agar Allah aur Qayamat par imaan rakhti hain aur unke shoharon ko is muddat ke andar unke pher lene ka haq pohchta hai agar milaap chahen aur aurton ka bhi haq aisa hi hai jaisa un par hai shara’ ke muwafiq aur mardon ko unpar fazilat hai, aur Allah Ghalib Hikmat wala hai.",
+      "roman_urdu": "Aur talaaq waliyan apni jaanon ko roke rahen teen haiz tak aur unhein halal nahi ke chhupayen woh jo Allah ne unke pait mein paida kiya agar Allah aur Qayamat par imaan rakhti hain aur unke shoharon ko is muddat ke andar unke pher lene ka haq pahunchta hai agar milaap chahen aur aurton ka bhi haq aisa hi hai jaisa un par hai shara’ ke muwafiq aur mardon ko unpar fazilat hai, aur Allah Ghalib Hikmat wala hai.",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1882,7 +1882,7 @@
       "surah": 2,
       "ayah": 235,
       "urdu": "اور تم پر گناہ نہیں اس بات میں جو پردہ رکھ کر تم عورتوں کے نکاح کا پیام دو یا اپنے دل میں چھپا رکھو اللہ جانتا ہے کہ اب تم ان کی یاد کرو گے (ف٤۷۵) ہاں ان سے خفیہ وعدہ نہ کر رکھو مگر یہ کہ اتنی بات کہو جو شرع میں معروف ہے، اور نکاح کی گرہ پکی نہ کرو جب تک لکھا ہوا حکم اپنی میعاد کو نہ پہنچ لے (ف٤۷٦) اور جان لو کہ اللہ تمہارے دل کی جانتا ہے تو اس سے ڈرو اور جان لو کہ اللہ بخشنے والا حلم والا ہے،",
-      "roman_urdu": "Aur tum par gunaah nahi is baat mein jo parda rakh kar tum aurton ke nikah ka payam do ya apne dil mein chhupa rakho Allah jaanta hai ke ab tum unki yaad karoge haan unse khufiya wada na kar rakho magar ye ke itni baat kaho jo shara’ mein ma’roof hai, aur nikah ki girah paki na karo jab tak likha hua hukm apni miyaad ko na pohanch le aur jaan lo ke Allah tumhare dil ki jaanta hai to us se daro aur jaan lo ke Allah bakhshne wala Haleem wala hai.",
+      "roman_urdu": "Aur tum par gunaah nahi is baat mein jo parda rakh kar tum aurton ke nikah ka payam do ya apne dil mein chhupa rakho Allah jaanta hai ke ab tum unki yaad karoge haan unse khufiya wada na kar rakho magar ye ke itni baat kaho jo shara’ mein ma’roof hai, aur nikah ki girah paki na karo jab tak likha hua hukm apni miyaad ko na pohanch le aur jaan lo ke Allah tumhare dil ki jaanta hai to us se daro aur jaan lo ke Allah bakhshne wala hilm wala hai.",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2122,7 +2122,7 @@
       "surah": 2,
       "ayah": 265,
       "urdu": "اور ان کی کہاوت جو اپنے مال اللہ کی رضا چاہنے میں خرچ کرتے ہیں اور اپنے دل جمانے کو (ف۵۵٦) اس باغ کی سی ہے جو بھوڑ (رتیلی زمین) پر ہو اس پر زور کا پانی پڑا تو دُونے میوے لایا پھر اگر زور کا مینھ اسے نہ پہنچے تو اوس کافی ہے (ف۵۵۷) اور اللہ تمہارے کام دیکھ رہا ہے (ف۵۵۸)",
-      "roman_urdu": "Aur unki kahawat jo apne maal Allah ki raza chahne mein kharch karte hain aur apne dil jamaney ko, us bagh ki si hai jo bhoor (rateeli zameen) par ho. Us par zor ka paani pada to doone mewe laya, phir agar zor ka mainh use na pahunche to os kafi hai. Aur Allah tumhare kaam dekh raha hai.",
+      "roman_urdu": "Aur unki kahawat jo apne maal Allah ki raza chahne mein kharch karte hain aur apne dil jamaney ko, us bagh ki si hai jo bhoor (rateeli zameen) par ho. Us par zor ka paani pada to doone mewe laya, phir agar zor ka meenh use na pahunche to os kafi hai. Aur Allah tumhare kaam dekh raha hai.",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2281,8 +2281,8 @@
       "id": "2:285",
       "surah": 2,
       "ayah": 285,
-      "urdu": "سب نے مانا (ف٦۲۰) اللہ اور اس کے فرشتوں اور اس کی کتابوں اور اس کے رسولوں کو (ف٦۲۱) یہ کہتے ہوئے کہ ہم اس کے کسی رسول پر ایمان لانے میں فرق نہیں کرتے (ف٦۲۲) اور عرض کی کہ ہم نے سنا اور مانا (ف٦۲۳) تیری معافی ہو اے رب ہمارے! اور تیری ہی طرف پھرنا ہے،",
-      "roman_urdu": "Sab ne maana Allah aur uske farishton aur uski kitabon aur uske Rasoolon ko, ye kehte hue ke hum uske kisi Rasool par imaan laane mein farq nahi karte. Aur arz ki ke humne suna aur maana, teri maafi ho ae Rab hamare! Aur teri hi taraf phirna hai.",
+      "urdu": "رسول ایمان لایا اس پر جو اس کے رب کے پاس سے اس پر اترا اور ایمان والے، سب نے مانا (ف٦۲۰) اللہ اور اس کے فرشتوں اور اس کی کتابوں اور اس کے رسولوں کو (ف٦۲۱) یہ کہتے ہوئے کہ ہم اس کے کسی رسول پر ایمان لانے میں فرق نہیں کرتے (ف٦۲۲) اور عرض کی کہ ہم نے سنا اور مانا (ف٦۲۳) تیری معافی ہو اے رب ہمارے! اور تیری ہی طرف پھرنا ہے،",
+      "roman_urdu": "Rasool imaan laaya us par jo uske Rab ke paas se us par utra aur imaan wale, sab ne maana Allah aur uske farishton aur uski kitabon aur uske Rasoolon ko, ye kehte hue ke hum uske kisi Rasool par imaan laane mein farq nahi karte. Aur arz ki ke humne suna aur maana, teri maafi ho ae Rab hamare! Aur teri hi taraf phirna hai.",
       "review_status": "source_roman_review_required"
     },
     {

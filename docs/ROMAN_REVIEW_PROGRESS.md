@@ -5,6 +5,18 @@ stored Urdu, starting from the beginning. The first pass through Surah 114 is
 available for the owner to review; it remains provisional, and the
 discrepancies listed below still require verification against the source.
 
+- Second editorial comparison pass: Al-Fatiha 1:1–1:7 and Al-Baqarah
+  2:1–2:286. Next: Al-e-Imran 3:1. This is a further reading and spelling
+  check, not scholarly certification or a guarantee that no errors remain.
+- In Al-Baqarah, Urdu 2:3 was missing "raah"; 2:57 had the opening of
+  2:58 attached in Urdu and Roman. The missing word was restored and both
+  translations were realigned. Urdu 2:69 had an incomplete word and Roman
+  misspelled "dahdahati". Urdu and Roman 2:285 omitted the opening phrase;
+  the draft restores it after comparison with a separately indexed Kanzul
+  Iman edition (https://www.dawateislami.net/quran/surah-al-baqarah/ayat-285/translation-2/tafseer).
+  Compare 2:219–220's split and 2:226's wording with the original and an
+  authoritative reference: the supplied source's Urdu 2:226 and its English
+  rendering appear to differ in meaning. The Urdu and Roman remain flagged.
 - First comparison pass: Al-Fatiha 1:1–1:7, Al-Baqarah 2:1–2:286,
   Al-e-Imran 3:1–3:200, An-Nisa 4:1–4:176, Al-Ma'idah 5:1–5:120,
   Al-An'am 6:1–6:165, Al-A'raf 7:1–7:206, Al-Anfal 8:1–8:75, and
@@ -48,7 +60,7 @@ discrepancies listed below still require verification against the source.
   scholarly verification; the source discrepancies below need resolution
   before claiming all ayat are verified.
 - Some stored Urdu rows appear incomplete or contain apparent transcription
-  errors (for example 2:3). Do not silently change Urdu or remove words from
+  errors. Do not silently change Urdu or remove words from
   Roman Urdu solely to match an obviously incomplete source; flag such cases
   for comparison with the original archive or authoritative source.
 - Al-e-Imran 3:149–3:200 had Roman entries shifted relative to the Urdu; the
