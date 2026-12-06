@@ -1,7 +1,7 @@
 # Roman Urdu spelling review
 
 The project owner requested a verse-by-verse review of Roman Urdu against the
-stored Urdu, starting from the beginning. The first pass through Surah 70 is
+stored Urdu, starting from the beginning. The first pass through Surah 114 is
 available for the owner to review; it remains provisional, and the
 discrepancies listed below still require verification against the source.
 
@@ -28,10 +28,25 @@ discrepancies listed below still require verification against the source.
   Al-Mumtahanah 60:1–60:13, As-Saff 61:1–61:14, Al-Jumu'ah 62:1–62:11,
   Al-Munafiqun 63:1–63:11, At-Taghabun 64:1–64:18, At-Talaq 65:1–65:12,
   At-Tahrim 66:1–66:12, Al-Mulk 67:1–67:30, Al-Qalam 68:1–68:52,
-  Al-Haqqah 69:1–69:52, and Al-Ma'arij 70:1–70:44.
-- Next: Nuh 71:1. The first pass is an editorial spelling and wording
-  check, not independent scholarly verification; the source discrepancies
-  below need resolution before claiming all ayat are verified.
+  Al-Haqqah 69:1–69:52, Al-Ma'arij 70:1–70:44, Nuh 71:1–71:28,
+  Al-Jinn 72:1–72:28, Al-Muzzammil 73:1–73:20, Al-Muddaththir 74:1–74:56,
+  Al-Qiyamah 75:1–75:40, Al-Insan 76:1–76:31, Al-Mursalat 77:1–77:50,
+  An-Naba 78:1–78:40, An-Nazi'at 79:1–79:46, Abasa 80:1–80:42,
+  At-Takwir 81:1–81:29, Al-Infitar 82:1–82:19, Al-Mutaffifin 83:1–83:36,
+  Al-Inshiqaq 84:1–84:25, Al-Buruj 85:1–85:22, At-Tariq 86:1–86:17,
+  Al-A'la 87:1–87:19, Al-Ghashiyah 88:1–88:26, Al-Fajr 89:1–89:30,
+  Al-Balad 90:1–90:20, Ash-Shams 91:1–91:15, Al-Layl 92:1–92:21,
+  Ad-Duha 93:1–93:11, Ash-Sharh 94:1–94:8, At-Tin 95:1–95:8,
+  Al-Alaq 96:1–96:19, Al-Qadr 97:1–97:5, Al-Bayyinah 98:1–98:8,
+  Az-Zalzalah 99:1–99:8, Al-Adiyat 100:1–100:11, Al-Qari'ah 101:1–101:11,
+  At-Takathur 102:1–102:8, Al-Asr 103:1–103:3, Al-Humazah 104:1–104:9,
+  Al-Fil 105:1–105:5, Quraysh 106:1–106:4, Al-Ma'un 107:1–107:7,
+  Al-Kawthar 108:1–108:3, Al-Kafirun 109:1–109:6, An-Nasr 110:1–110:3,
+  Al-Masad 111:1–111:5, Al-Ikhlas 112:1–112:4, Al-Falaq 113:1–113:5,
+  and An-Nas 114:1–114:6.
+- The first pass is an editorial spelling and wording check, not independent
+  scholarly verification; the source discrepancies below need resolution
+  before claiming all ayat are verified.
 - Some stored Urdu rows appear incomplete or contain apparent transcription
   errors (for example 2:3). Do not silently change Urdu or remove words from
   Roman Urdu solely to match an obviously incomplete source; flag such cases
@@ -171,5 +186,15 @@ discrepancies listed below still require verification against the source.
 - Compare stored Urdu 51:23, 52:18, 57:11, 59:7, 68:26 and 70:14 with the
   archive: they appear to contain missing or incorrect wording. Roman 52:18
   and 57:11 include provisional corrections; these are not source-verified.
+- Stored Urdu 72:10, 73:3, 73:20, 75:8, 75:23, 76:2, 76:26, 83:24,
+  77:5, 85:8, 87:1, 91:9, 92:13 and 113:5 appears incomplete, mistyped or unclear.
+  Roman includes provisional corrections where the intended wording seemed
+  clear, but these entries still need comparison with the source archive.
+- Al-Qiyamah 75:15–16, Al-Mursalat 77:32–33 and At-Takwir 81:20–21 had phrases across the wrong
+  ayah boundary. Al-Buruj 85:6 combined 85:7, shifting Roman rows through
+  85:21; the draft separates and realigns them and transcribes 85:22 from
+  stored Urdu. Al-Alaq 96:2–3 and At-Takathur 102:1–8 also had boundary or
+  alignment problems; the Roman entries have been separated and realigned.
+  Check these repairs against the source archive.
 - Keep the user-supplied correction to 9:129 intact. Preserve ayah IDs and
   source attribution. Do not mark text as user-verified without user review.

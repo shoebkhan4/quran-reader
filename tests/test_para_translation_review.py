@@ -22,6 +22,32 @@ EXPECTED = {
 
 
 class ParaTranslationReviewTest(unittest.TestCase):
+    def test_roman_boundaries_from_al_mursalat_through_at_takathur(self):
+        records = {}
+        for juz in (29, 30):
+            document = json.loads((ROOT / f'data/para-{juz}.translation.review.json').read_text(encoding='utf-8'))
+            records.update({verse['id']: verse for verse in document['verses']})
+        for verse_id, phrase in {
+            '75:15': 'jab bhi na suna jaayega', '75:16': 'quran ke saath',
+            '77:32': 'jaise oonche mahal', '77:33': 'zard rang ke oont',
+            '81:20': 'arsh ke huzoor', '81:21': 'hukm maana jaata hai',
+            '85:6': 'kinaron par baithe', '85:7': 'khud gawah',
+            '85:8': 'imaan laaye', '85:9': 'aasmanon aur zameen ki saltanat',
+            '85:20': 'ghere hue', '85:21': 'sharaf wala quran',
+            '85:22': 'lauh-e-mahfooz', '96:2': 'khoon ki phatak',
+            '96:3': 'padho aur tumhara rab', '102:1': 'maal ki zyada talabi',
+            '102:2': 'qabron ka munh', '102:3': 'jald jaan jaoge',
+            '102:4': 'phir haan haan', '102:5': 'yaqeen ka jaanna',
+            '102:6': 'jahannam ko dekhoge', '102:7': 'yaqini dekhna',
+            '102:8': 'nematon ki pursish',
+        }.items():
+            with self.subTest(verse_id=verse_id):
+                self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+        self.assertNotIn('khud gawah', records['85:6']['roman_urdu'].lower())
+        self.assertNotIn('jab bhi na suna', records['75:16']['roman_urdu'].lower())
+        self.assertNotIn('qabron ka munh', records['102:1']['roman_urdu'].lower())
+        self.assertEqual(records['85:22']['review_status'], 'roman_transliteration_review_required')
+
     def test_roman_boundaries_from_al_qamar_to_al_jumuah(self):
         records = {}
         for juz in (27, 28):
