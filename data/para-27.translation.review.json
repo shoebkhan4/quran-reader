@@ -2202,7 +2202,7 @@
       "surah": 56,
       "ayah": 1,
       "urdu": "جب ہولے گی وہ ہونے والی (ف۲)",
-      "roman_urdu": "Jab hole gi woh hone wali",
+      "roman_urdu": "Jab ho legi woh hone wali",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2234,7 +2234,7 @@
       "surah": 56,
       "ayah": 5,
       "urdu": "اور پہاڑ ریزہ ریزہ ہوجائیں گے چورا ہوکر",
-      "roman_urdu": "Aur pahaar reza reza ho jaayenge choora ho kar",
+      "roman_urdu": "Aur pahaad reza reza ho jaayenge choora ho kar",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2393,7 +2393,7 @@
       "id": "56:25",
       "surah": 56,
       "ayah": 25,
-      "urdu": "اس میں نہ سنیں گے نہ کوئی بیکار بات نہ گنہگاری (ف۲۲)",
+      "urdu": "اس میں نہ سنیں گے کوئی بیکار بات نہ گنہگاری (ف۲۲)",
       "roman_urdu": "Us mein na sunein ge koi bekaar baat na gunah gaari",
       "review_status": "source_roman_review_required"
     },
@@ -2481,7 +2481,7 @@
       "id": "56:36",
       "surah": 56,
       "ayah": 36,
-      "urdu": "تو انہیں بنایا کنواریاں اپنے شوہر پر پیاریاں،",
+      "urdu": "تو انہیں بنایا کنواریاں،",
       "roman_urdu": "To unhein banaya kunwaariyan,",
       "review_status": "source_roman_review_required"
     },
@@ -2489,7 +2489,7 @@
       "id": "56:37",
       "surah": 56,
       "ayah": 37,
-      "urdu": "انہیں پیار دلائیاں ایک عمر والیاں (ف۲۹)",
+      "urdu": "اپنے شوہر پر پیاریاں، انہیں پیار دلائیاں ایک عمر والیاں (ف۲۹)",
       "roman_urdu": "Apne shauhar par pyaariyan, unhein pyaar dilaaiyan ek umar waaliyan",
       "review_status": "source_roman_review_required"
     },
@@ -2642,7 +2642,7 @@
       "surah": 56,
       "ayah": 56,
       "urdu": "یہ ان کی مہمانی ہے انصاف کے دن،",
-      "roman_urdu": "Yeh unki mehman nawazi hai insaaf ke din,",
+      "roman_urdu": "Yeh unki mehmani hai insaaf ke din,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -2681,7 +2681,7 @@
       "id": "56:61",
       "surah": 56,
       "ayah": 61,
-      "urdu": "کہ تم جیسے اور بدل دیں اور تمہاری صورتیں وہ کردیں جس کی تمہیں حبر نہیں (ف٤٤)",
+      "urdu": "کہ تم جیسے اور بدل دیں اور تمہاری صورتیں وہ کردیں جس کی تمہیں خبر نہیں (ف٤٤)",
       "roman_urdu": "Ke tum jaise aur badal dein aur tumhari sooratein woh kar dein jis ki tumhein khabar nahin",
       "review_status": "source_roman_review_required"
     },
@@ -2761,7 +2761,7 @@
       "id": "56:71",
       "surah": 56,
       "ayah": 71,
-      "urdu": "تو بھلا بتاؤں تو وہ آگ جو تم روشن کرتے ہو (ف۵۵)",
+      "urdu": "تو بھلا بتاؤ تو وہ آگ جو تم روشن کرتے ہو (ف۵۵)",
       "roman_urdu": "To bhala batao to woh aag jo tum roshan karte ho",
       "review_status": "source_roman_review_required"
     },
@@ -2938,7 +2938,7 @@
       "surah": 56,
       "ayah": 93,
       "urdu": "تو اس کی مہمانی کھولتا پانی،",
-      "roman_urdu": "To uski mehman nawazi kholta paani,",
+      "roman_urdu": "To uski mehmani kholta paani,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -3018,7 +3018,7 @@
       "surah": 57,
       "ayah": 7,
       "urdu": "اللہ اور اس کے رسول پر ایمان لاؤ اور اس کی راہ میں کچھ وہ خرچ کرو جس میں تمہیں اَوروں کا جانشین کیا (ف۱۹) تو جو تم میں ایمان لائے اور اس کی راہ میں خرچ کیا ان کے لیے بڑا ثواب ہے،",
-      "roman_urdu": "Allah aur uske Rasool par imaan lao aur uski raah mein kuchh woh kharch karo jis mein tumhein auron ka jaanasheen kiya to jo tum mein imaan laaye aur uski raah mein kharch kiya unke liye bada sawaab hai,",
+      "roman_urdu": "Allah aur uske Rasool par imaan lao aur uski raah mein kuchh woh kharch karo jis mein tumhein auron ka jaansheen kiya to jo tum mein imaan laaye aur uski raah mein kharch kiya unke liye bada sawaab hai,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -3049,8 +3049,8 @@
       "id": "57:11",
       "surah": 57,
       "ayah": 11,
-      "urdu": "کون ہے جو اللہ کو قرض دے اچھا قرض (ف۳۰) تو وہ اس کے لیے دونے کرے اور اللہ کو عزت کا ثواب دے،",
-      "roman_urdu": "Kaun hai jo Allah ko qarz de achha qarz to woh uske liye doune kare aur us ko izzat ka sawaab de,",
+      "urdu": "کون ہے جو اللہ کو قرض دے اچھا قرض (ف۳۰) تو وہ اس کے لیے دونے کرے اور اس کو عزت کا ثواب ہے،",
+      "roman_urdu": "Kaun hai jo Allah ko qarz de achha qarz to woh uske liye doune kare aur us ko izzat ka sawaab hai,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -3145,8 +3145,8 @@
       "id": "57:23",
       "surah": 57,
       "ayah": 23,
-      "urdu": "اس لیے کہ غم نہ کھاؤ اس (ف۷۲) پر جو ہاتھ سے جائے اور خوش نہ ہو (ف۷۳) اس پر جو تم کو دیا (ف۷٤) اور اللہ کو نہیں کوئی اترونا (شیخی بگھارنے والا) بڑائی مارنے والا،",
-      "roman_urdu": "Is liye ke gham na khao us par jo haath se jaye aur khush na ho us par jo tumko diya aur Allah ko nahin koi utarona (shekhi baghaarne wala) barai maarne wala,",
+      "urdu": "اس لیے کہ غم نہ کھاؤ اس (ف۷۲) پر جو ہاتھ سے جائے اور خوش نہ ہو (ف۷۳) اس پر جو تم کو دیا (ف۷٤) اور اللہ کو نہیں بھاتا کوئی اترونا (شیخی بگھارنے والا) بڑائی مارنے والا،",
+      "roman_urdu": "Is liye ke gham na khao us par jo haath se jaye aur khush na ho us par jo tumko diya aur Allah ko nahin bhaata koi utarona (shekhi baghaarne wala) barai maarne wala,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -3161,7 +3161,7 @@
       "id": "57:25",
       "surah": 57,
       "ayah": 25,
-      "urdu": "بیشک ہم نے اپنے رسولوں کو دلیلوں کے ساتھ بھیجا اور ان کے ساتھ کتاب (ف۷۸) اور عدل کی ترازو اتاری (ف۷۹) کہ لوگ انصاف پر قائم ہوں (ف۸۰) اور ہم نے لوہا اتارا (ف۸۱) اس میں سخت آنچ (نقصان) (ف۸۲) اور لوگوں کے فائدے (ف۸۳) اور اس لیے کہ اللہ دیکھے اس کو جو بےدیکھے اس کی (ف۸٤) اور اس کے رسولوں کی مدد کرتا ہے، بیشک اللہ قورت والا غالب ہے (ف۸۵)",
+      "urdu": "بیشک ہم نے اپنے رسولوں کو دلیلوں کے ساتھ بھیجا اور ان کے ساتھ کتاب (ف۷۸) اور عدل کی ترازو اتاری (ف۷۹) کہ لوگ انصاف پر قائم ہوں (ف۸۰) اور ہم نے لوہا اتارا (ف۸۱) اس میں سخت آنچ (نقصان) (ف۸۲) اور لوگوں کے فائدے (ف۸۳) اور اس لیے کہ اللہ دیکھے اس کو جو بےدیکھے اس کی (ف۸٤) اور اس کے رسولوں کی مدد کرتا ہے، بیشک اللہ قوت والا غالب ہے (ف۸۵)",
       "roman_urdu": "Beshak humne apne Rasoolon ko daleelon ke saath bheja aur unke saath kitaab aur adl ki tarazu utaari ke log insaaf par qaaim hon aur humne loha utaara us mein sakht aanch (nuqsaan) aur logon ke faayde aur is liye ke Allah dekhe usko jo be dekhe uski aur uske Rasoolon ki madad karta hai, beshak Allah quwwat wala ghaalib hai",
       "review_status": "source_roman_review_required"
     },
@@ -3178,7 +3178,7 @@
       "surah": 57,
       "ayah": 27,
       "urdu": "پھر ہم نے ان کے پیچھے (ف۸۸) اسی راہ پر اپنے اور رسول بھیجے اور ان کے پیچھے عیسیٰ بن مریم کو بھیجا اور اسے انجیل عطا فرمائی اور اس کے پیروں کے دل میں نرمی اور رحمت رکھی (ف۸۹) اور راہب بننا (ف۹۰) تو یہ بات انہوں نے دین میں اپنی طرف سے نکالی ہم نے ان پر مقرر نہ کی تھی ہاں یہ بدعت انہوں نے اللہ کی رضا چاہنے کو پیدا کی پھر اسے نہ نباہا جیسا اس کے نباہنے کا حق تھا (ف۹۱) تو ان کے ایمان والوں کو (ف۹۲) ہم نے ان کا ثواب عطا کیا، اور ان میں سے بہتیرے (ف۹۳) فاسق ہیں،",
-      "roman_urdu": "Phir humne unke peeche usi raah par apne aur Rasool bheje aur unke peeche Eesa bin Maryam ko bheja aur use Injeel ata farmai aur uske pairo ke dil mein narmi aur rahmat rakhi aur raahib banna to ye baat unhon ne deen mein apni taraf se nikaali, humne un par muqarrar na ki thi, haan ye bidat unhon ne Allah ki raza chaahne ko paida ki phir use na nibhaaya jaisa uske nibhaane ka haq tha to unke imaan walon ko humne unka sawaab ata kiya, aur un mein se bahutere faasiq hain,",
+      "roman_urdu": "Phir humne unke peeche usi raah par apne aur Rasool bheje aur unke peeche Eesa bin Maryam ko bheja aur use Injeel ata farmai aur uske pairo ke dil mein narmi aur rehmat rakhi aur raahib banna to ye baat unhon ne deen mein apni taraf se nikaali, humne un par muqarrar na ki thi, haan ye bidat unhon ne Allah ki raza chaahne ko paida ki phir use na nibhaaya jaisa uske nibhaane ka haq tha to unke imaan walon ko humne unka sawaab ata kiya, aur un mein se bahutere faasiq hain,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -3186,7 +3186,7 @@
       "surah": 57,
       "ayah": 28,
       "urdu": "اے ایمان والو! (ف۹٤) اللہ سے ڈرو اور اس کے رسول (ف۹۵) پر ایمان لاؤ وہ اپنی رحمت کے دو حصے تمہیں عطا فرمائے گا (ف۹٦) اور تمہارے لیے نور کردے گا (ف۹۷) جس میں چلو اور تمہیں بخش دے گا، اور اللہ بخشنے والا مہربان ہے،",
-      "roman_urdu": "Aye imaan walo! Allah se daro aur uske Rasool par imaan lao, woh apni rahmat ke do hisse tumhein ata farmaayega aur tumhare liye noor kar dega jis mein chalo aur tumhein bakhsh dega, aur Allah bakhshne wala mehrbaan hai,",
+      "roman_urdu": "Aye imaan walo! Allah se daro aur uske Rasool par imaan lao, woh apni rehmat ke do hisse tumhein ata farmaayega aur tumhare liye noor kar dega jis mein chalo aur tumhein bakhsh dega, aur Allah bakhshne wala mehrbaan hai,",
       "review_status": "source_roman_review_required"
     },
     {

@@ -42,7 +42,7 @@
       "surah": 67,
       "ayah": 5,
       "urdu": "اور بیشک ہم نے نیچے کے آسمان کو (ف۹) چراغوں سے آراستہ کیا (ف۱۰) اور انہیں شیطانوں کے لیے مار کیا (ف۱۱) اور ان کے لیے (ف۱۲) بھڑکتی آگ کا عذاب تیار فرمایا (ف۱۳)",
-      "roman_urdu": "Aur beshak hum ne neeche ke aasman ko charagon se aarasta kiya aur unhein shaitanon ke liye maar kiya aur unke liye bharkti aag ka azaab tayar farmaya",
+      "roman_urdu": "Aur beshak hum ne neeche ke aasman ko charagon se aarasta kiya aur unhein shaitanon ke liye maar kiya aur unke liye bhadakti aag ka azaab tayar farmaya",
       "review_status": "source_roman_review_required"
     },
     {
@@ -58,7 +58,7 @@
       "surah": 67,
       "ayah": 7,
       "urdu": "جب اس میں ڈالے جائیں گے اس کا رینکنا (چنگھاڑنا) سنیں گے کہ جوش مارتی ہے",
-      "roman_urdu": "Jab us mein dale jain ge us ka renkna (chinghaarna) sunain ge ke josh marti hai",
+      "roman_urdu": "Jab us mein dale jain ge us ka renkna (changhaarna) sunain ge ke josh marti hai",
       "review_status": "source_roman_review_required"
     },
     {
@@ -225,8 +225,8 @@
       "id": "67:28",
       "surah": 67,
       "ayah": 28,
-      "urdu": "تم فرماؤ (ف۵۳) بھلا دیکھو تو اگر اللہ مجھے اور میرے ساتھ والوں کو (ف۵٤) بلاک کردے یا ہم پر رحم فرمائے (ف۵۵) تو وہ کونسا ہے جو کافروں کو دکھ کے عذاب سے بچالے گا (ف۵٦)",
-      "roman_urdu": "Tum farmao bhala dekho to agar Allah mujhe aur mere sath walon ko halak kar de ya hum par rahm farmaye to woh kaunsa hai jo kafiron ko dukh ke azaab se bacha le ga",
+      "urdu": "تم فرماؤ (ف۵۳) بھلا دیکھو تو اگر اللہ مجھے اور میرے ساتھ والوں کو (ف۵٤) ہلاک کردے یا ہم پر رحم فرمائے (ف۵۵) تو وہ کونسا ہے جو کافروں کو دکھ کے عذاب سے بچالے گا (ف۵٦)",
+      "roman_urdu": "Tum farmao bhala dekho to agar Allah mujhe aur mere sath walon ko halaak kar de ya hum par rahm farmaye to woh kaunsa hai jo kafiron ko dukh ke azaab se bacha le ga",
       "review_status": "source_roman_review_required"
     },
     {
@@ -449,8 +449,8 @@
       "id": "68:26",
       "surah": 68,
       "ayah": 26,
-      "urdu": "پھر جب اسے (ف۲۷) بولے بیشک ہم راستہ بہک گئے (ف۲۸)",
-      "roman_urdu": "Phir jab use bole beshak hum rasta behak gaye",
+      "urdu": "پھر جب اسے دیکھا (ف۲۷) بولے بیشک ہم راستہ بہک گئے (ف۲۸)",
+      "roman_urdu": "Phir jab use dekha bole beshak hum rasta behak gaye",
       "review_status": "source_roman_review_required"
     },
     {
@@ -562,7 +562,7 @@
       "surah": 68,
       "ayah": 40,
       "urdu": "تم ان سے (ف٤۲) پوچھو ان میں کون سا اس کا ضامن ہے (ف٤۳)",
-      "roman_urdu": "Tum un se poochho un mein kaun sa us ka zamin hai",
+      "roman_urdu": "Tum un se poochho un mein kaun sa is ka zamin hai",
       "review_status": "source_roman_review_required"
     },
     {
@@ -898,7 +898,7 @@
       "surah": 69,
       "ayah": 30,
       "urdu": "اسے پکڑو پھر اسے طوق ڈالو (ف۳۳)",
-      "roman_urdu": "Use pakdo phir use toq daalo",
+      "roman_urdu": "Use pakdo phir use tauq daalo",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1049,7 +1049,7 @@
       "id": "69:49",
       "surah": 69,
       "ayah": 49,
-      "urdu": "اور ضرور ہم جانتے ہیں کہ تم کچھ جھٹلانے والے ہیں،",
+      "urdu": "اور ضرور ہم جانتے ہیں کہ تم کچھ جھٹلانے والے ہو،",
       "roman_urdu": "Aur zaroor hum jaante hain ke tum kuch jhutlane wale ho,",
       "review_status": "source_roman_review_required"
     },
@@ -1185,8 +1185,8 @@
       "id": "70:14",
       "surah": 70,
       "ayah": 14,
-      "urdu": "اور جتنے زمین میں ہیں سب پھر یہ بدلہ دنیا اسے بچالے،",
-      "roman_urdu": "Aur jitne zameen mein hain sab phir yeh badla duniya use bacha le,",
+      "urdu": "اور جتنے زمین میں ہیں سب پھر یہ بدلہ دینا اسے بچالے،",
+      "roman_urdu": "Aur jitne zameen mein hain sab phir yeh badla dena use bacha le,",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1201,16 +1201,16 @@
       "id": "70:16",
       "surah": 70,
       "ayah": 16,
-      "urdu": "کھال اتار لینے والی بلارہی ہے (ف۱۵)",
-      "roman_urdu": "Khaal utaar lene wali bula rahi hai",
+      "urdu": "کھال اتار لینے والی (ف۱۵)",
+      "roman_urdu": "Khaal utaar lene wali",
       "review_status": "source_roman_review_required"
     },
     {
       "id": "70:17",
       "surah": 70,
       "ayah": 17,
-      "urdu": "اس کو جس نے پیٹھ دی اور منہ پھیرا (ف۱٦)",
-      "roman_urdu": "Usko jisne peeth di aur munh phera",
+      "urdu": "بلارہی ہے اس کو جس نے پیٹھ دی اور منہ پھیرا (ف۱٦)",
+      "roman_urdu": "Bula rahi hai usko jisne peeth di aur munh phera",
       "review_status": "source_roman_review_required"
     },
     {
@@ -1281,7 +1281,7 @@
       "id": "70:26",
       "surah": 70,
       "ayah": 26,
-      "urdu": "اور ہو جو انصاف کا دن سچ جانتے ہیں (ف۲٤)",
+      "urdu": "اور وہ جو انصاف کا دن سچ جانتے ہیں (ف۲٤)",
       "roman_urdu": "Aur woh jo insaf ka din sach jaante hain",
       "review_status": "source_roman_review_required"
     },
@@ -1305,7 +1305,7 @@
       "id": "70:29",
       "surah": 70,
       "ayah": 29,
-      "urdu": "اور ہو جو اپنی شرمگاہوں کی حفاظت کرتے ہیں،",
+      "urdu": "اور وہ جو اپنی شرمگاہوں کی حفاظت کرتے ہیں،",
       "roman_urdu": "Aur woh jo apni sharmgahoon ki hifazat karte hain,",
       "review_status": "source_roman_review_required"
     },
@@ -1410,7 +1410,7 @@
       "surah": 70,
       "ayah": 42,
       "urdu": "تو انہیں چھوڑ دو ان کی بیہودگیوں میں پڑے اور کھیلتے ہوئے یہاں تک کہ اپنے اس (ف۳۸) دن سے ملیں جس کا انہیں وعدہ دیا جاتا ہے،",
-      "roman_urdu": "To unhe chhod do unki behudgiyon mein pade aur khelte hue yahan tak ke apne us din se milen jiska unhe wada diya jata hai,",
+      "roman_urdu": "To unhe chhod do unki behudgiyon mein pade aur khelte hue yahan tak ke apne is din se milen jiska unhe wada diya jata hai,",
       "review_status": "source_roman_review_required"
     },
     {

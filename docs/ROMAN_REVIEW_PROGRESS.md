@@ -5,8 +5,8 @@ stored Urdu, starting from the beginning. The first pass through Surah 114 is
 available for the owner to review; it remains provisional, and the
 discrepancies listed below still require verification against the source.
 
-- Second editorial comparison pass: Al-Fatiha 1:1 through Ar-Rahman
-  55:78. Next: Al-Waqi'ah 56:1. This is a further reading and spelling
+- Second editorial comparison pass: Al-Fatiha 1:1 through Al-Ma'arij
+  70:44. Next: Nuh 71:1. This is a further reading and spelling
   check, not scholarly certification or a guarantee that no errors remain.
 - In Al-Baqarah, Urdu 2:3 was missing "raah"; 2:57 had the opening of
   2:58 attached in Urdu and Roman. The missing word was restored and both
@@ -213,15 +213,24 @@ discrepancies listed below still require verification against the source.
   The second pass restored the missing phrase in 54:25 and corrected 54:46
   against https://www.dawateislami.net/quran/surah-al-qamar/ayat-25/translation-2
   and https://www.dawateislami.net/quran/surah-al-qamar/ayat-46/translation-2/tafseer .
-- Al-Waqi'ah Urdu 56:36 includes part of 56:37; the Roman follows the indexed
-  ayah boundaries. Al-Jumu'ah Roman 62:10 included 62:11; the entries have
-  been separated. Urdu 62:11 has a phrase that needs source comparison.
+- Al-Waqi'ah 56:36–37 Urdu was realigned to match the Arabic and Roman.
+  Al-Jumu'ah Roman 62:10 previously included 62:11 and was separated;
+  62:11's last phrase remains unclear in several indexed Urdu editions.
 - At 52:18, the second pass clarified "dain" (a gift) using an indexed
   vocalized edition: https://ummesaad.org/al-quran-al-majeed/surah-at-tur/ .
   At 53:30, a missing "Rab" was restored against
   https://alqurankarim.net/ur/surah-an-najm/ayat-30/translation/tafseer .
-  Compare 47:20, 48:10, 51:23, 51:56, 57:11, 59:7, 68:26 and 70:14
-  with the archive: some indexed copies share unusual or unclear wording.
+  Compare 47:20, 48:10, 51:23, 51:56 and 65:10 with the archive: some
+  indexed copies share unusual or unclear wording.
+- The second pass repaired 57:11 and 57:23 against indexed references, and
+  59:7, including its malformed footnote, against a separately indexed copy.
+  60:1 and 63:5 also had missing or mistyped words restored. References:
+  https://www.dawateislami.net/quran/surah-al-hadid/ayat-11/translation-2/tafseer
+  and https://www.dawateislami.net/quran/surah-al-hashr/ayat-7/translation-2 .
+- At 68:26 and 70:14, missing or mistyped words were repaired against
+  https://www.themuhaqiq.com/quran/68-al-qalam/ and
+  https://www.themuhaqiq.com/quran/70-al-maaarij/ . The second pass also
+  aligned the Urdu and Roman boundary at 70:16–17 with the Arabic.
 - Stored Urdu 72:10, 73:3, 73:20, 75:8, 75:23, 76:2, 76:26, 83:24,
   77:5, 85:8, 87:1, 91:9, 92:13 and 113:5 appears incomplete, mistyped or unclear.
   Roman includes provisional corrections where the intended wording seemed
