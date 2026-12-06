@@ -5,8 +5,8 @@ stored Urdu, starting from the beginning. The first pass through Surah 114 is
 available for the owner to review; it remains provisional, and the
 discrepancies listed below still require verification against the source.
 
-- Second editorial comparison pass: Al-Fatiha 1:1 through Az-Zukhruf
-  43:89. Next: Ad-Dukhan 44:1. This is a further reading and spelling
+- Second editorial comparison pass: Al-Fatiha 1:1 through Ar-Rahman
+  55:78. Next: Al-Waqi'ah 56:1. This is a further reading and spelling
   check, not scholarly certification or a guarantee that no errors remain.
 - In Al-Baqarah, Urdu 2:3 was missing "raah"; 2:57 had the opening of
   2:58 attached in Urdu and Roman. The missing word was restored and both
@@ -195,25 +195,33 @@ discrepancies listed below still require verification against the source.
   source; 43:79–80 Urdu was realigned. Compare 43:32 with the archive: its
   unusual wording also appears in indexed copies. Reference:
   https://www.dawateislami.net/quran/surah-az-zukhruf/ayat-36/translation-2/tafseer .
-- Ad-Dukhan 44:24, Al-Jathiyah 45:7, Al-Ahqaf 46:24 and Al-Fath 48:10
-  contain apparent Urdu transcription errors or incomplete source rows. Urdu
-  46:19–20 crosses ayah boundaries; the Roman has been realigned.
+- The second pass repaired Ad-Dukhan 44:24, Al-Ahqaf 46:12 and 46:24
+  against indexed Kanzul Iman editions, and realigned Urdu 46:19–20 with the
+  Arabic and Roman. Al-Jathiyah 45:7 and Al-Fath 48:10 remain for archive
+  review; other indexed copies share the unusual wording. References:
+  https://www.dawateislami.net/quran/surah-ad-dukhan/ayat-24/translation-2
+  and https://www.dawateislami.net/quran/surah-al-ahqaf/ayat-24/translation-2 .
 - Al-Hujurat Roman 49:1 was missing and 49:2–11 shifted; 49:12 was split
   across two records. Roman 49:1 was transcribed from the stored Urdu, and
   the remaining Roman was rejoined and realigned.
 - Qaf Roman 50:1–17 contained Al-Hujurat text and 50:18–45 was largely
-  unreadable. All Roman rows were newly transcribed from stored Urdu and are
-  flagged for review. Urdu 50:1 omits the opening letter and 50:11 appears
-  to contain a typo; the Roman includes provisional corrections.
+  unreadable. All Roman rows were newly transcribed from stored Urdu and remain
+  flagged for review. The second pass repaired the Urdu typo at 50:11;
+  50:1's Roman includes the opening letter omitted in stored Urdu.
 - Al-Qamar Roman 54:1 was missing and 54:2–55 contained the previous ayah.
   The draft transcribes 54:1 from stored Urdu and realigns the remaining rows.
-  Urdu 54:25 appears incomplete and requires comparison with the source.
+  The second pass restored the missing phrase in 54:25 and corrected 54:46
+  against https://www.dawateislami.net/quran/surah-al-qamar/ayat-25/translation-2
+  and https://www.dawateislami.net/quran/surah-al-qamar/ayat-46/translation-2/tafseer .
 - Al-Waqi'ah Urdu 56:36 includes part of 56:37; the Roman follows the indexed
   ayah boundaries. Al-Jumu'ah Roman 62:10 included 62:11; the entries have
   been separated. Urdu 62:11 has a phrase that needs source comparison.
-- Compare stored Urdu 51:23, 52:18, 57:11, 59:7, 68:26 and 70:14 with the
-  archive: they appear to contain missing or incorrect wording. Roman 52:18
-  and 57:11 include provisional corrections; these are not source-verified.
+- At 52:18, the second pass clarified "dain" (a gift) using an indexed
+  vocalized edition: https://ummesaad.org/al-quran-al-majeed/surah-at-tur/ .
+  At 53:30, a missing "Rab" was restored against
+  https://alqurankarim.net/ur/surah-an-najm/ayat-30/translation/tafseer .
+  Compare 47:20, 48:10, 51:23, 51:56, 57:11, 59:7, 68:26 and 70:14
+  with the archive: some indexed copies share unusual or unclear wording.
 - Stored Urdu 72:10, 73:3, 73:20, 75:8, 75:23, 76:2, 76:26, 83:24,
   77:5, 85:8, 87:1, 91:9, 92:13 and 113:5 appears incomplete, mistyped or unclear.
   Roman includes provisional corrections where the intended wording seemed
