@@ -14,10 +14,15 @@ discrepancies listed below still require verification against the source.
   misspelled "dahdahati". Urdu and Roman 2:285 omitted the opening phrase;
   the draft restores it after comparison with a separately indexed Kanzul
   Iman edition (https://www.dawateislami.net/quran/surah-al-baqarah/ayat-285/translation-2/tafseer).
-  Compare 2:219–220's split and 2:226's wording with the original and an
-  authoritative reference: indexed editions split 2:219–220 differently,
-  and the supplied Urdu 2:226 and its English rendering appear to differ in
-  meaning. Both remain flagged; no wording was silently substituted.
+  A follow-up moved "duniya" from Urdu and Roman 2:219 to 2:220 to match
+  the Arabic boundary, leaving the shared sentence continuous. Indexed Urdu
+  editions differ in how they split it; compare with the original archive.
+  The supplied Urdu 2:226 and its English rendering appear to differ in
+  meaning. The existing 2:226 Urdu also appears in
+  https://www.dawateislami.net/quran/surah-al-baqarah/ayat-226/translation-2;
+  the explanations and other translations in https://islamone.app/quran/2/226
+  describe an oath not to approach one's wife. Both cases remain flagged;
+  no wording was silently substituted.
 - First comparison pass: Al-Fatiha 1:1–1:7, Al-Baqarah 2:1–2:286,
   Al-e-Imran 3:1–3:200, An-Nisa 4:1–4:176, Al-Ma'idah 5:1–5:120,
   Al-An'am 6:1–6:165, Al-A'raf 7:1–7:206, Al-Anfal 8:1–8:75, and
@@ -76,11 +81,15 @@ discrepancies listed below still require verification against the source.
   https://islamone.app/tafseer/noorulirfan/11, and
   https://www.dawateislami.net/quran/surah-al-hijr/ayat-74/translation-2.
   The text and changes remain provisional and require further review.
-- Compare 8:39 with the archive: its introductory wording is also present in
-  an indexed Kanzul Iman edition. At 10:18 and 10:41 the uploaded Urdu appears
-  incomplete or contradictory; indexed copies share the wording. At 12:79
-  a verb appears missing; 13:7 also needs the archive checked. These are
-  retained and flagged instead of substituting another translation.
+- A follow-up restored the missing phrase at 10:18, corrected the contradictory
+  negation at 10:41, restored the verb at 12:79, and restored "Rab" at 13:7
+  in Urdu and Roman using separately indexed Kanzul Iman editions:
+  https://www.dawateislami.net/quran/surah-yunus/ayat-18/translation-2,
+  https://www.dawateislami.net/quran/surah-yunus/ayat-41/translation-2,
+  https://www.dawateislami.net/quran/surah-yusf/ayat-79/translation-2/tafseer,
+  and https://www.dawateislami.net/quran/surah-ar-rad/ayat-7/translation-2 .
+  Compare 8:39 with the archive: the same unusual opening appears in an
+  indexed Kanzul Iman edition and was retained. All remain provisional.
 - Yusuf 12:39 and Ibrahim 14:27 had previously split Roman entries; Al-Hijr
   15:49 had also been split. Their later rows were realigned in the first pass.
   An-Nahl had split Roman rows at 16:20, 16:38 and 16:55; 16:126–128 were
@@ -156,24 +165,28 @@ discrepancies listed below still require verification against the source.
 - Al-Ahzab Roman 33:1–72 contained the following ayah, including across the
   Para boundary; 33:1 was transcribed from the stored Urdu and marked for
   review. A follow-up restored missing words at 33:4 and 33:73 after comparing
-  https://www.themuhaqiq.com/quran/33-al-ahzaab/ . Compare 33:27 and 33:55
-  against the archive; some Roman wording remains provisional.
+  https://www.themuhaqiq.com/quran/33-al-ahzaab/ . The existing wording at
+  33:27 and 33:55 also matches separately indexed editions; retain the
+  provisional Roman status and compare against the archive when available.
 - Saba Roman 34:24 repeated 34:23 and 34:25–54 were shifted; 34:54 was newly
   transcribed from stored Urdu. The second pass restored a missing word at
   34:10 and removed the duplicated 34:14 text from Urdu 34:13 against
-  https://www.themuhaqiq.com/quran/34-saba/ . A follow-up removed duplicated
-  text at 34:7 and repaired 34:48 against the same reference. Compare 34:6
-  with the archive; the indexed source also has unclear wording.
+  https://www.themuhaqiq.com/quran/34-saba/ . Follow-up checks removed the
+  duplication at 34:7 and repaired 34:48 and 34:6. For 34:6 see
+  https://www.dawateislami.net/quran/surah-saba/ayat-6/translation-2 .
 - Fatir 35:5, 35:14 and 35:41 had Urdu transcription errors repaired in the
   second pass; the Roman at 35:14 and 35:41 had already been provisionally
   corrected. A follow-up corrected Urdu 35:11 and clarified its Roman against
-  https://www.themuhaqiq.com/quran/35-faatir/ . Compare 35:10 with the archive.
+  https://www.themuhaqiq.com/quran/35-faatir/ . Urdu and Roman 35:10 were also
+  repaired against https://www.dawateislami.net/quran/surah-fatir/ayat-10/translation-2 .
   Reference for 35:5: https://www.dawateislami.net/quran/surah-fatir/ayat-5/translation-2/tafseer .
 - Ya-Sin 36:28–29 had duplicated Urdu; the second pass split the rows to
   match the Arabic and the already separated Roman. It also repaired 36:65.
-  Urdu 36:3–4 and 36:54 still need source checking: the indexed source
-  combines 36:3–4 and also omits the exception at 36:54. Reference:
-  https://www.dawateislami.net/bookslibrary/ur/sirat-ul-jinan-jild-8/page-71 .
+  The follow-up aligned Urdu 36:3–4 to the Arabic and existing Roman; some
+  indexed Urdu editions put the phrase across both verses. It also restored
+  the missing exception in Urdu 36:54 against
+  https://www.dawateislami.net/quran/surah-yasin/ayat-54/translation-2 .
+  The realigned Urdu is editorial and remains provisional.
 - As-Saffat Urdu 37:84 was replaced with the separately indexed text, and
   37:102 corrected against an indexed source. The description in 37:48–49
   was realigned with the Arabic. A follow-up repaired 37:87 against the
@@ -182,7 +195,9 @@ discrepancies listed below still require verification against the source.
   https://www.dawateislami.net/bookslibrary/ur/sirat-ul-jinan-jild-8/page-109 .
 - Sad 38:44 and the Urdu boundary at 38:49–50 were repaired in the second
   pass. 38:1's Roman includes the opening letter, omitted in indexed Urdu
-  translations; 38:7 and 38:59–60 remain for archive comparison.
+  translations. A follow-up corrected 38:7 against an indexed Kanzul Iman
+  edition and aligned Urdu 38:59–60 with the existing Roman and Arabic.
+  Compare the latter realignment with the archive and retain its review status.
   Reference: https://www.dawateislami.net/quran/surah-sad/ayat-44/translation-2/tafseer .
 - Az-Zumar Urdu 39:10 and 39:60 were repaired and 39:33–34 realigned
   against https://alqurankarim.net/ur/para-24/translation and
@@ -192,7 +207,8 @@ discrepancies listed below still require verification against the source.
   References: https://www.dawateislami.net/quran/surah-ghafir/ayat-7/translation-2/tafseer
   and https://islamone.app/tafseer/khazainulirfan/40 .
 - Fussilat Urdu 41:19–20 was realigned to the Arabic and existing Roman.
-  41:25 remains provisional: an indexed copy shares its unclear Urdu wording.
+  The follow-up repaired 41:25 against
+  https://www.dawateislami.net/quran/surah-fussilat/ayat-25/translation-2 .
 - Ash-Shura Roman 42:3 was split across two records, shifting 42:4–52. The
   draft rejoins and realigns them, and newly transcribes 42:53 from stored
   Urdu. The second pass corrected garbled 42:51 against
@@ -228,8 +244,11 @@ discrepancies listed below still require verification against the source.
   vocalized edition: https://ummesaad.org/al-quran-al-majeed/surah-at-tur/ .
   At 53:30, a missing "Rab" was restored against
   https://alqurankarim.net/ur/surah-an-najm/ayat-30/translation/tafseer .
-  Compare 47:20, 48:10, 51:23, 51:56 and 65:10 with the archive: some
-  indexed copies share unusual or unclear wording.
+  A follow-up corrected the spelling in 47:20 and realigned the Urdu and Roman
+  boundary at 47:20–21; see
+  https://www.dawateislami.net/quran/surah-muhammad/ayat-20/translation-2/tafseer .
+  Compare 48:10, 51:23, 51:56 and 65:10 with the archive: some indexed copies
+  share unusual or unclear wording.
 - The second pass repaired 57:11 and 57:23 against indexed references, and
   59:7, including its malformed footnote, against a separately indexed copy.
   60:1 and 63:5 also had missing or mistyped words restored. References:
