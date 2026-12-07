@@ -8,6 +8,14 @@ discrepancies listed below still require verification against the source.
 - Second editorial comparison pass: Al-Fatiha 1:1 through An-Nas 114:6.
   This is a further reading and spelling check, not scholarly certification
   or a guarantee that no errors remain. Source questions below remain open.
+- A subsequent check compared all 15 rows still labeled automatic
+  romanization and the 259 rows labeled Roman transliteration review against
+  the stored Urdu. It restored a parenthetical in Roman 23:12, corrected Roman
+  spelling at 26:205, 26:207 and 26:222, repaired Urdu typos at 23:44 and
+  28:65, and repaired the malformed Urdu footnote marker at 50:7. The wording
+  at 23:75 remains uncertain and needs an independent source. These checks do
+  not constitute verification against the original archive or user approval;
+  the existing review labels remain in place.
 - In Al-Baqarah, Urdu 2:3 was missing "raah"; 2:57 had the opening of
   2:58 attached in Urdu and Roman. The missing word was restored and both
   translations were realigned. Urdu 2:69 had an incomplete word and Roman
