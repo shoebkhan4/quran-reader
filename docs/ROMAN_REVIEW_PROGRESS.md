@@ -170,6 +170,9 @@ discrepancies listed below still require verification against the source.
 - At 30:48, "parah parah karta hai" is rendered in Roman as "tukdon mein
   baant deta hai" to clarify that the cloud is divided into pieces. The
   stored Urdu and provisional review status are retained.
+- At 30:60, "subuk" is retained with the contextual clarification "be-sabr"
+  in Roman, so the reader can understand the sense without losing the Urdu
+  term. The stored Urdu and provisional review status are retained.
 - Luqman 31:23 and 31:33 were compared with an indexed Kanzul Iman
   edition and the Urdu transcription corrected to match the provisional Roman
   at 31:23 and "hilm" at 31:33. The uncommon phrase "kaami bachha" at

@@ -290,7 +290,7 @@ class ParaTranslationReviewTest(unittest.TestCase):
             '28:29': 'tum taapo', '28:50': 'hidaayat nahi farmaata',
             '28:82': 'ehsaan na farmaata', '29:47': 'magar kaafir',
             '30:19': 'zameen ko jilaata', '30:39': 'unheen ke doone',
-            '30:60': 'subuk na kar dein',
+            '30:60': 'subuk (be-sabr) na kar dein',
         }.items():
             with self.subTest(verse_id=verse_id):
                 self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
