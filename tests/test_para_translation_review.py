@@ -308,6 +308,7 @@ class ParaTranslationReviewTest(unittest.TestCase):
         self.assertNotIn('maskeen', records['30:38'])
         self.assertIn('zyada lene ki niyyat se do', records['30:39'])
         self.assertIn('us din log alag alag ho jaayenge', records['30:43'])
+        self.assertIn('use tukdon mein baant deta hai', records['30:48'])
 
     def test_luqman_roman_readability(self):
         document = json.loads((ROOT / 'data/para-21.translation.review.json').read_text(encoding='utf-8'))
