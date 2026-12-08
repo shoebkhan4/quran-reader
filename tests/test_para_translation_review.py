@@ -299,6 +299,15 @@ class ParaTranslationReviewTest(unittest.TestCase):
         for verse_id in ('26:177', '26:227', '28:64', '28:82', '28:88'):
             self.assertEqual(records[verse_id]['review_status'], 'roman_transliteration_review_required')
 
+    def test_reader_reported_roman_wording(self):
+        document = json.loads((ROOT / 'data/para-21.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse['roman_urdu'].lower() for verse in document['verses']}
+        self.assertIn('azaab unhein oopar se', records['29:55'])
+        self.assertIn('paaon ke neeche se dhaanp lega', records['29:55'])
+        self.assertIn('miskeen', records['30:38'])
+        self.assertNotIn('maskeen', records['30:38'])
+        self.assertIn('zyada lene ki niyyat se do', records['30:39'])
+
     def test_luqman_roman_readability(self):
         document = json.loads((ROOT / 'data/para-21.translation.review.json').read_text(encoding='utf-8'))
         records = {verse['id']: verse['roman_urdu'] for verse in document['verses']}

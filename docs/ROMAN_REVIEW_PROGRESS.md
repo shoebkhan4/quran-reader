@@ -159,6 +159,11 @@ discrepancies listed below still require verification against the source.
   retained for further source review. Ar-Rum 30:3 and 30:43 had missing words
   restored after comparison with https://alqurankarim.net/ur/surah-ar-rum/translation
   and https://www.themuhaqiq.com/quran/30-ar-room/.
+- Following reader feedback, Roman 29:55 was reordered for readability,
+  30:38 uses "miskeen", and 30:39 makes the intention to receive more explicit.
+  "Niyyat" clarifies the stored Urdu phrase rather than transliterating a
+  separate Urdu word. These remain provisional: the original upload and an
+  external source were not accessible for this check.
 - Luqman 31:23 and 31:33 were compared with an indexed Kanzul Iman
   edition and the Urdu transcription corrected to match the provisional Roman
   at 31:23 and "hilm" at 31:33. The uncommon phrase "kaami bachha" at
