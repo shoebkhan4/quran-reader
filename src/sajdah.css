@@ -1,0 +1,13 @@
+.app {
+  --sajdah-text: #a21c27;
+}
+
+.app.dark {
+  --sajdah-text: #ffaaaa;
+}
+
+.app .ayah-card.is-sajdah .ayah-arabic,
+.app .ayah-card.is-sajdah .translation p,
+.app .inline-ayah.is-sajdah {
+  color: var(--sajdah-text);
+}
