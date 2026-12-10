@@ -12,6 +12,21 @@
   white-space: nowrap;
 }
 
+.surah-progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin-top: 14px;
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.surah-progress strong {
+  font-weight: 700;
+}
+
 @media (max-width: 460px) {
   .para-number {
     font-size: 9px;
