@@ -2,3 +2,30 @@
 
 
 .ayah-card,.bismillah{scroll-margin-top:20px}.sidebar-backdrop{display:none}@media(max-width:800px){.sidebar-backdrop.visible{display:block;position:fixed;inset:0;z-index:19;border:0;background:#0005}.sidebar{height:100dvh}}
+
+.quran-toggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 12px 0;
+  padding: 12px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-weight: 700;
+  background: var(--soft);
+  color: var(--accent);
+}
+.quran-toggle:hover { border-color: var(--accent); }
+.quran-toggle svg:last-child { margin-left: auto; }
+.quran-toggle[aria-expanded=false] svg:last-child { transform: rotate(-90deg); }
+#quran-index:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1;
+}
+.sidebar .side-footer { margin-top: auto; }
+@media (max-height: 540px) {
+  .sidebar { overflow-y: auto; }
+  #quran-index:not([hidden]) { min-height: 220px; }
+}

@@ -1,7 +1,7 @@
 import {DaroodReader} from './DaroodReader';
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {BookOpen, Search, Bookmark, Moon, Sun, Copy, PanelLeftClose, PanelLeftOpen, Check, AlertTriangle, ChevronLeft, ChevronRight, Play, ArrowUpToLine, ArrowDownToLine} from 'lucide-react';
+import {BookOpen, ChevronDown, Search, Bookmark, Moon, Sun, Copy, PanelLeftClose, PanelLeftOpen, Check, AlertTriangle, ChevronLeft, ChevronRight, Play, ArrowUpToLine, ArrowDownToLine} from 'lucide-react';
 import juzBoundaries from '../data/juz-boundaries.json';
 import surahs from '../data/surahs.json';
 import fatihaTranslation from '../data/al-fatiha.translation.review.json';
@@ -114,6 +114,7 @@ function App(){
   const [showBookmarks,setShowBookmarks]=useState(false);
   const [view,setView]=useState<'surah'|'para'>(()=>readStored('quran-view')==='para'?'para':'surah');
   const [para,setPara]=useState(()=>getJuzForAyah(...openingPosition.split(':').map(Number) as [number,number]));
+  const [quranExpanded,setQuranExpanded]=useState(()=>readStored('quran.index.expanded')!=='false');
   const [indexTab,setIndexTab]=useState<'surah'|'para'>(view);
   const [places,setPlaces]=useState(loadPlaces);
   const placesRef=useRef(places);
@@ -277,9 +278,19 @@ function App(){
     <button className={`sidebar-backdrop ${sidebar?'visible':''}`} aria-label="Close surah menu" onClick={()=>setSidebar(false)}/>
     <aside className={`sidebar ${sidebar?'':'collapsed'}`}>
       <header className="brand"><div className="brand-icon"><BookOpen size={23}/></div><div><strong>Al Quran</strong><small>Arabic · Roman Urdu</small></div></header>
-      <button className="mobile-index-close" onClick={()=>setSidebar(false)}>Close index</button><div className="side-heading">EXPLORE THE QURAN</div><div className="index-tabs" role="group" aria-label="Browse Quran"><button className={indexTab==='surah'?'selected':''} onClick={()=>{setIndexTab('surah');setQuery('')}}>Surah</button><button className={indexTab==='para'?'selected':''} onClick={()=>{setIndexTab('para');setQuery('')}}>Para</button></div>
+      <button className="mobile-index-close" onClick={()=>setSidebar(false)}>Close index</button>
+      <button className="quran-toggle" aria-expanded={quranExpanded} aria-controls="quran-index"
+        onClick={()=>{
+          setQuranExpanded(!quranExpanded);
+          writeStored('quran.index.expanded',String(!quranExpanded));
+        }}>
+        <BookOpen size={20}/> Quran <ChevronDown size={18}/>
+      </button>
+      <div id="quran-index" hidden={!quranExpanded}>
+      <div className="index-tabs" role="group" aria-label="Browse Quran"><button className={indexTab==='surah'?'selected':''} onClick={()=>{setIndexTab('surah');setQuery('')}}>Surah</button><button className={indexTab==='para'?'selected':''} onClick={()=>{setIndexTab('para');setQuery('')}}>Para</button></div>
       <label className="search-field"><Search size={16}/><input aria-label="Search Quran index" placeholder={indexTab==='surah'?'Search all 114 surahs':'Search all 30 paras'} value={query} onChange={e=>setQuery(e.target.value)}/></label>
       <div className="surah-list">{indexTab==='para'?juzBoundaries.filter(p=>`para ${p.juz} ${surahs.find(s=>s.id===p.surah)?.name}`.toLowerCase().includes(query.toLowerCase())).map(p=><button key={p.juz} className={`surah-link ${view==='para'&&para===p.juz?'active':''}`} onClick={()=>selectPara(p.juz)}><span className="surah-index">{p.juz}</span><span className="surah-info"><strong>Para {p.juz}</strong><small>Starts {surahs.find(s=>s.id===p.surah)?.name} · {p.surah}:{p.ayah}</small></span></button>):visibleSurahs.map(s=><button key={s.id} className={`surah-link ${surahId===s.id?'active':''}`} onClick={()=>selectSurah(s.id)}><span className="surah-index">{s.id}</span><span className="surah-info"><strong>{s.name}</strong><small>{s.verses} Ayat · {getJuzRangeForSurah(s.id,s.verses)}</small></span><span className="surah-arabic" dir="rtl">{s.arabic}</span></button>)}</div>
+      </div>
       <DaroodReader onOpen={()=>audioPlayer.current?.stop()}/>
       <footer className="side-footer"><div className="desktop-language-switch"><span className="footer-language-label">TRANSLATION</span><div className="translation-switch" role="group" aria-label="Sidebar translation language"><button aria-pressed={translationLanguage==='urdu'} className={translationLanguage==='urdu'?'selected':''} onClick={()=>switchTranslation('urdu')}>Urdu <span lang="ur" dir="rtl">اردو</span></button><button aria-pressed={translationLanguage==='roman'} className={translationLanguage==='roman'?'selected':''} onClick={()=>switchTranslation('roman')}>Roman Urdu</button></div></div><span className="mobile-footer-note">Source-aware · Ayat-indexed<br/>Private proof of concept</span></footer>
     </aside>
