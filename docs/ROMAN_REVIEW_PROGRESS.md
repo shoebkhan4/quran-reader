@@ -198,6 +198,17 @@ discrepancies listed below still require verification against the source.
   https://www.themuhaqiq.com/quran/34-saba/ . Follow-up checks removed the
   duplication at 34:7 and repaired 34:48 and 34:6. For 34:6 see
   https://www.dawateislami.net/quran/surah-saba/ayat-6/translation-2 .
+- A further editorial pass compared every Roman row in Surah 34 with stored
+  Urdu. Reader-reported 34:45 now says "daswein hisse" (tenth part) and
+  "inkaar"; the Urdu typo "انکا" was provisionally corrected to "انکار".
+  The same typo appears in an indexed Kanzul Iman copy, whereas another Urdu
+  translation uses "انکار":
+  https://github.com/jomtek/quran-translated/blob/e587a2c1dd3a1897c345b605116b6055880a65df/ur.kanzuliman/34 and
+  https://github.com/jomtek/quran-translated/blob/e587a2c1dd3a1897c345b605116b6055880a65df/ur.qadri/34 .
+  Other spelling and transcription errors were repaired. The wording of
+  34:5, 34:18 and 34:19 remains unclear in the available Kanzul Iman copy;
+  compare them with the original archive or a reliable printed edition. The
+  changes and source status remain provisional.
 - Fatir 35:5, 35:14 and 35:41 had Urdu transcription errors repaired in the
   second pass; the Roman at 35:14 and 35:41 had already been provisionally
   corrected. A follow-up corrected Urdu 35:11 and clarified its Roman against

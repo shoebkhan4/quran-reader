@@ -320,6 +320,14 @@ class ParaTranslationReviewTest(unittest.TestCase):
             with self.subTest(verse_id=verse_id):
                 self.assertIn(phrase, records[verse_id].lower())
 
+    def test_saba_reader_reported_verse_uses_complete_words(self):
+        document = json.loads((ROOT / 'data/para-22.translation.review.json').read_text(encoding='utf-8'))
+        verse = next(row for row in document['verses'] if row['id'] == '34:45')
+        self.assertIn('daswein hisse', verse['roman_urdu'].lower())
+        self.assertIn('inkaar karna', verse['roman_urdu'].lower())
+        self.assertIn('انکار کرنا', verse['urdu'])
+        self.assertEqual(verse['review_status'], 'source_roman_review_required')
+
     def test_as_sajdah_rejoins_and_realigns_roman(self):
         document = json.loads((ROOT / 'data/para-21.translation.review.json').read_text(encoding='utf-8'))
         records = {verse['id']: verse['roman_urdu'] for verse in document['verses']}
