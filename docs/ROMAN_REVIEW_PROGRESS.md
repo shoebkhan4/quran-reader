@@ -205,10 +205,19 @@ discrepancies listed below still require verification against the source.
   translation uses "انکار":
   https://github.com/jomtek/quran-translated/blob/e587a2c1dd3a1897c345b605116b6055880a65df/ur.kanzuliman/34 and
   https://github.com/jomtek/quran-translated/blob/e587a2c1dd3a1897c345b605116b6055880a65df/ur.qadri/34 .
-  Other spelling and transcription errors were repaired. The wording of
-  34:5, 34:18 and 34:19 remains unclear in the available Kanzul Iman copy;
-  compare them with the original archive or a reliable printed edition. The
-  changes and source status remain provisional.
+  Other spelling and transcription errors were repaired.
+- In a follow-up, the unclear wording at 34:5, 34:18 and 34:19 was compared
+  with the Arabic and other Urdu translations. Their meaning supports the
+  provisional editorial repairs: 34:5's repeated wording was clarified;
+  34:18's missing "jin mein" was restored and its Roman reordered; and
+  34:19's "hamare safar" and "zaroor" were corrected. The independent Urdu
+  translations are comparisons, not a replacement corpus or an exact Kanzul
+  Iman source. References:
+  https://github.com/jomtek/quran-translated/blob/e587a2c1dd3a1897c345b605116b6055880a65df/ur.qadri/34
+  and https://github.com/HsnSaboor/quran-api-toon/blob/1587797c6f7ff686ba15a760ff7a4b2a2b051de2/translations/urdu-israr/pages/430.toon .
+  The available indexed Kanzul Iman copy repeats the unclear wording; check
+  the repairs against the original archive or a reliable printed edition.
+  Source and Roman review statuses remain provisional.
 - Fatir 35:5, 35:14 and 35:41 had Urdu transcription errors repaired in the
   second pass; the Roman at 35:14 and 35:41 had already been provisionally
   corrected. A follow-up corrected Urdu 35:11 and clarified its Roman against
