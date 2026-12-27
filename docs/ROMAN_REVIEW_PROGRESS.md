@@ -248,14 +248,19 @@ discrepancies listed below still require verification against the source.
   spelling and some obvious Urdu transcription issues, retaining provisional
   review status. At 38:12 and 38:37 the Roman parentheticals explain the
   uncommon words; at 38:35 "dain" means a gift, not "deen" (religion).
-  The Urdu at 38:43 still needs a reliable Kanzul Iman source check; another
-  indexed copy has the same awkward wording. At 38:17 and especially
-  38:32–33, the comparison translation expresses a different interpretation;
-  the stored Kanzul Iman wording was retained and needs scholarly review.
+  A follow-up compared 38:17, 38:32–33 and 38:43 with indexed Kanzul Iman
+  and other Urdu translations, and clarified their Roman wording. The
+  parenthetical at 38:17 and the reordered sentence at 38:43 are editorial
+  aids, not exact transliterations; the source Urdu remains unchanged.
+  At 38:32–33, other translations differ in interpretation. The Roman follows
+  the stored Kanzul Iman wording; the interpretation remains for scholarly
+  review. At 38:43, the Kanzul Iman copy has the same awkward Urdu wording,
+  so a check against the original archive or a reliable edition is still useful.
   The comparison copies are not imported and should not be assumed to be
   independent of one another:
   https://github.com/jomtek/quran-translated/blob/e587a2c1dd3a1897c345b605116b6055880a65df/ur.kanzuliman/38
-  and https://github.com/jomtek/quran-translated/blob/e587a2c1dd3a1897c345b605116b6055880a65df/ur.qadri/38 .
+  https://github.com/jomtek/quran-translated/blob/e587a2c1dd3a1897c345b605116b6055880a65df/ur.qadri/38
+  and https://github.com/jomtek/quran-translated/blob/e587a2c1dd3a1897c345b605116b6055880a65df/ur.junagarhi/38 .
 - Az-Zumar Urdu 39:10 and 39:60 were repaired and 39:33–34 realigned
   against https://alqurankarim.net/ur/para-24/translation and
   https://www.themuhaqiq.com/quran/39-az-zumar/ .

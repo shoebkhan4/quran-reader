@@ -368,6 +368,20 @@ class ParaTranslationReviewTest(unittest.TestCase):
         self.assertNotIn('rozi deta', records['34:23']['roman_urdu'].lower())
         self.assertNotIn('tang jagah', records['38:60']['roman_urdu'].lower())
 
+    def test_sad_unclear_passages_keep_kanzul_iman_reading(self):
+        document = json.loads((ROOT / 'data/para-23.translation.review.json').read_text(encoding='utf-8'))
+        records = {verse['id']: verse for verse in document['verses']}
+        for verse_id, phrases in {
+            '38:17': ('dawood ko yaad karo', 'rujoo karne', 'lautne'),
+            '38:32': ('ghodon ki mohabbat', 'rab ki yaad ke liye', 'nazron se ojhal'),
+            '38:33': ('ghodon ki pindliyon aur gardanon', 'haath pherne'),
+            '38:43': ('ghar wale ata farmaye', 'un ke barabar aur bhi', 'naseehat'),
+        }.items():
+            with self.subTest(verse_id=verse_id):
+                for phrase in phrases:
+                    self.assertIn(phrase, records[verse_id]['roman_urdu'].lower())
+                self.assertEqual(records[verse_id]['review_status'], 'source_roman_review_required')
+
     def test_roman_alignment_from_fussilat_through_qaf(self):
         records = {}
         for juz in (24, 25, 26):
