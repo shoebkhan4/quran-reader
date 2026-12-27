@@ -243,6 +243,19 @@ discrepancies listed below still require verification against the source.
   edition and aligned Urdu 38:59–60 with the existing Roman and Arabic.
   Compare the latter realignment with the archive and retain its review status.
   Reference: https://www.dawateislami.net/quran/surah-sad/ayat-44/translation-2/tafseer .
+- A further review read all 88 Surah Sad verses against stored Urdu and
+  compared them with separately indexed Urdu editions. It corrected Roman
+  spelling and some obvious Urdu transcription issues, retaining provisional
+  review status. At 38:12 and 38:37 the Roman parentheticals explain the
+  uncommon words; at 38:35 "dain" means a gift, not "deen" (religion).
+  The Urdu at 38:43 still needs a reliable Kanzul Iman source check; another
+  indexed copy has the same awkward wording. At 38:17 and especially
+  38:32–33, the comparison translation expresses a different interpretation;
+  the stored Kanzul Iman wording was retained and needs scholarly review.
+  The comparison copies are not imported and should not be assumed to be
+  independent of one another:
+  https://github.com/jomtek/quran-translated/blob/e587a2c1dd3a1897c345b605116b6055880a65df/ur.kanzuliman/38
+  and https://github.com/jomtek/quran-translated/blob/e587a2c1dd3a1897c345b605116b6055880a65df/ur.qadri/38 .
 - Az-Zumar Urdu 39:10 and 39:60 were repaired and 39:33–34 realigned
   against https://alqurankarim.net/ur/para-24/translation and
   https://www.themuhaqiq.com/quran/39-az-zumar/ .
